@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550.0 746.6" width="550" height="747"><title>From device discovery to a started stack</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="375.72" height="651.62" viewBox="0.00 0.00 242.40 420.40" x="87.13999999999999" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 413.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M171,-406C171,-406 57,-406 57,-406 51,-406 45,-400 45,-394 45,-394 45,-382 45,-382 45,-376 51,-370 57,-370 57,-370 171,-370 171,-370 177,-370 183,-376 183,-382 183,-382 183,-394 183,-394 183,-400 177,-406 171,-406"/>
+<text text-anchor="middle" x="114" y="-384.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Bus reports child</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M216,-346C216,-346 12,-346 12,-346 6,-346 0,-340 0,-334 0,-334 0,-322 0,-322 0,-316 6,-310 12,-310 12,-310 216,-310 216,-310 222,-310 228,-316 228,-322 228,-322 228,-334 228,-334 228,-340 222,-346 216,-346"/>
+<text text-anchor="middle" x="114" y="-324.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">PnP Manager creates devnode</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M114,-369.91C114,-364.65 114,-358.75 114,-353.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="116.31,-352.77 114,-346.17 111.69,-352.77 116.31,-352.77"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M183.5,-286C183.5,-286 44.5,-286 44.5,-286 38.5,-286 32.5,-280 32.5,-274 32.5,-274 32.5,-262 32.5,-262 32.5,-256 38.5,-250 44.5,-250 44.5,-250 183.5,-250 183.5,-250 189.5,-250 195.5,-256 195.5,-262 195.5,-262 195.5,-274 195.5,-274 195.5,-280 189.5,-286 183.5,-286"/>
+<text text-anchor="middle" x="114" y="-264.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Device identification</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M114,-309.91C114,-304.65 114,-298.75 114,-293.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="116.31,-292.77 114,-286.17 111.69,-292.77 116.31,-292.77"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M202.5,-226C202.5,-226 25.5,-226 25.5,-226 19.5,-226 13.5,-220 13.5,-214 13.5,-214 13.5,-202 13.5,-202 13.5,-196 19.5,-190 25.5,-190 25.5,-190 202.5,-190 202.5,-190 208.5,-190 214.5,-196 214.5,-202 214.5,-202 214.5,-214 214.5,-214 214.5,-220 208.5,-226 202.5,-226"/>
+<text text-anchor="middle" x="114" y="-204.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Setup and driver selection</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M114,-249.91C114,-244.65 114,-238.75 114,-233.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="116.31,-232.77 114,-226.17 111.69,-232.77 116.31,-232.77"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M188,-166C188,-166 40,-166 40,-166 34,-166 28,-160 28,-154 28,-154 28,-142 28,-142 28,-136 34,-130 40,-130 40,-130 188,-130 188,-130 194,-130 200,-136 200,-142 200,-142 200,-154 200,-154 200,-160 194,-166 188,-166"/>
+<text text-anchor="middle" x="114" y="-144.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Registry configuration</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n3-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M114,-189.91C114,-184.65 114,-178.75 114,-173.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="116.31,-172.77 114,-166.17 111.69,-172.77 116.31,-172.77"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M192,-106C192,-106 36,-106 36,-106 30,-106 24,-100 24,-94 24,-94 24,-72 24,-72 24,-66 30,-60 36,-60 36,-60 192,-60 192,-60 198,-60 204,-66 204,-72 204,-72 204,-94 204,-94 204,-100 198,-106 192,-106"/>
+<text text-anchor="middle" x="114" y="-86.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Load bus/function/filter</text>
+<text text-anchor="middle" x="114" y="-72.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">drivers</text>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n4-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M114,-129.78C114,-124.55 114,-118.64 114,-112.86"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="116.31,-112.77 114,-106.17 111.69,-112.77 116.31,-112.77"/>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#e1eee9" stroke="#77a393" d="M175.5,-36C175.5,-36 52.5,-36 52.5,-36 46.5,-36 40.5,-30 40.5,-24 40.5,-24 40.5,-12 40.5,-12 40.5,-6 46.5,0 52.5,0 52.5,0 175.5,0 175.5,0 181.5,0 187.5,-6 187.5,-12 187.5,-12 187.5,-24 187.5,-24 187.5,-30 181.5,-36 175.5,-36"/>
+<text text-anchor="middle" x="114" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Start device stack</text>
+</g>
+<!-- n5&#45;&gt;n6 -->
+<g id="edge6" class="edge">
+<title>n5-&gt;n6</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M114,-59.97C114,-54.48 114,-48.57 114,-42.99"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="116.31,-42.76 114,-36.16 111.69,-42.76 116.31,-42.76"/>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">From device discovery to a started stack</text><line x1="22" x2="528" y1="60" y2="60" stroke="#b6ced2"/></svg>

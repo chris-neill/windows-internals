@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864.0 213.8" width="864" height="214"><title>Shared pages and private pages</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="820.0" height="118.81874261714137" viewBox="0.00 0.00 761.90 110.40" x="22.0" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 103.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M150,-96C150,-96 12,-96 12,-96 6,-96 0,-90 0,-84 0,-84 0,-72 0,-72 0,-66 6,-60 12,-60 12,-60 150,-60 150,-60 156,-60 162,-66 162,-72 162,-72 162,-84 162,-84 162,-90 156,-96 150,-96"/>
+<text text-anchor="middle" x="81" y="-74.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Process A code view</text>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#e1eee9" stroke="#77a393" d="M259.5,-36C259.5,-36 84.5,-36 84.5,-36 78.5,-36 72.5,-30 72.5,-24 72.5,-24 72.5,-12 72.5,-12 72.5,-6 78.5,0 84.5,0 84.5,0 259.5,0 259.5,0 265.5,0 271.5,-6 271.5,-12 271.5,-12 271.5,-24 271.5,-24 271.5,-30 265.5,-36 259.5,-36"/>
+<text text-anchor="middle" x="172" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Shared image code frame</text>
+</g>
+<!-- n0&#45;&gt;n2 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M107.81,-59.91C117.72,-53.6 129.06,-46.37 139.42,-39.76"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="140.74,-41.66 145.07,-36.17 138.26,-37.77 140.74,-41.66"/>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#225563" stroke="#7298a7" d="M331,-96C331,-96 193,-96 193,-96 187,-96 181,-90 181,-84 181,-84 181,-72 181,-72 181,-66 187,-60 193,-60 193,-60 331,-60 331,-60 337,-60 343,-66 343,-72 343,-72 343,-84 343,-84 343,-90 337,-96 331,-96"/>
+<text text-anchor="middle" x="262" y="-74.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Process B code view</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M235.48,-59.91C225.68,-53.6 214.47,-46.37 204.22,-39.76"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="205.44,-37.8 198.64,-36.17 202.93,-41.68 205.44,-37.8"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#225563" stroke="#7298a7" d="M533.5,-96C533.5,-96 374.5,-96 374.5,-96 368.5,-96 362.5,-90 362.5,-84 362.5,-84 362.5,-72 362.5,-72 362.5,-66 368.5,-60 374.5,-60 374.5,-60 533.5,-60 533.5,-60 539.5,-60 545.5,-66 545.5,-72 545.5,-72 545.5,-84 545.5,-84 545.5,-90 539.5,-96 533.5,-96"/>
+<text text-anchor="middle" x="454" y="-74.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Process A writable data</text>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#e1eee9" stroke="#77a393" d="M506.5,-36C506.5,-36 401.5,-36 401.5,-36 395.5,-36 389.5,-30 389.5,-24 389.5,-24 389.5,-12 389.5,-12 389.5,-6 395.5,0 401.5,0 401.5,0 506.5,0 506.5,0 512.5,0 518.5,-6 518.5,-12 518.5,-12 518.5,-24 518.5,-24 518.5,-30 512.5,-36 506.5,-36"/>
+<text text-anchor="middle" x="454" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Private frame A</text>
+</g>
+<!-- n3&#45;&gt;n5 -->
+<g id="edge3" class="edge">
+<title>n3-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M454,-59.91C454,-54.65 454,-48.75 454,-43.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="456.31,-42.77 454,-36.17 451.69,-42.77 456.31,-42.77"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#225563" stroke="#7298a7" d="M735.5,-96C735.5,-96 576.5,-96 576.5,-96 570.5,-96 564.5,-90 564.5,-84 564.5,-84 564.5,-72 564.5,-72 564.5,-66 570.5,-60 576.5,-60 576.5,-60 735.5,-60 735.5,-60 741.5,-60 747.5,-66 747.5,-72 747.5,-72 747.5,-84 747.5,-84 747.5,-90 741.5,-96 735.5,-96"/>
+<text text-anchor="middle" x="656" y="-74.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Process B writable data</text>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#e1eee9" stroke="#77a393" d="M708.5,-36C708.5,-36 603.5,-36 603.5,-36 597.5,-36 591.5,-30 591.5,-24 591.5,-24 591.5,-12 591.5,-12 591.5,-6 597.5,0 603.5,0 603.5,0 708.5,0 708.5,0 714.5,0 720.5,-6 720.5,-12 720.5,-12 720.5,-24 720.5,-24 720.5,-30 714.5,-36 708.5,-36"/>
+<text text-anchor="middle" x="656" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Private frame B</text>
+</g>
+<!-- n4&#45;&gt;n6 -->
+<g id="edge4" class="edge">
+<title>n4-&gt;n6</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M656,-59.91C656,-54.65 656,-48.75 656,-43.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="658.31,-42.77 656,-36.17 653.69,-42.77 658.31,-42.77"/>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">Shared pages and private pages</text><line x1="22" x2="842.0" y1="60" y2="60" stroke="#b6ced2"/></svg>

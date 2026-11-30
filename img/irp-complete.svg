@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 643.7 740.4" width="644" height="740"><title>How IRP completion unwinds</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="599.6949999999999" height="645.42" viewBox="0.00 0.00 386.90 416.40" x="22.0" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 409.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M326.5,-402C326.5,-402 152.5,-402 152.5,-402 146.5,-402 140.5,-396 140.5,-390 140.5,-390 140.5,-378 140.5,-378 140.5,-372 146.5,-366 152.5,-366 152.5,-366 326.5,-366 326.5,-366 332.5,-366 338.5,-372 338.5,-378 338.5,-378 338.5,-390 338.5,-390 338.5,-396 332.5,-402 326.5,-402"/>
+<text text-anchor="middle" x="239.5" y="-380.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Lower driver sets IoStatus</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M305.5,-341C305.5,-341 173.5,-341 173.5,-341 167.5,-341 161.5,-335 161.5,-329 161.5,-329 161.5,-317 161.5,-317 161.5,-311 167.5,-305 173.5,-305 173.5,-305 305.5,-305 305.5,-305 311.5,-305 317.5,-311 317.5,-317 317.5,-317 317.5,-329 317.5,-329 317.5,-335 311.5,-341 305.5,-341"/>
+<text text-anchor="middle" x="239.5" y="-319.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">IoCompleteRequest</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M239.5,-365.93C239.5,-360.36 239.5,-354.05 239.5,-348.06"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="241.81,-347.83 239.5,-341.23 237.19,-347.83 241.81,-347.83"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M314.5,-280C314.5,-280 164.5,-280 164.5,-280 158.5,-280 152.5,-274 152.5,-268 152.5,-268 152.5,-246 152.5,-246 152.5,-240 158.5,-234 164.5,-234 164.5,-234 314.5,-234 314.5,-234 320.5,-234 326.5,-240 326.5,-246 326.5,-246 326.5,-268 326.5,-268 326.5,-274 320.5,-280 314.5,-280"/>
+<text text-anchor="middle" x="239.5" y="-260.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Visit next higher stack</text>
+<text text-anchor="middle" x="239.5" y="-246.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">location</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M239.5,-304.85C239.5,-299.42 239.5,-293.26 239.5,-287.23"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="241.81,-286.86 239.5,-280.26 237.19,-286.86 241.81,-286.86"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M189,-199C189,-199 12,-199 12,-199 6,-199 0,-193 0,-187 0,-187 0,-165 0,-165 0,-159 6,-153 12,-153 12,-153 189,-153 189,-153 195,-153 201,-159 201,-165 201,-165 201,-187 201,-187 201,-193 195,-199 189,-199"/>
+<text text-anchor="middle" x="100.5" y="-179.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Invoke eligible completion</text>
+<text text-anchor="middle" x="100.5" y="-165.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">routine</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M169.58,-233.99C148.81,-227.45 131.5,-222 131.5,-222 131.5,-222 126,-214.02 119.63,-204.77"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="121.46,-203.36 115.82,-199.24 117.66,-205.98 121.46,-203.36"/>
+<text text-anchor="middle" x="178.5" y="-214" font-family="DejaVu Sans" font-size="10.00" fill="#355663">callback registered</text>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M296.5,-107C296.5,-107 182.5,-107 182.5,-107 176.5,-107 170.5,-101 170.5,-95 170.5,-95 170.5,-83 170.5,-83 170.5,-77 176.5,-71 182.5,-71 182.5,-71 296.5,-71 296.5,-71 302.5,-71 308.5,-77 308.5,-83 308.5,-83 308.5,-95 308.5,-95 308.5,-101 302.5,-107 296.5,-107"/>
+<text text-anchor="middle" x="239.5" y="-85.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Continue unwind</text>
+</g>
+<!-- n2&#45;&gt;n4 -->
+<g id="edge6" class="edge">
+<title>n2-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M239.5,-233.96C239.5,-202.8 239.5,-146.1 239.5,-113.94"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="241.81,-113.69 239.5,-107.09 237.19,-113.69 241.81,-113.69"/>
+<text text-anchor="middle" x="267.5" y="-173.5" font-family="DejaVu Sans" font-size="10.00" fill="#355663">no callback</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n3-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M138.21,-152.89C149.29,-146.4 158.5,-141 158.5,-141 158.5,-141 182.5,-119 182.5,-119 182.5,-119 190.26,-115.05 200.05,-110.07"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="201.18,-112.09 206.01,-107.04 199.08,-107.97 201.18,-112.09"/>
+<text text-anchor="middle" x="204" y="-127.5" font-family="DejaVu Sans" font-size="10.00" fill="#355663">continue</text>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#e1eee9" stroke="#77a393" d="M134,-107C134,-107 17,-107 17,-107 11,-107 5,-101 5,-95 5,-95 5,-83 5,-83 5,-77 11,-71 17,-71 17,-71 134,-71 134,-71 140,-71 146,-77 146,-83 146,-83 146,-95 146,-95 146,-101 140,-107 134,-107"/>
+<text text-anchor="middle" x="75.5" y="-85.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Driver retains IRP</text>
+</g>
+<!-- n3&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n3-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M84.89,-152.89C80.31,-146.4 76.5,-141 76.5,-141 76.5,-141 76.23,-127.27 75.97,-114.05"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="78.28,-113.82 75.84,-107.27 73.66,-113.91 78.28,-113.82"/>
+<text text-anchor="middle" x="117.5" y="-133" font-family="DejaVu Sans" font-size="10.00" fill="#355663">more processing</text>
+<text text-anchor="middle" x="117.5" y="-122" font-family="DejaVu Sans" font-size="10.00" fill="#355663">required</text>
+</g>
+<!-- n4&#45;&gt;n2 -->
+<g id="edge7" class="edge">
+<title>n4-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M255.9,-107.22C273.66,-125.87 299.5,-153 299.5,-153 299.5,-153 299.5,-199 299.5,-199 299.5,-199 283.25,-214.44 267.67,-229.24"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="266.06,-227.58 262.87,-233.8 269.25,-230.93 266.06,-227.58"/>
+<text text-anchor="middle" x="336" y="-173.5" font-family="DejaVu Sans" font-size="10.00" fill="#355663">more locations</text>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#e1eee9" stroke="#77a393" d="M312,-36C312,-36 167,-36 167,-36 161,-36 155,-30 155,-24 155,-24 155,-12 155,-12 155,-6 161,0 167,0 167,0 312,0 312,0 318,0 324,-6 324,-12 324,-12 324,-24 324,-24 324,-30 318,-36 312,-36"/>
+<text text-anchor="middle" x="239.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Final request delivery</text>
+</g>
+<!-- n4&#45;&gt;n6 -->
+<g id="edge8" class="edge">
+<title>n4-&gt;n6</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M239.5,-70.94C239.5,-62.55 239.5,-52.28 239.5,-43.1"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="241.81,-42.94 239.5,-36.34 237.19,-42.94 241.81,-42.94"/>
+<text text-anchor="middle" x="259" y="-51" font-family="DejaVu Sans" font-size="10.00" fill="#355663">finished</text>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">How IRP completion unwinds</text><line x1="22" x2="621.6949999999999" y1="60" y2="60" stroke="#b6ced2"/></svg>

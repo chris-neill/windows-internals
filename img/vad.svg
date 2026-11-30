@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 672.4 393.2" width="672" height="393"><title>Searching a virtual address descriptor tree</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="628.37" height="298.22" viewBox="0.00 0.00 405.40 192.40" x="22.0" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 185.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M276,-178C276,-178 114,-178 114,-178 108,-178 102,-172 102,-166 102,-166 102,-154 102,-154 102,-148 108,-142 114,-142 114,-142 276,-142 276,-142 282,-142 288,-148 288,-154 288,-154 288,-166 288,-166 288,-172 282,-178 276,-178"/>
+<text text-anchor="middle" x="195" y="-156.6" font-family="DejaVu Sans" font-size="13.00" fill="white">VPN range 0x400–0x4FF</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M174,-107C174,-107 12,-107 12,-107 6,-107 0,-101 0,-95 0,-95 0,-83 0,-83 0,-77 6,-71 12,-71 12,-71 174,-71 174,-71 180,-71 186,-77 186,-83 186,-83 186,-95 186,-95 186,-101 180,-107 174,-107"/>
+<text text-anchor="middle" x="93" y="-85.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">VPN range 0x100–0x1FF</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M169.79,-141.94C155.93,-132.57 138.63,-120.87 123.97,-110.95"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="125.04,-108.88 118.28,-107.1 122.45,-112.71 125.04,-108.88"/>
+<text text-anchor="middle" x="165" y="-122" font-family="DejaVu Sans" font-size="10.00" fill="#355663">lower</text>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M379,-107C379,-107 217,-107 217,-107 211,-107 205,-101 205,-95 205,-95 205,-83 205,-83 205,-77 211,-71 217,-71 217,-71 379,-71 379,-71 385,-71 391,-77 391,-83 391,-83 391,-95 391,-95 391,-101 385,-107 379,-107"/>
+<text text-anchor="middle" x="298" y="-85.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">VPN range 0x800–0x8FF</text>
+</g>
+<!-- n0&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n0-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M220.46,-141.94C234.45,-132.57 251.92,-120.87 266.73,-110.95"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="268.28,-112.69 272.48,-107.1 265.71,-108.85 268.28,-112.69"/>
+<text text-anchor="middle" x="268.5" y="-122" font-family="DejaVu Sans" font-size="10.00" fill="#355663">higher</text>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#e1eee9" stroke="#77a393" d="M174,-36C174,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 174,0 174,0 180,0 186,-6 186,-12 186,-12 186,-24 186,-24 186,-30 180,-36 174,-36"/>
+<text text-anchor="middle" x="93" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">VPN range 0x200–0x2FF</text>
+</g>
+<!-- n1&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n1-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M93,-70.94C93,-62.55 93,-52.28 93,-43.1"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="95.31,-42.94 93,-36.34 90.69,-42.94 95.31,-42.94"/>
+<text text-anchor="middle" x="108.5" y="-51" font-family="DejaVu Sans" font-size="10.00" fill="#355663">higher</text>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#e1eee9" stroke="#77a393" d="M379,-36C379,-36 217,-36 217,-36 211,-36 205,-30 205,-24 205,-24 205,-12 205,-12 205,-6 211,0 217,0 217,0 379,0 379,0 385,0 391,-6 391,-12 391,-12 391,-24 391,-24 391,-30 385,-36 379,-36"/>
+<text text-anchor="middle" x="298" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">VPN range 0x600–0x6FF</text>
+</g>
+<!-- n2&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n2-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M298,-70.94C298,-62.55 298,-52.28 298,-43.1"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="300.31,-42.94 298,-36.34 295.69,-42.94 300.31,-42.94"/>
+<text text-anchor="middle" x="312" y="-51" font-family="DejaVu Sans" font-size="10.00" fill="#355663">lower</text>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">Searching a virtual address descriptor tree</text><line x1="22" x2="650.37" y1="60" y2="60" stroke="#b6ced2"/></svg>

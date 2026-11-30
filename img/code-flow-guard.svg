@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550.0 487.8" width="550" height="488"><title>Checking an indirect call target</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="457.87" height="392.77000000000004" viewBox="0.00 0.00 295.40 253.40" x="46.065" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 246.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M205.5,-239C205.5,-239 58.5,-239 58.5,-239 52.5,-239 46.5,-233 46.5,-227 46.5,-227 46.5,-215 46.5,-215 46.5,-209 52.5,-203 58.5,-203 58.5,-203 205.5,-203 205.5,-203 211.5,-203 217.5,-209 217.5,-215 217.5,-215 217.5,-227 217.5,-227 217.5,-233 211.5,-239 205.5,-239"/>
+<text text-anchor="middle" x="132" y="-217.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Instrumented call site</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M199.5,-178C199.5,-178 64.5,-178 64.5,-178 58.5,-178 52.5,-172 52.5,-166 52.5,-166 52.5,-154 52.5,-154 52.5,-148 58.5,-142 64.5,-142 64.5,-142 199.5,-142 199.5,-142 205.5,-142 211.5,-148 211.5,-154 211.5,-154 211.5,-166 211.5,-166 211.5,-172 205.5,-178 199.5,-178"/>
+<text text-anchor="middle" x="132" y="-156.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Load target address</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M132,-202.93C132,-197.36 132,-191.05 132,-185.06"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="134.31,-184.83 132,-178.23 129.69,-184.83 134.31,-184.83"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M225,-117C225,-117 39,-117 39,-117 33,-117 27,-111 27,-105 27,-105 27,-83 27,-83 27,-77 33,-71 39,-71 39,-71 225,-71 225,-71 231,-71 237,-77 237,-83 237,-83 237,-105 237,-105 237,-111 231,-117 225,-117"/>
+<text text-anchor="middle" x="132" y="-97.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Validate target against CFG</text>
+<text text-anchor="middle" x="132" y="-83.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">metadata</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M132,-141.85C132,-136.42 132,-130.26 132,-124.23"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="134.31,-123.86 132,-117.26 129.69,-123.86 134.31,-123.86"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#e1eee9" stroke="#77a393" d="M102,-36C102,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 102,0 102,0 108,0 114,-6 114,-12 114,-12 114,-24 114,-24 114,-30 108,-36 102,-36"/>
+<text text-anchor="middle" x="57" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Invoke target</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M109.5,-70.8C99.94,-61.37 88.84,-50.41 79.3,-41.01"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="80.8,-39.24 74.48,-36.25 77.56,-42.53 80.8,-39.24"/>
+<text text-anchor="middle" x="109.5" y="-51" font-family="DejaVu Sans" font-size="10.00" fill="#355663">valid</text>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#e1eee9" stroke="#77a393" d="M269,-36C269,-36 145,-36 145,-36 139,-36 133,-30 133,-24 133,-24 133,-12 133,-12 133,-6 139,0 145,0 145,0 269,0 269,0 275,0 281,-6 281,-12 281,-12 281,-24 281,-24 281,-30 275,-36 269,-36"/>
+<text text-anchor="middle" x="207" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Terminate process</text>
+</g>
+<!-- n2&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n2-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M154.5,-70.8C164.06,-61.37 175.16,-50.41 184.7,-41.01"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="186.44,-42.53 189.52,-36.25 183.2,-39.24 186.44,-42.53"/>
+<text text-anchor="middle" x="193" y="-51" font-family="DejaVu Sans" font-size="10.00" fill="#355663">invalid</text>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">Checking an indirect call target</text><line x1="22" x2="528" y1="60" y2="60" stroke="#b6ced2"/></svg>

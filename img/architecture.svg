@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550.0 786.9" width="550" height="787"><title>Windows execution layers</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="402.84499999999997" height="691.92" viewBox="0.00 0.00 259.90 446.40" x="73.57750000000001" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 439.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M196,-432C196,-432 112,-432 112,-432 106,-432 100,-426 100,-420 100,-420 100,-408 100,-408 100,-402 106,-396 112,-396 112,-396 196,-396 196,-396 202,-396 208,-402 208,-408 208,-408 208,-420 208,-420 208,-426 202,-432 196,-432"/>
+<text text-anchor="middle" x="154" y="-410.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Applications</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M174,-361C174,-361 12,-361 12,-361 6,-361 0,-355 0,-349 0,-349 0,-327 0,-327 0,-321 6,-315 12,-315 12,-315 174,-315 174,-315 180,-315 186,-321 186,-327 186,-327 186,-349 186,-349 186,-355 180,-361 174,-361"/>
+<text text-anchor="middle" x="93" y="-341.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Environment subsystem</text>
+<text text-anchor="middle" x="93" y="-327.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">servers</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge2" class="edge">
+<title>n0-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M139.85,-395.84C132.67,-387.12 123.76,-376.31 115.65,-366.48"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="117.22,-364.75 111.24,-361.13 113.66,-367.69 117.22,-364.75"/>
+<text text-anchor="middle" x="137" y="-376" font-family="DejaVu Sans" font-size="10.00" fill="#355663">IPC</text>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M226,-290C226,-290 82,-290 82,-290 76,-290 70,-284 70,-278 70,-278 70,-266 70,-266 70,-260 76,-254 82,-254 82,-254 226,-254 226,-254 232,-254 238,-260 238,-266 238,-266 238,-278 238,-278 238,-284 232,-290 226,-290"/>
+<text text-anchor="middle" x="154" y="-268.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Windows API libraries</text>
+</g>
+<!-- n0&#45;&gt;n2 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M167.42,-395.97C179.38,-380.81 195,-361 195,-361 195,-361 195,-315 195,-315 195,-315 185.42,-305.19 175.52,-295.05"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="176.94,-293.19 170.68,-290.08 173.63,-296.42 176.94,-293.19"/>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge3" class="edge">
+<title>n1-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M113.99,-314.97C120.14,-308.52 126.87,-301.46 133.02,-295.01"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="134.71,-296.59 137.59,-290.21 131.37,-293.4 134.71,-296.59"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M222.5,-229C222.5,-229 85.5,-229 85.5,-229 79.5,-229 73.5,-223 73.5,-217 73.5,-217 73.5,-205 73.5,-205 73.5,-199 79.5,-193 85.5,-193 85.5,-193 222.5,-193 222.5,-193 228.5,-193 234.5,-199 234.5,-205 234.5,-205 234.5,-217 234.5,-217 234.5,-223 228.5,-229 222.5,-229"/>
+<text text-anchor="middle" x="154" y="-207.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Native service stubs</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge4" class="edge">
+<title>n2-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M154,-253.93C154,-248.36 154,-242.05 154,-236.06"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="156.31,-235.83 154,-229.23 151.69,-235.83 156.31,-235.83"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M217,-158C217,-158 91,-158 91,-158 85,-158 79,-152 79,-146 79,-146 79,-134 79,-134 79,-128 85,-122 91,-122 91,-122 217,-122 217,-122 223,-122 229,-128 229,-134 229,-134 229,-146 229,-146 229,-152 223,-158 217,-158"/>
+<text text-anchor="middle" x="154" y="-136.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Executive services</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge5" class="edge">
+<title>n3-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M154,-192.94C154,-184.55 154,-174.28 154,-165.1"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="156.31,-164.94 154,-158.34 151.69,-164.94 156.31,-164.94"/>
+<text text-anchor="middle" x="182.5" y="-173" font-family="DejaVu Sans" font-size="10.00" fill="#355663">system call</text>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M206.5,-97C206.5,-97 101.5,-97 101.5,-97 95.5,-97 89.5,-91 89.5,-85 89.5,-85 89.5,-73 89.5,-73 89.5,-67 95.5,-61 101.5,-61 101.5,-61 206.5,-61 206.5,-61 212.5,-61 218.5,-67 218.5,-73 218.5,-73 218.5,-85 218.5,-85 218.5,-91 212.5,-97 206.5,-97"/>
+<text text-anchor="middle" x="154" y="-75.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Kernel and HAL</text>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge6" class="edge">
+<title>n4-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M154,-121.93C154,-116.36 154,-110.05 154,-104.06"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="156.31,-103.83 154,-97.23 151.69,-103.83 156.31,-103.83"/>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#e1eee9" stroke="#77a393" d="M233.5,-36C233.5,-36 74.5,-36 74.5,-36 68.5,-36 62.5,-30 62.5,-24 62.5,-24 62.5,-12 62.5,-12 62.5,-6 68.5,0 74.5,0 74.5,0 233.5,0 233.5,0 239.5,0 245.5,-6 245.5,-12 245.5,-12 245.5,-24 245.5,-24 245.5,-30 239.5,-36 233.5,-36"/>
+<text text-anchor="middle" x="154" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Devices and processors</text>
+</g>
+<!-- n5&#45;&gt;n6 -->
+<g id="edge7" class="edge">
+<title>n5-&gt;n6</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M154,-60.93C154,-55.36 154,-49.05 154,-43.06"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="156.31,-42.83 154,-36.23 151.69,-42.83 156.31,-42.83"/>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">Windows execution layers</text><line x1="22" x2="528" y1="60" y2="60" stroke="#b6ced2"/></svg>

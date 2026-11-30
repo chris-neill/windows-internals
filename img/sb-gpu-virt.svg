@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570.1 560.6" width="570" height="561"><title>GPU sharing in Windows Sandbox</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="526.0699999999999" height="465.62" viewBox="0.00 0.00 339.40 300.40" x="22.0" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 293.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M129,-166C129,-166 12,-166 12,-166 6,-166 0,-160 0,-154 0,-154 0,-142 0,-142 0,-136 6,-130 12,-130 12,-130 129,-130 129,-130 135,-130 141,-136 141,-142 141,-142 141,-154 141,-154 141,-160 135,-166 129,-166"/>
+<text text-anchor="middle" x="70.5" y="-144.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Host applications</text>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M241,-106C241,-106 72,-106 72,-106 66,-106 60,-100 60,-94 60,-94 60,-72 60,-72 60,-66 66,-60 72,-60 72,-60 241,-60 241,-60 247,-60 253,-66 253,-72 253,-72 253,-94 253,-94 253,-100 247,-106 241,-106"/>
+<text text-anchor="middle" x="156.5" y="-86.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Host graphics scheduling</text>
+<text text-anchor="middle" x="156.5" y="-72.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">and drivers</text>
+</g>
+<!-- n0&#45;&gt;n4 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M94,-129.78C102.24,-123.75 111.68,-116.83 120.7,-110.23"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="122.28,-111.93 126.24,-106.17 119.55,-108.2 122.28,-111.93"/>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#225563" stroke="#7298a7" d="M311,-286C311,-286 174,-286 174,-286 168,-286 162,-280 162,-274 162,-274 162,-262 162,-262 162,-256 168,-250 174,-250 174,-250 311,-250 311,-250 317,-250 323,-256 323,-262 323,-262 323,-274 323,-274 323,-280 317,-286 311,-286"/>
+<text text-anchor="middle" x="242.5" y="-264.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Sandbox application</text>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M313,-226C313,-226 172,-226 172,-226 166,-226 160,-220 160,-214 160,-214 160,-202 160,-202 160,-196 166,-190 172,-190 172,-190 313,-190 313,-190 319,-190 325,-196 325,-202 325,-202 325,-214 325,-214 325,-220 319,-226 313,-226"/>
+<text text-anchor="middle" x="242.5" y="-204.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Guest graphics stack</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M242.5,-249.91C242.5,-244.65 242.5,-238.75 242.5,-233.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="244.81,-232.77 242.5,-226.17 240.19,-232.77 244.81,-232.77"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M313,-166C313,-166 172,-166 172,-166 166,-166 160,-160 160,-154 160,-154 160,-142 160,-142 160,-136 166,-130 172,-130 172,-130 313,-130 313,-130 319,-130 325,-136 325,-142 325,-142 325,-154 325,-154 325,-160 319,-166 313,-166"/>
+<text text-anchor="middle" x="242.5" y="-144.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Virtual GPU interface</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M242.5,-189.91C242.5,-184.65 242.5,-178.75 242.5,-173.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="244.81,-172.77 242.5,-166.17 240.19,-172.77 244.81,-172.77"/>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n3-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M219,-129.78C210.76,-123.75 201.32,-116.83 192.3,-110.23"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="193.45,-108.2 186.76,-106.17 190.72,-111.93 193.45,-108.2"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#e1eee9" stroke="#77a393" d="M200,-36C200,-36 113,-36 113,-36 107,-36 101,-30 101,-24 101,-24 101,-12 101,-12 101,-6 107,0 113,0 113,0 200,0 200,0 206,0 212,-6 212,-12 212,-12 212,-24 212,-24 212,-30 206,-36 200,-36"/>
+<text text-anchor="middle" x="156.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Physical GPU</text>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n4-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M156.5,-59.97C156.5,-54.48 156.5,-48.57 156.5,-42.99"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="158.81,-42.76 156.5,-36.16 154.19,-42.76 158.81,-42.76"/>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">GPU sharing in Windows Sandbox</text><line x1="22" x2="548.0699999999999" y1="60" y2="60" stroke="#b6ced2"/></svg>

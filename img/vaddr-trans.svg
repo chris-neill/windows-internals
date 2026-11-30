@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550.0 597.8" width="550" height="598"><title>Two-level x86 translation without PAE</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="273.42" height="502.82" viewBox="0.00 0.00 176.40 324.40" x="138.29" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 317.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M111,-310C111,-310 51,-310 51,-310 45,-310 39,-304 39,-298 39,-298 39,-286 39,-286 39,-280 45,-274 51,-274 51,-274 111,-274 111,-274 117,-274 123,-280 123,-286 123,-286 123,-298 123,-298 123,-304 117,-310 111,-310"/>
+<text text-anchor="middle" x="81" y="-288.6" font-family="DejaVu Sans" font-size="13.00" fill="white">CR3 root</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M150,-239C150,-239 12,-239 12,-239 6,-239 0,-233 0,-227 0,-227 0,-215 0,-215 0,-209 6,-203 12,-203 12,-203 150,-203 150,-203 156,-203 162,-209 162,-215 162,-215 162,-227 162,-227 162,-233 156,-239 150,-239"/>
+<text text-anchor="middle" x="81" y="-217.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Page-directory entry</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M81,-273.94C81,-265.55 81,-255.28 81,-246.1"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="83.31,-245.94 81,-239.34 78.69,-245.94 83.31,-245.94"/>
+<text text-anchor="middle" x="106.5" y="-254" font-family="DejaVu Sans" font-size="10.00" fill="#355663">bits 31–22</text>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M137,-168C137,-168 25,-168 25,-168 19,-168 13,-162 13,-156 13,-156 13,-144 13,-144 13,-138 19,-132 25,-132 25,-132 137,-132 137,-132 143,-132 149,-138 149,-144 149,-144 149,-156 149,-156 149,-162 143,-168 137,-168"/>
+<text text-anchor="middle" x="81" y="-146.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Page-table entry</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M81,-202.94C81,-194.55 81,-184.28 81,-175.1"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="83.31,-174.94 81,-168.34 78.69,-174.94 83.31,-174.94"/>
+<text text-anchor="middle" x="106.5" y="-183" font-family="DejaVu Sans" font-size="10.00" fill="#355663">bits 21–12</text>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M149.5,-107C149.5,-107 12.5,-107 12.5,-107 6.5,-107 0.5,-101 0.5,-95 0.5,-95 0.5,-83 0.5,-83 0.5,-77 6.5,-71 12.5,-71 12.5,-71 149.5,-71 149.5,-71 155.5,-71 161.5,-77 161.5,-83 161.5,-83 161.5,-95 161.5,-95 161.5,-101 155.5,-107 149.5,-107"/>
+<text text-anchor="middle" x="81" y="-85.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Physical page frame</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M81,-131.93C81,-126.36 81,-120.05 81,-114.06"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="83.31,-113.83 81,-107.23 78.69,-113.83 83.31,-113.83"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#e1eee9" stroke="#77a393" d="M125.5,-36C125.5,-36 36.5,-36 36.5,-36 30.5,-36 24.5,-30 24.5,-24 24.5,-24 24.5,-12 24.5,-12 24.5,-6 30.5,0 36.5,0 36.5,0 125.5,0 125.5,0 131.5,0 137.5,-6 137.5,-12 137.5,-12 137.5,-24 137.5,-24 137.5,-30 131.5,-36 125.5,-36"/>
+<text text-anchor="middle" x="81" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Byte address</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n3-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M81,-70.94C81,-62.55 81,-52.28 81,-43.1"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="83.31,-42.94 81,-36.34 78.69,-42.94 83.31,-42.94"/>
+<text text-anchor="middle" x="108.5" y="-51" font-family="DejaVu Sans" font-size="10.00" fill="#355663">offset 11–0</text>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">Two-level x86 translation without PAE</text><line x1="22" x2="528" y1="60" y2="60" stroke="#b6ced2"/></svg>

@@ -1,0 +1,17 @@
+# Image callback
+
+[Chapter 03 — Process and Thread Lifecycles, Images, and Notifications](../../03-process-and-thread-lifecycles-images-and-notifications.md)
+
+A driver registers for [image](image-file-format.md) mappings with `PsSetLoadImageNotifyRoutine`. For a user image, the callback receives the target process ID and an `IMAGE_INFO` whose `ImageBase` and `ImageSize` describe the mapping. The optional `FullImageName` argument can be NULL. Initialization, successful completion of a loader operation, and execution of a particular routine each require separate evidence.[^sym-16]
+
+On Windows 11 build 26200.8737, `PsCallImageNotifyRoutines` contains both image-load logging and a callback-block reference/dispatch path. A trace reporting a load and a driver's image-load callback can describe one mapping through different observation points. Count the mapping by process lifetime, image base and load time before treating those records as separate loads.[^nt-evidence-3]
+
+Use the mapping base and size in `IMAGE_INFO` to locate the image in the reported address space. To investigate a driver unloading while notifications are active, follow the callback registration itself. In my callback example, `DriverUnload` passes the address of `ImageNotify` to `PsRemoveLoadImageNotifyRoutine`, matching the address used at registration. In build 26200.8737 the matching registration is removed from the callback array, and the kernel waits for outstanding references to drain before freeing the callback block. A thread stopped in that rundown wait may be waiting for an invocation already in progress. Successful removal establishes that this registration has drained. Pending I/O completions have a separate lifetime.[^image-removal]
+
+[Microsoft Learn — Load-image notification arguments](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/ntddk/nc-ntddk-pload_image_notify_routine)
+
+[^sym-16]: Implementation entry point — `nt!PsSetLoadImageNotifyRoutine`, line 1,164,385 in `ntoskrnl.26200.8737.c`.
+
+[^nt-evidence-3]: `ntoskrnl.26200.8737.c`, `nt!PsCallImageNotifyRoutines` (line 1,507,356).
+
+[^image-removal]: Windows 11 x64 export, `nt!PsRemoveLoadImageNotifyRoutine`, line 1,837,540 in `ntoskrnl.26200.8737.c`. [Image-notification removal contract](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/ntddk/nf-ntddk-psremoveloadimagenotifyroutine)

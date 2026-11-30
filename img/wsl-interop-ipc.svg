@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 743.7 408.7" width="744" height="409"><title>WSL 1 instance control and IPC</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="699.67" height="313.72" viewBox="0.00 0.00 451.40 202.40" x="22.0" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 195.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M124.5,-188C124.5,-188 22.5,-188 22.5,-188 16.5,-188 10.5,-182 10.5,-176 10.5,-176 10.5,-164 10.5,-164 10.5,-158 16.5,-152 22.5,-152 22.5,-152 124.5,-152 124.5,-152 130.5,-152 136.5,-158 136.5,-164 136.5,-164 136.5,-176 136.5,-176 136.5,-182 130.5,-188 124.5,-188"/>
+<text text-anchor="middle" x="73.5" y="-166.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Windows client</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M101,-112C101,-112 12,-112 12,-112 6,-112 0,-106 0,-100 0,-100 0,-88 0,-88 0,-82 6,-76 12,-76 12,-76 101,-76 101,-76 107,-76 113,-82 113,-88 113,-88 113,-100 113,-100 113,-106 107,-112 101,-112"/>
+<text text-anchor="middle" x="56.5" y="-90.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">LxssManager</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M69.56,-151.84C67.28,-141.94 64.39,-129.35 61.91,-118.53"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="64.15,-117.99 60.42,-112.07 59.65,-119.02 64.15,-117.99"/>
+<text text-anchor="middle" x="79.5" y="-132" font-family="DejaVu Sans" font-size="10.00" fill="#355663">COM</text>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M318.5,-117C318.5,-117 144.5,-117 144.5,-117 138.5,-117 132.5,-111 132.5,-105 132.5,-105 132.5,-83 132.5,-83 132.5,-77 138.5,-71 144.5,-71 144.5,-71 318.5,-71 318.5,-71 324.5,-71 330.5,-77 330.5,-83 330.5,-83 330.5,-105 330.5,-105 330.5,-111 324.5,-117 318.5,-117"/>
+<text text-anchor="middle" x="231.5" y="-97.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Named or anonymous IPC</text>
+<text text-anchor="middle" x="231.5" y="-83.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">endpoint</text>
+</g>
+<!-- n0&#45;&gt;n5 -->
+<g id="edge6" class="edge">
+<title>n0-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M108.32,-151.8C130.28,-140.96 154.5,-129 154.5,-129 154.5,-129 163.36,-125.09 175.08,-119.91"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="176.33,-121.89 181.43,-117.11 174.46,-117.66 176.33,-121.89"/>
+<text text-anchor="middle" x="191" y="-132" font-family="DejaVu Sans" font-size="10.00" fill="#355663">client endpoint</text>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#e1eee9" stroke="#77a393" d="M327,-36C327,-36 136,-36 136,-36 130,-36 124,-30 124,-24 124,-24 124,-12 124,-12 124,-6 130,0 136,0 136,0 327,0 327,0 333,0 339,-6 339,-12 339,-12 339,-24 339,-24 339,-30 333,-36 327,-36"/>
+<text text-anchor="middle" x="231.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Instance bus in LXSS/LxCore</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M94.68,-75.99C123.29,-63.24 157.5,-48 157.5,-48 157.5,-48 168.34,-43.75 181.73,-38.51"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="182.72,-40.6 188.03,-36.04 181.04,-36.29 182.72,-40.6"/>
+<text text-anchor="middle" x="192.5" y="-51" font-family="DejaVu Sans" font-size="10.00" fill="#355663">device control</text>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#225563" stroke="#7298a7" d="M425,-112C425,-112 362,-112 362,-112 356,-112 350,-106 350,-100 350,-100 350,-88 350,-88 350,-82 356,-76 362,-76 362,-76 425,-76 425,-76 431,-76 437,-82 437,-88 437,-88 437,-100 437,-100 437,-106 431,-112 425,-112"/>
+<text text-anchor="middle" x="393.5" y="-90.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Linux init</text>
+</g>
+<!-- n3&#45;&gt;n2 -->
+<g id="edge3" class="edge">
+<title>n3-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M355.93,-75.84C331.8,-64.82 300.37,-50.46 275.14,-38.94"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="275.83,-36.71 268.87,-36.07 273.91,-40.91 275.83,-36.71"/>
+<text text-anchor="middle" x="358" y="-51" font-family="DejaVu Sans" font-size="10.00" fill="#355663">instance channel</text>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#225563" stroke="#7298a7" d="M289.5,-188C289.5,-188 173.5,-188 173.5,-188 167.5,-188 161.5,-182 161.5,-176 161.5,-176 161.5,-164 161.5,-164 161.5,-158 167.5,-152 173.5,-152 173.5,-152 289.5,-152 289.5,-152 295.5,-152 301.5,-158 301.5,-164 301.5,-164 301.5,-176 301.5,-176 301.5,-182 295.5,-188 289.5,-188"/>
+<text text-anchor="middle" x="231.5" y="-166.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Linux application</text>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge4" class="edge">
+<title>n4-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M231.5,-151.84C231.5,-143.52 231.5,-133.31 231.5,-123.85"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="233.81,-123.73 231.5,-117.13 229.19,-123.73 233.81,-123.73"/>
+</g>
+<!-- n5&#45;&gt;n2 -->
+<g id="edge5" class="edge">
+<title>n5-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M231.5,-70.8C231.5,-62.06 231.5,-52.01 231.5,-43.1"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="233.81,-42.85 231.5,-36.25 229.19,-42.85 233.81,-42.85"/>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">WSL 1 instance control and IPC</text><line x1="22" x2="721.67" y1="60" y2="60" stroke="#b6ced2"/></svg>

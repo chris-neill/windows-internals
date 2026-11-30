@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864.0 248.1" width="864" height="248"><title>Sandbox memory sharing</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="819.9999999999999" height="153.09040161265312" viewBox="0.00 0.00 644.90 120.40" x="22.0" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 113.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M275,-106C275,-106 180,-106 180,-106 174,-106 168,-100 168,-94 168,-94 168,-82 168,-82 168,-76 174,-70 180,-70 180,-70 275,-70 275,-70 281,-70 287,-76 287,-82 287,-82 287,-94 287,-94 287,-100 281,-106 275,-106"/>
+<text text-anchor="middle" x="227.5" y="-84.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Host mapping</text>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#e1eee9" stroke="#77a393" d="M407,-41C407,-41 234,-41 234,-41 228,-41 222,-35 222,-29 222,-29 222,-17 222,-17 222,-11 228,-5 234,-5 234,-5 407,-5 407,-5 413,-5 419,-11 419,-17 419,-17 419,-29 419,-29 419,-35 413,-41 407,-41"/>
+<text text-anchor="middle" x="320.5" y="-19.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Identical immutable page</text>
+</g>
+<!-- n0&#45;&gt;n2 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M252.91,-69.78C264.19,-62.15 277.57,-53.08 289.43,-45.05"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="290.95,-46.81 295.12,-41.19 288.36,-42.98 290.95,-46.81"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#e1eee9" stroke="#77a393" d="M191,-41C191,-41 12,-41 12,-41 6,-41 0,-35 0,-29 0,-29 0,-17 0,-17 0,-11 6,-5 12,-5 12,-5 191,-5 191,-5 197,-5 203,-11 203,-17 203,-17 203,-29 203,-29 203,-35 197,-41 191,-41"/>
+<text text-anchor="middle" x="101.5" y="-19.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Host-private writable page</text>
+</g>
+<!-- n0&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n0-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M193.4,-69.95C177.43,-61.97 158.3,-52.4 141.64,-44.07"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="142.56,-41.95 135.62,-41.06 140.49,-46.08 142.56,-41.95"/>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#225563" stroke="#7298a7" d="M473,-106C473,-106 352,-106 352,-106 346,-106 340,-100 340,-94 340,-94 340,-82 340,-82 340,-76 346,-70 352,-70 352,-70 473,-70 473,-70 479,-70 485,-76 485,-82 485,-82 485,-94 485,-94 485,-100 479,-106 473,-106"/>
+<text text-anchor="middle" x="412.5" y="-84.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Sandbox mapping</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M387.36,-69.78C376.2,-62.15 362.97,-53.08 351.24,-45.05"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="352.36,-43.02 345.61,-41.19 349.75,-46.83 352.36,-43.02"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#e1eee9" stroke="#77a393" d="M618.5,-46C618.5,-46 450.5,-46 450.5,-46 444.5,-46 438.5,-40 438.5,-34 438.5,-34 438.5,-12 438.5,-12 438.5,-6 444.5,0 450.5,0 450.5,0 618.5,0 618.5,0 624.5,0 630.5,-6 630.5,-12 630.5,-12 630.5,-34 630.5,-34 630.5,-40 624.5,-46 618.5,-46"/>
+<text text-anchor="middle" x="534.5" y="-26.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Sandbox-private writable</text>
+<text text-anchor="middle" x="534.5" y="-12.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">page</text>
+</g>
+<!-- n1&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n1-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M445.51,-69.95C457.88,-63.57 472.2,-56.17 485.69,-49.21"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="487.01,-51.12 491.82,-46.04 484.89,-47.02 487.01,-51.12"/>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">Sandbox memory sharing</text><line x1="22" x2="841.9999999999999" y1="60" y2="60" stroke="#b6ced2"/></svg>

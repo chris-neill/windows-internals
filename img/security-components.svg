@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 842.9 545.1" width="843" height="545"><title>Security components and their roles</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="798.87" height="450.12" viewBox="0.00 0.00 515.40 290.40" x="22.0" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 283.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M271,-276C271,-276 149,-276 149,-276 143,-276 137,-270 137,-264 137,-264 137,-252 137,-252 137,-246 143,-240 149,-240 149,-240 271,-240 271,-240 277,-240 283,-246 283,-252 283,-252 283,-264 283,-264 283,-270 277,-276 271,-276"/>
+<text text-anchor="middle" x="210" y="-254.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Interactive sign-in</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M232,-216C232,-216 188,-216 188,-216 182,-216 176,-210 176,-204 176,-204 176,-192 176,-192 176,-186 182,-180 188,-180 188,-180 232,-180 232,-180 238,-180 244,-186 244,-192 244,-192 244,-204 244,-204 244,-210 238,-216 232,-216"/>
+<text text-anchor="middle" x="210" y="-194.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">LSASS</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M210,-239.91C210,-234.65 210,-228.75 210,-223.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="212.31,-222.77 210,-216.17 207.69,-222.77 212.31,-222.77"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M189,-156C189,-156 21,-156 21,-156 15,-156 9,-150 9,-144 9,-144 9,-132 9,-132 9,-126 15,-120 21,-120 21,-120 189,-120 189,-120 195,-120 201,-126 201,-132 201,-132 201,-144 201,-144 201,-150 195,-156 189,-156"/>
+<text text-anchor="middle" x="105" y="-134.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Authentication packages</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M179.06,-179.91C167.42,-173.48 154.06,-166.1 141.92,-159.4"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="142.97,-157.34 136.08,-156.17 140.74,-161.38 142.97,-157.34"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M401,-156C401,-156 235,-156 235,-156 229,-156 223,-150 223,-144 223,-144 223,-132 223,-132 223,-126 229,-120 235,-120 235,-120 401,-120 401,-120 407,-120 413,-126 413,-132 413,-132 413,-144 413,-144 413,-150 407,-156 401,-156"/>
+<text text-anchor="middle" x="318" y="-134.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Logon session and token</text>
+</g>
+<!-- n1&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n1-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M241.82,-179.91C253.8,-173.48 267.54,-166.1 280.02,-159.4"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="281.31,-161.32 286.03,-156.17 279.13,-157.25 281.31,-161.32"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#e1eee9" stroke="#77a393" d="M186,-96C186,-96 12,-96 12,-96 6,-96 0,-90 0,-84 0,-84 0,-72 0,-72 0,-66 6,-60 12,-60 12,-60 186,-60 186,-60 192,-60 198,-66 198,-72 198,-72 198,-84 198,-84 198,-90 192,-96 186,-96"/>
+<text text-anchor="middle" x="99" y="-74.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Account and policy stores</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M103.23,-119.91C102.68,-114.53 102.05,-108.49 101.46,-102.73"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="103.75,-102.49 100.78,-96.17 99.16,-102.97 103.75,-102.49"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M412.5,-96C412.5,-96 229.5,-96 229.5,-96 223.5,-96 217.5,-90 217.5,-84 217.5,-84 217.5,-72 217.5,-72 217.5,-66 223.5,-60 229.5,-60 229.5,-60 412.5,-60 412.5,-60 418.5,-60 424.5,-66 424.5,-72 424.5,-72 424.5,-84 424.5,-84 424.5,-90 418.5,-96 412.5,-96"/>
+<text text-anchor="middle" x="321" y="-74.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Security Reference Monitor</text>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n4-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M318.88,-119.91C319.16,-114.65 319.46,-108.75 319.75,-103.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="322.08,-102.88 320.11,-96.17 317.46,-102.64 322.08,-102.88"/>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#e1eee9" stroke="#77a393" d="M301.5,-36C301.5,-36 146.5,-36 146.5,-36 140.5,-36 134.5,-30 134.5,-24 134.5,-24 134.5,-12 134.5,-12 134.5,-6 140.5,0 146.5,0 146.5,0 301.5,0 301.5,0 307.5,0 313.5,-6 313.5,-12 313.5,-12 313.5,-24 313.5,-24 313.5,-30 307.5,-36 301.5,-36"/>
+<text text-anchor="middle" x="224" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Object access decision</text>
+</g>
+<!-- n5&#45;&gt;n6 -->
+<g id="edge6" class="edge">
+<title>n5-&gt;n6</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M292.42,-59.91C281.76,-53.54 269.55,-46.23 258.42,-39.58"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="259.56,-37.57 252.71,-36.17 257.19,-41.54 259.56,-37.57"/>
+</g>
+<!-- n7 -->
+<g id="node8" class="node">
+<title>n7</title>
+<path fill="#e1eee9" stroke="#77a393" d="M489,-36C489,-36 345,-36 345,-36 339,-36 333,-30 333,-24 333,-24 333,-12 333,-12 333,-6 339,0 345,0 345,0 489,0 489,0 495,0 501,-6 501,-12 501,-12 501,-24 501,-24 501,-30 495,-36 489,-36"/>
+<text text-anchor="middle" x="417" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Security audit events</text>
+</g>
+<!-- n5&#45;&gt;n7 -->
+<g id="edge7" class="edge">
+<title>n5-&gt;n7</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M349.28,-59.91C359.74,-53.6 371.7,-46.37 382.63,-39.76"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="384.13,-41.56 388.59,-36.17 381.74,-37.6 384.13,-41.56"/>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">Security components and their roles</text><line x1="22" x2="820.87" y1="60" y2="60" stroke="#b6ced2"/></svg>

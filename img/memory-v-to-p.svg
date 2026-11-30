@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 701.8 359.1" width="702" height="359"><title>Multiple virtual pages map into physical memory</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="657.8199999999999" height="264.12" viewBox="0.00 0.00 424.40 170.40" x="22.0" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 163.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M108,-156C108,-156 12,-156 12,-156 6,-156 0,-150 0,-144 0,-144 0,-132 0,-132 0,-126 6,-120 12,-120 12,-120 108,-120 108,-120 114,-120 120,-126 120,-132 120,-132 120,-144 120,-144 120,-150 114,-156 108,-156"/>
+<text text-anchor="middle" x="60" y="-134.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Virtual page A</text>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M94,-96C94,-96 54,-96 54,-96 48,-96 42,-90 42,-84 42,-84 42,-72 42,-72 42,-66 48,-60 54,-60 54,-60 94,-60 94,-60 100,-60 106,-66 106,-72 106,-72 106,-84 106,-84 106,-90 100,-96 94,-96"/>
+<text text-anchor="middle" x="74" y="-74.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">PTE A</text>
+</g>
+<!-- n0&#45;&gt;n3 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M64.12,-119.91C65.42,-114.53 66.88,-108.49 68.27,-102.73"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="70.55,-103.12 69.86,-96.17 66.06,-102.04 70.55,-103.12"/>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#225563" stroke="#7298a7" d="M386,-156C386,-156 290,-156 290,-156 284,-156 278,-150 278,-144 278,-144 278,-132 278,-132 278,-126 284,-120 290,-120 290,-120 386,-120 386,-120 392,-120 398,-126 398,-132 398,-132 398,-144 398,-144 398,-150 392,-156 386,-156"/>
+<text text-anchor="middle" x="338" y="-134.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Virtual page B</text>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M358,-96C358,-96 318,-96 318,-96 312,-96 306,-90 306,-84 306,-84 306,-72 306,-72 306,-66 312,-60 318,-60 318,-60 358,-60 358,-60 364,-60 370,-66 370,-72 370,-72 370,-84 370,-84 370,-90 364,-96 358,-96"/>
+<text text-anchor="middle" x="338" y="-74.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">PTE B</text>
+</g>
+<!-- n1&#45;&gt;n4 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M338,-119.91C338,-114.65 338,-108.75 338,-103.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="340.31,-102.77 338,-96.17 335.69,-102.77 340.31,-102.77"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#225563" stroke="#7298a7" d="M247,-156C247,-156 151,-156 151,-156 145,-156 139,-150 139,-144 139,-144 139,-132 139,-132 139,-126 145,-120 151,-120 151,-120 247,-120 247,-120 253,-120 259,-126 259,-132 259,-132 259,-144 259,-144 259,-150 253,-156 247,-156"/>
+<text text-anchor="middle" x="199" y="-134.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Virtual page C</text>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M191,-96C191,-96 151,-96 151,-96 145,-96 139,-90 139,-84 139,-84 139,-72 139,-72 139,-66 145,-60 151,-60 151,-60 191,-60 191,-60 197,-60 203,-66 203,-72 203,-72 203,-84 203,-84 203,-90 197,-96 191,-96"/>
+<text text-anchor="middle" x="171" y="-74.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">PTE C</text>
+</g>
+<!-- n2&#45;&gt;n5 -->
+<g id="edge3" class="edge">
+<title>n2-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M190.75,-119.91C188.1,-114.41 185.11,-108.23 182.28,-102.36"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="184.24,-101.11 179.29,-96.17 180.08,-103.11 184.24,-101.11"/>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#e1eee9" stroke="#77a393" d="M163,-36C163,-36 43,-36 43,-36 37,-36 31,-30 31,-24 31,-24 31,-12 31,-12 31,-6 37,0 43,0 43,0 163,0 163,0 169,0 175,-6 175,-12 175,-12 175,-24 175,-24 175,-30 169,-36 163,-36"/>
+<text text-anchor="middle" x="103" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Physical frame 17</text>
+</g>
+<!-- n3&#45;&gt;n6 -->
+<g id="edge4" class="edge">
+<title>n3-&gt;n6</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M82.54,-59.91C85.29,-54.41 88.39,-48.23 91.32,-42.36"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="93.53,-43.1 94.42,-36.17 89.4,-41.04 93.53,-43.1"/>
+</g>
+<!-- n7 -->
+<g id="node8" class="node">
+<title>n7</title>
+<path fill="#e1eee9" stroke="#77a393" d="M398,-36C398,-36 278,-36 278,-36 272,-36 266,-30 266,-24 266,-24 266,-12 266,-12 266,-6 272,0 278,0 278,0 398,0 398,0 404,0 410,-6 410,-12 410,-12 410,-24 410,-24 410,-30 404,-36 398,-36"/>
+<text text-anchor="middle" x="338" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Physical frame 42</text>
+</g>
+<!-- n4&#45;&gt;n7 -->
+<g id="edge5" class="edge">
+<title>n4-&gt;n7</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M338,-59.91C338,-54.65 338,-48.75 338,-43.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="340.31,-42.77 338,-36.17 335.69,-42.77 340.31,-42.77"/>
+</g>
+<!-- n5&#45;&gt;n6 -->
+<g id="edge6" class="edge">
+<title>n5-&gt;n6</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M150.97,-59.91C143.84,-53.83 135.71,-46.9 128.21,-40.5"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="129.65,-38.69 123.13,-36.17 126.65,-42.21 129.65,-38.69"/>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">Multiple virtual pages map into physical memory</text><line x1="22" x2="679.8199999999999" y1="60" y2="60" stroke="#b6ced2"/></svg>

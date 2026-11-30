@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 728.9 560.6" width="729" height="561"><title>How executive services share kernel facilities</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="684.9449999999999" height="465.62" viewBox="0.00 0.00 441.90 300.40" x="22.0" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 293.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M290.5,-286C290.5,-286 168.5,-286 168.5,-286 162.5,-286 156.5,-280 156.5,-274 156.5,-274 156.5,-262 156.5,-262 156.5,-256 162.5,-250 168.5,-250 168.5,-250 290.5,-250 290.5,-250 296.5,-250 302.5,-256 302.5,-262 302.5,-262 302.5,-274 302.5,-274 302.5,-280 296.5,-286 290.5,-286"/>
+<text text-anchor="middle" x="229.5" y="-264.6" font-family="DejaVu Sans" font-size="13.00" fill="white">User-mode clients</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M307.5,-226C307.5,-226 151.5,-226 151.5,-226 145.5,-226 139.5,-220 139.5,-214 139.5,-214 139.5,-202 139.5,-202 139.5,-196 145.5,-190 151.5,-190 151.5,-190 307.5,-190 307.5,-190 313.5,-190 319.5,-196 319.5,-202 319.5,-202 319.5,-214 319.5,-214 319.5,-220 313.5,-226 307.5,-226"/>
+<text text-anchor="middle" x="229.5" y="-204.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Native system services</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M229.5,-249.91C229.5,-244.65 229.5,-238.75 229.5,-233.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="231.81,-232.77 229.5,-226.17 227.19,-232.77 231.81,-232.77"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M127,-166C127,-166 12,-166 12,-166 6,-166 0,-160 0,-154 0,-154 0,-142 0,-142 0,-136 6,-130 12,-130 12,-130 127,-130 127,-130 133,-130 139,-136 139,-142 139,-142 139,-154 139,-154 139,-160 133,-166 127,-166"/>
+<text text-anchor="middle" x="69.5" y="-144.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Process Manager</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M182.36,-189.91C163.73,-183.16 142.21,-175.36 123,-168.39"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="123.57,-166.14 116.58,-166.07 122,-170.49 123.57,-166.14"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M288.5,-166C288.5,-166 170.5,-166 170.5,-166 164.5,-166 158.5,-160 158.5,-154 158.5,-154 158.5,-142 158.5,-142 158.5,-136 164.5,-130 170.5,-130 170.5,-130 288.5,-130 288.5,-130 294.5,-130 300.5,-136 300.5,-142 300.5,-142 300.5,-154 300.5,-154 300.5,-160 294.5,-166 288.5,-166"/>
+<text text-anchor="middle" x="229.5" y="-144.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Memory Manager</text>
+</g>
+<!-- n1&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n1-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M229.5,-189.91C229.5,-184.65 229.5,-178.75 229.5,-173.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="231.81,-172.77 229.5,-166.17 227.19,-172.77 231.81,-172.77"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M415.5,-166C415.5,-166 331.5,-166 331.5,-166 325.5,-166 319.5,-160 319.5,-154 319.5,-154 319.5,-142 319.5,-142 319.5,-136 325.5,-130 331.5,-130 331.5,-130 415.5,-130 415.5,-130 421.5,-130 427.5,-136 427.5,-142 427.5,-142 427.5,-154 427.5,-154 427.5,-160 421.5,-166 415.5,-166"/>
+<text text-anchor="middle" x="373.5" y="-144.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">I/O Manager</text>
+</g>
+<!-- n1&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n1-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M271.93,-189.91C288.48,-183.25 307.55,-175.56 324.67,-168.67"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="325.62,-170.78 330.88,-166.17 323.89,-166.49 325.62,-170.78"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M327,-106C327,-106 132,-106 132,-106 126,-106 120,-100 120,-94 120,-94 120,-72 120,-72 120,-66 126,-60 132,-60 132,-60 327,-60 327,-60 333,-60 339,-66 339,-72 339,-72 339,-94 339,-94 339,-100 333,-106 327,-106"/>
+<text text-anchor="middle" x="229.5" y="-86.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Object Manager and security</text>
+<text text-anchor="middle" x="229.5" y="-72.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">services</text>
+</g>
+<!-- n2&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n2-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M112.8,-129.95C129.45,-123.4 148.81,-115.77 166.91,-108.64"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="168.23,-110.61 173.52,-106.04 166.53,-106.31 168.23,-110.61"/>
+</g>
+<!-- n3&#45;&gt;n5 -->
+<g id="edge6" class="edge">
+<title>n3-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M229.5,-129.78C229.5,-124.55 229.5,-118.64 229.5,-112.86"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="231.81,-112.77 229.5,-106.17 227.19,-112.77 231.81,-112.77"/>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge7" class="edge">
+<title>n4-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M334.53,-129.95C319.68,-123.45 302.43,-115.91 286.26,-108.83"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="286.85,-106.57 279.88,-106.04 285,-110.8 286.85,-106.57"/>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#e1eee9" stroke="#77a393" d="M319,-36C319,-36 140,-36 140,-36 134,-36 128,-30 128,-24 128,-24 128,-12 128,-12 128,-6 134,0 140,0 140,0 319,0 319,0 325,0 331,-6 331,-12 331,-12 331,-24 331,-24 331,-30 325,-36 319,-36"/>
+<text text-anchor="middle" x="229.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Kernel dispatcher and HAL</text>
+</g>
+<!-- n5&#45;&gt;n6 -->
+<g id="edge8" class="edge">
+<title>n5-&gt;n6</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M229.5,-59.97C229.5,-54.48 229.5,-48.57 229.5,-42.99"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="231.81,-42.76 229.5,-36.16 227.19,-42.76 231.81,-42.76"/>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">How executive services share kernel facilities</text><line x1="22" x2="706.9449999999999" y1="60" y2="60" stroke="#b6ced2"/></svg>

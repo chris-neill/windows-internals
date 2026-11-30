@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 663.1 597.8" width="663" height="598"><title>WSL 1 launch and service paths</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="619.0699999999999" height="502.82" viewBox="0.00 0.00 399.40 324.40" x="22.0" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 317.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M147,-310C147,-310 24,-310 24,-310 18,-310 12,-304 12,-298 12,-298 12,-286 12,-286 12,-280 18,-274 24,-274 24,-274 147,-274 147,-274 153,-274 159,-280 159,-286 159,-286 159,-298 159,-298 159,-304 153,-310 147,-310"/>
+<text text-anchor="middle" x="85.5" y="-288.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Windows launcher</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M156,-239C156,-239 15,-239 15,-239 9,-239 3,-233 3,-227 3,-227 3,-215 3,-215 3,-209 9,-203 15,-203 15,-203 156,-203 156,-203 162,-203 168,-209 168,-215 168,-215 168,-227 168,-227 168,-233 162,-239 156,-239"/>
+<text text-anchor="middle" x="85.5" y="-217.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">LxssManager service</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M85.5,-273.94C85.5,-265.55 85.5,-255.28 85.5,-246.1"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="87.81,-245.94 85.5,-239.34 83.19,-245.94 87.81,-245.94"/>
+<text text-anchor="middle" x="97.5" y="-254" font-family="DejaVu Sans" font-size="10.00" fill="#355663">COM</text>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M159,-168C159,-168 12,-168 12,-168 6,-168 0,-162 0,-156 0,-156 0,-144 0,-144 0,-138 6,-132 12,-132 12,-132 159,-132 159,-132 165,-132 171,-138 171,-144 171,-144 171,-156 171,-156 171,-162 165,-168 159,-168"/>
+<text text-anchor="middle" x="85.5" y="-146.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">LXSS device interface</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M85.5,-202.94C85.5,-194.55 85.5,-184.28 85.5,-175.1"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="87.81,-174.94 85.5,-168.34 83.19,-174.94 87.81,-174.94"/>
+<text text-anchor="middle" x="102.5" y="-183" font-family="DejaVu Sans" font-size="10.00" fill="#355663">control</text>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M273,-97C273,-97 184,-97 184,-97 178,-97 172,-91 172,-85 172,-85 172,-73 172,-73 172,-67 178,-61 184,-61 184,-61 273,-61 273,-61 279,-61 285,-67 285,-73 285,-73 285,-85 285,-85 285,-91 279,-97 273,-97"/>
+<text text-anchor="middle" x="228.5" y="-75.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Pico provider</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M120.85,-131.94C140.87,-122.28 166.03,-110.14 186.99,-100.03"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="188.12,-102.05 193.06,-97.1 186.11,-97.89 188.12,-102.05"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#e1eee9" stroke="#77a393" d="M311,-36C311,-36 146,-36 146,-36 140,-36 134,-30 134,-24 134,-24 134,-12 134,-12 134,-6 140,0 146,0 146,0 311,0 311,0 317,0 323,-6 323,-12 323,-12 323,-24 323,-24 323,-30 317,-36 311,-36"/>
+<text text-anchor="middle" x="228.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Windows kernel services</text>
+</g>
+<!-- n3&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n3-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M228.5,-60.93C228.5,-55.36 228.5,-49.05 228.5,-43.06"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="230.81,-42.83 228.5,-36.23 226.19,-42.83 230.81,-42.83"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#225563" stroke="#7298a7" d="M373,-168C373,-168 202,-168 202,-168 196,-168 190,-162 190,-156 190,-156 190,-144 190,-144 190,-138 196,-132 202,-132 202,-132 373,-132 373,-132 379,-132 385,-138 385,-144 385,-144 385,-156 385,-156 385,-162 379,-168 373,-168"/>
+<text text-anchor="middle" x="287.5" y="-146.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Linux init and application</text>
+</g>
+<!-- n4&#45;&gt;n3 -->
+<g id="edge4" class="edge">
+<title>n4-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M272.92,-131.94C265.31,-123.05 255.92,-112.07 247.73,-102.49"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="249.37,-100.85 243.33,-97.34 245.86,-103.86 249.37,-100.85"/>
+<text text-anchor="middle" x="296" y="-112" font-family="DejaVu Sans" font-size="10.00" fill="#355663">Linux syscalls</text>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">WSL 1 launch and service paths</text><line x1="22" x2="641.0699999999999" y1="60" y2="60" stroke="#b6ced2"/></svg>

@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864.0 221.7" width="864" height="222"><title>Copy-on-write before the first write</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="820.0" height="126.67179881960483" viewBox="0.00 0.00 779.40 120.40" x="22.0" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 113.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M189,-106C189,-106 12,-106 12,-106 6,-106 0,-100 0,-94 0,-94 0,-82 0,-82 0,-76 6,-70 12,-70 12,-70 189,-70 189,-70 195,-70 201,-76 201,-82 201,-82 201,-94 201,-94 201,-100 195,-106 189,-106"/>
+<text text-anchor="middle" x="100.5" y="-84.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Process A • pages 1 and 3</text>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#e1eee9" stroke="#77a393" d="M305.5,-46C305.5,-46 115.5,-46 115.5,-46 109.5,-46 103.5,-40 103.5,-34 103.5,-34 103.5,-12 103.5,-12 103.5,-6 109.5,0 115.5,0 115.5,0 305.5,0 305.5,0 311.5,0 317.5,-6 317.5,-12 317.5,-12 317.5,-34 317.5,-34 317.5,-40 311.5,-46 305.5,-46"/>
+<text text-anchor="middle" x="210.5" y="-26.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Unchanged shared frames 1</text>
+<text text-anchor="middle" x="210.5" y="-12.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">and 3</text>
+</g>
+<!-- n0&#45;&gt;n4 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M130.27,-69.95C141.31,-63.63 154.09,-56.31 166.16,-49.4"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="167.43,-51.33 172.01,-46.04 165.14,-47.32 167.43,-51.33"/>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#225563" stroke="#7298a7" d="M409,-106C409,-106 232,-106 232,-106 226,-106 220,-100 220,-94 220,-94 220,-82 220,-82 220,-76 226,-70 232,-70 232,-70 409,-70 409,-70 415,-70 421,-76 421,-82 421,-82 421,-94 421,-94 421,-100 415,-106 409,-106"/>
+<text text-anchor="middle" x="320.5" y="-84.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Process B • pages 1 and 3</text>
+</g>
+<!-- n1&#45;&gt;n4 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M290.73,-69.95C279.69,-63.63 266.91,-56.31 254.84,-49.4"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="255.86,-47.32 248.99,-46.04 253.57,-51.33 255.86,-47.32"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#225563" stroke="#7298a7" d="M581,-106C581,-106 452,-106 452,-106 446,-106 440,-100 440,-94 440,-94 440,-82 440,-82 440,-76 446,-70 452,-70 452,-70 581,-70 581,-70 587,-70 593,-76 593,-82 593,-82 593,-94 593,-94 593,-100 587,-106 581,-106"/>
+<text text-anchor="middle" x="516.5" y="-84.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Process A • page 2</text>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#e1eee9" stroke="#77a393" d="M655,-41C655,-41 550,-41 550,-41 544,-41 538,-35 538,-29 538,-29 538,-17 538,-17 538,-11 544,-5 550,-5 550,-5 655,-5 655,-5 661,-5 667,-11 667,-17 667,-17 667,-29 667,-29 667,-35 661,-41 655,-41"/>
+<text text-anchor="middle" x="602.5" y="-19.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Shared frame 2</text>
+</g>
+<!-- n2&#45;&gt;n5 -->
+<g id="edge3" class="edge">
+<title>n2-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M540,-69.78C550.33,-62.22 562.57,-53.25 573.47,-45.27"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="575.07,-46.96 579.03,-41.19 572.34,-43.23 575.07,-46.96"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#225563" stroke="#7298a7" d="M753,-106C753,-106 624,-106 624,-106 618,-106 612,-100 612,-94 612,-94 612,-82 612,-82 612,-76 618,-70 624,-70 624,-70 753,-70 753,-70 759,-70 765,-76 765,-82 765,-82 765,-94 765,-94 765,-100 759,-106 753,-106"/>
+<text text-anchor="middle" x="688.5" y="-84.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Process B • page 2</text>
+</g>
+<!-- n3&#45;&gt;n5 -->
+<g id="edge4" class="edge">
+<title>n3-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M665,-69.78C654.67,-62.22 642.43,-53.25 631.53,-45.27"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="632.66,-43.23 625.97,-41.19 629.93,-46.96 632.66,-43.23"/>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">Copy-on-write before the first write</text><line x1="22" x2="842.0" y1="60" y2="60" stroke="#b6ced2"/></svg>

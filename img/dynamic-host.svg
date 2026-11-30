@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 578.6 542.0" width="579" height="542"><title>Constructing the sandbox image</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="534.595" height="447.02" viewBox="0.00 0.00 344.90 288.40" x="22.0" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 281.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M181.5,-274C181.5,-274 39.5,-274 39.5,-274 33.5,-274 27.5,-268 27.5,-262 27.5,-262 27.5,-250 27.5,-250 27.5,-244 33.5,-238 39.5,-238 39.5,-238 181.5,-238 181.5,-238 187.5,-238 193.5,-244 193.5,-250 193.5,-250 193.5,-262 193.5,-262 193.5,-268 187.5,-274 181.5,-274"/>
+<text text-anchor="middle" x="110.5" y="-252.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Dynamic base image</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M185,-155C185,-155 12,-155 12,-155 6,-155 0,-149 0,-143 0,-143 0,-121 0,-121 0,-115 6,-109 12,-109 12,-109 185,-109 185,-109 191,-109 197,-115 197,-121 197,-121 197,-143 197,-143 197,-149 191,-155 185,-155"/>
+<text text-anchor="middle" x="98.5" y="-135.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Sandbox-specific mutable</text>
+<text text-anchor="middle" x="98.5" y="-121.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">files</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M108.81,-237.78C106.87,-218.05 103.66,-185.41 101.33,-161.8"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="103.62,-161.43 100.67,-155.09 99.02,-161.88 103.62,-161.43"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M302,-213C302,-213 139,-213 139,-213 133,-213 127,-207 127,-201 127,-201 127,-179 127,-179 127,-173 133,-167 139,-167 139,-167 302,-167 302,-167 308,-167 314,-173 314,-179 314,-179 314,-201 314,-201 314,-207 308,-213 302,-213"/>
+<text text-anchor="middle" x="220.5" y="-193.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Links to immutable host</text>
+<text text-anchor="middle" x="220.5" y="-179.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">files</text>
+</g>
+<!-- n0&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n0-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M139.98,-237.85C151.24,-231.29 164.35,-223.67 176.67,-216.5"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="178.1,-218.34 182.64,-213.03 175.78,-214.35 178.1,-218.34"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#e1eee9" stroke="#77a393" d="M188,-36C188,-36 23,-36 23,-36 17,-36 11,-30 11,-24 11,-24 11,-12 11,-12 11,-6 17,0 23,0 23,0 188,0 188,0 194,0 200,-6 200,-12 200,-12 200,-24 200,-24 200,-30 194,-36 188,-36"/>
+<text text-anchor="middle" x="105.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Sandbox filesystem view</text>
+</g>
+<!-- n1&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n1-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M99.88,-108.87C101.07,-89.91 102.77,-62.64 103.99,-43.12"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="106.31,-43.05 104.42,-36.31 101.7,-42.76 106.31,-43.05"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M318.5,-97C318.5,-97 134.5,-97 134.5,-97 128.5,-97 122.5,-91 122.5,-85 122.5,-85 122.5,-73 122.5,-73 122.5,-67 128.5,-61 134.5,-61 134.5,-61 318.5,-61 318.5,-61 324.5,-61 330.5,-67 330.5,-73 330.5,-73 330.5,-85 330.5,-85 330.5,-91 324.5,-97 318.5,-97"/>
+<text text-anchor="middle" x="226.5" y="-75.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Host operating-system files</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M221.71,-166.94C222.72,-148.71 224.14,-122.86 225.17,-104.09"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="227.51,-103.74 225.56,-97.02 222.89,-103.49 227.51,-103.74"/>
+<text text-anchor="middle" x="253" y="-129.5" font-family="DejaVu Sans" font-size="10.00" fill="#355663">resolves to</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge5" class="edge">
+<title>n3-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M191.5,-60.93C177.46,-54.09 161.16,-46.14 146.56,-39.02"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="147.36,-36.84 140.42,-36.03 145.34,-41 147.36,-36.84"/>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">Constructing the sandbox image</text><line x1="22" x2="556.595" y1="60" y2="60" stroke="#b6ced2"/></svg>

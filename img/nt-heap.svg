@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550.0 597.8" width="550" height="598"><title>Classic NT heap allocation layers</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="448.57" height="502.82" viewBox="0.00 0.00 289.40 324.40" x="50.715" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 317.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M231.5,-310C231.5,-310 154.5,-310 154.5,-310 148.5,-310 142.5,-304 142.5,-298 142.5,-298 142.5,-286 142.5,-286 142.5,-280 148.5,-274 154.5,-274 154.5,-274 231.5,-274 231.5,-274 237.5,-274 243.5,-280 243.5,-286 243.5,-286 243.5,-298 243.5,-298 243.5,-304 237.5,-310 231.5,-310"/>
+<text text-anchor="middle" x="193" y="-288.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Application</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M227.5,-249C227.5,-249 158.5,-249 158.5,-249 152.5,-249 146.5,-243 146.5,-237 146.5,-237 146.5,-225 146.5,-225 146.5,-219 152.5,-213 158.5,-213 158.5,-213 227.5,-213 227.5,-213 233.5,-213 239.5,-219 239.5,-225 239.5,-225 239.5,-237 239.5,-237 239.5,-243 233.5,-249 227.5,-249"/>
+<text text-anchor="middle" x="193" y="-227.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Heap APIs</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M193,-273.93C193,-268.36 193,-262.05 193,-256.06"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="195.31,-255.83 193,-249.23 190.69,-255.83 195.31,-255.83"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M204,-178C204,-178 12,-178 12,-178 6,-178 0,-172 0,-166 0,-166 0,-154 0,-154 0,-148 6,-142 12,-142 12,-142 204,-142 204,-142 210,-142 216,-148 216,-154 216,-154 216,-166 216,-166 216,-172 210,-178 204,-178"/>
+<text text-anchor="middle" x="108" y="-156.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Low-fragmentation front end</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M163.63,-212.96C152.74,-206.65 143,-201 143,-201 143,-201 135.55,-192.48 127.52,-183.31"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="129.13,-181.64 123.05,-178.2 125.65,-184.68 129.13,-181.64"/>
+<text text-anchor="middle" x="187" y="-193" font-family="DejaVu Sans" font-size="10.00" fill="#355663">eligible allocation</text>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M237.5,-107C237.5,-107 114.5,-107 114.5,-107 108.5,-107 102.5,-101 102.5,-95 102.5,-95 102.5,-83 102.5,-83 102.5,-77 108.5,-71 114.5,-71 114.5,-71 237.5,-71 237.5,-71 243.5,-71 249.5,-77 249.5,-83 249.5,-83 249.5,-95 249.5,-95 249.5,-101 243.5,-107 237.5,-107"/>
+<text text-anchor="middle" x="176" y="-85.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">NT heap back end</text>
+</g>
+<!-- n1&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n1-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M215.54,-212.8C223.73,-206.55 231,-201 231,-201 231,-201 231,-119 231,-119 231,-119 223.65,-115.13 214.33,-110.21"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="215.23,-108.07 208.31,-107.04 213.07,-112.16 215.23,-108.07"/>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge4" class="edge">
+<title>n2-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M117.03,-141.8C122.72,-130.96 129,-119 129,-119 129,-119 134.82,-115.41 142.35,-110.76"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="143.98,-112.47 148.39,-107.04 141.56,-108.54 143.98,-112.47"/>
+<text text-anchor="middle" x="180" y="-122" font-family="DejaVu Sans" font-size="10.00" fill="#355663">subsegment backing</text>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#e1eee9" stroke="#77a393" d="M235,-36C235,-36 117,-36 117,-36 111,-36 105,-30 105,-24 105,-24 105,-12 105,-12 105,-6 111,0 117,0 117,0 235,0 235,0 241,0 247,-6 247,-12 247,-12 247,-24 247,-24 247,-30 241,-36 235,-36"/>
+<text text-anchor="middle" x="176" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Memory Manager</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge5" class="edge">
+<title>n3-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M176,-70.94C176,-62.55 176,-52.28 176,-43.1"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="178.31,-42.94 176,-36.34 173.69,-42.94 178.31,-42.94"/>
+<text text-anchor="middle" x="225.5" y="-51" font-family="DejaVu Sans" font-size="10.00" fill="#355663">reserve and commit</text>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">Classic NT heap allocation layers</text><line x1="22" x2="528" y1="60" y2="60" stroke="#b6ced2"/></svg>

@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 677.0 504.8" width="677" height="505"><title>Buffered IOCTL data movement</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="633.02" height="409.82" viewBox="0.00 0.00 408.40 264.40" x="22.0" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 257.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M302.5,-250C302.5,-250 187.5,-250 187.5,-250 181.5,-250 175.5,-244 175.5,-238 175.5,-238 175.5,-226 175.5,-226 175.5,-220 181.5,-214 187.5,-214 187.5,-214 302.5,-214 302.5,-214 308.5,-214 314.5,-220 314.5,-226 314.5,-226 314.5,-238 314.5,-238 314.5,-244 308.5,-250 302.5,-250"/>
+<text text-anchor="middle" x="245" y="-228.6" font-family="DejaVu Sans" font-size="13.00" fill="white">First caller buffer</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M334.5,-179C334.5,-179 155.5,-179 155.5,-179 149.5,-179 143.5,-173 143.5,-167 143.5,-167 143.5,-155 143.5,-155 143.5,-149 149.5,-143 155.5,-143 155.5,-143 334.5,-143 334.5,-143 340.5,-143 346.5,-149 346.5,-155 346.5,-155 346.5,-167 346.5,-167 346.5,-173 340.5,-179 334.5,-179"/>
+<text text-anchor="middle" x="245" y="-157.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">I/O Manager system buffer</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M245,-213.94C245,-205.55 245,-195.28 245,-186.1"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="247.31,-185.94 245,-179.34 242.69,-185.94 247.31,-185.94"/>
+<text text-anchor="middle" x="263" y="-194" font-family="DejaVu Sans" font-size="10.00" fill="#355663">copy in</text>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M134,-97C134,-97 12,-97 12,-97 6,-97 0,-91 0,-85 0,-85 0,-73 0,-73 0,-67 6,-61 12,-61 12,-61 134,-61 134,-61 140,-61 146,-67 146,-73 146,-73 146,-85 146,-85 146,-91 140,-97 134,-97"/>
+<text text-anchor="middle" x="73" y="-75.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Driver reads input</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M208.1,-142.84C181.12,-130.29 144.45,-113.23 116.11,-100.05"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="116.8,-97.82 109.84,-97.13 114.85,-102.01 116.8,-97.82"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#e1eee9" stroke="#77a393" d="M313,-97C313,-97 177,-97 177,-97 171,-97 165,-91 165,-85 165,-85 165,-73 165,-73 165,-67 171,-61 177,-61 177,-61 313,-61 313,-61 319,-61 325,-67 325,-73 325,-73 325,-85 325,-85 325,-91 319,-97 313,-97"/>
+<text text-anchor="middle" x="245" y="-75.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Second caller buffer</text>
+</g>
+<!-- n1&#45;&gt;n4 -->
+<g id="edge5" class="edge">
+<title>n1-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M245,-142.64C245,-131.24 245,-116.18 245,-103.69"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="247.31,-103.65 245,-97.05 242.69,-103.65 247.31,-103.65"/>
+<text text-anchor="middle" x="274" y="-123" font-family="DejaVu Sans" font-size="10.00" fill="#355663">copy out on</text>
+<text text-anchor="middle" x="274" y="-112" font-family="DejaVu Sans" font-size="10.00" fill="#355663">completion</text>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M287,-36C287,-36 149,-36 149,-36 143,-36 137,-30 137,-24 137,-24 137,-12 137,-12 137,-6 143,0 149,0 149,0 287,0 287,0 293,0 299,-6 299,-12 299,-12 299,-24 299,-24 299,-30 293,-36 287,-36"/>
+<text text-anchor="middle" x="218" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Driver stages output</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M114.94,-60.93C132.07,-53.96 151.99,-45.86 169.73,-38.64"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="170.91,-40.65 176.15,-36.03 169.17,-36.37 170.91,-40.65"/>
+</g>
+<!-- n3&#45;&gt;n1 -->
+<g id="edge4" class="edge">
+<title>n3-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M265.59,-36.08C297.98,-47.71 335,-61 335,-61 335,-61 335,-97 335,-97 335,-97 307,-131 307,-131 307,-131 298.4,-135.02 287.61,-140.07"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="286.42,-138.07 281.42,-142.96 288.38,-142.26 286.42,-138.07"/>
+<text text-anchor="middle" x="364.5" y="-76.5" font-family="DejaVu Sans" font-size="10.00" fill="#355663">reuse buffer</text>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">Buffered IOCTL data movement</text><line x1="22" x2="655.02" y1="60" y2="60" stroke="#b6ced2"/></svg>

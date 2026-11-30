@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550.0 746.6" width="550" height="747"><title>Drawbridge library OS architecture</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="361.77000000000004" height="651.62" viewBox="0.00 0.00 233.40 420.40" x="94.11499999999998" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 413.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M191.5,-406C191.5,-406 27.5,-406 27.5,-406 21.5,-406 15.5,-400 15.5,-394 15.5,-394 15.5,-382 15.5,-382 15.5,-376 21.5,-370 27.5,-370 27.5,-370 191.5,-370 191.5,-370 197.5,-370 203.5,-376 203.5,-382 203.5,-382 203.5,-394 203.5,-394 203.5,-400 197.5,-406 191.5,-406"/>
+<text text-anchor="middle" x="109.5" y="-384.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Application and libraries</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M162,-346C162,-346 57,-346 57,-346 51,-346 45,-340 45,-334 45,-334 45,-322 45,-322 45,-316 51,-310 57,-310 57,-310 162,-310 162,-310 168,-310 174,-316 174,-322 174,-322 174,-334 174,-334 174,-340 168,-346 162,-346"/>
+<text text-anchor="middle" x="109.5" y="-324.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Win32 API DLLs</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M109.5,-369.91C109.5,-364.65 109.5,-358.75 109.5,-353.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="111.81,-352.77 109.5,-346.17 107.19,-352.77 111.81,-352.77"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M207,-286C207,-286 12,-286 12,-286 6,-286 0,-280 0,-274 0,-274 0,-262 0,-262 0,-256 6,-250 12,-250 12,-250 207,-250 207,-250 213,-250 219,-256 219,-262 219,-262 219,-274 219,-274 219,-280 213,-286 207,-286"/>
+<text text-anchor="middle" x="109.5" y="-264.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">NT and windowing emulation</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M109.5,-309.91C109.5,-304.65 109.5,-298.75 109.5,-293.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="111.81,-292.77 109.5,-286.17 107.19,-292.77 111.81,-292.77"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M195.5,-226C195.5,-226 23.5,-226 23.5,-226 17.5,-226 11.5,-220 11.5,-214 11.5,-214 11.5,-202 11.5,-202 11.5,-196 17.5,-190 23.5,-190 23.5,-190 195.5,-190 195.5,-190 201.5,-190 207.5,-196 207.5,-202 207.5,-202 207.5,-214 207.5,-214 207.5,-220 201.5,-226 195.5,-226"/>
+<text text-anchor="middle" x="109.5" y="-204.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Platform adaptation layer</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M109.5,-249.91C109.5,-244.65 109.5,-238.75 109.5,-233.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="111.81,-232.77 109.5,-226.17 107.19,-232.77 111.81,-232.77"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M164,-166C164,-166 55,-166 55,-166 49,-166 43,-160 43,-154 43,-154 43,-142 43,-142 43,-136 49,-130 55,-130 55,-130 164,-130 164,-130 170,-130 176,-136 176,-142 176,-142 176,-154 176,-154 176,-160 170,-166 164,-166"/>
+<text text-anchor="middle" x="109.5" y="-144.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Narrow host ABI</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n3-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M109.5,-189.91C109.5,-184.65 109.5,-178.75 109.5,-173.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="111.81,-172.77 109.5,-166.17 107.19,-172.77 111.81,-172.77"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M166,-106C166,-106 53,-106 53,-106 47,-106 41,-100 41,-94 41,-94 41,-82 41,-82 41,-76 47,-70 53,-70 53,-70 166,-70 166,-70 172,-70 178,-76 178,-82 178,-82 178,-94 178,-94 178,-100 172,-106 166,-106"/>
+<text text-anchor="middle" x="109.5" y="-84.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Security monitor</text>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n4-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M109.5,-129.91C109.5,-124.65 109.5,-118.75 109.5,-113.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="111.81,-112.77 109.5,-106.17 107.19,-112.77 111.81,-112.77"/>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#e1eee9" stroke="#77a393" d="M191,-46C191,-46 28,-46 28,-46 22,-46 16,-40 16,-34 16,-34 16,-12 16,-12 16,-6 22,0 28,0 28,0 191,0 191,0 197,0 203,-6 203,-12 203,-12 203,-34 203,-34 203,-40 197,-46 191,-46"/>
+<text text-anchor="middle" x="109.5" y="-26.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Host file/network/device</text>
+<text text-anchor="middle" x="109.5" y="-12.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">services</text>
+</g>
+<!-- n5&#45;&gt;n6 -->
+<g id="edge6" class="edge">
+<title>n5-&gt;n6</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M109.5,-69.78C109.5,-64.55 109.5,-58.64 109.5,-52.86"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="111.81,-52.77 109.5,-46.17 107.19,-52.77 111.81,-52.77"/>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">Drawbridge library OS architecture</text><line x1="22" x2="528" y1="60" y2="60" stroke="#b6ced2"/></svg>

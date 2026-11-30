@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 552.2 707.9" width="552" height="708"><title>Thread scheduling states</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="508.245" height="612.87" viewBox="0.00 0.00 327.90 395.40" x="22.0" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 388.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M193.5,-381C193.5,-381 127.5,-381 127.5,-381 121.5,-381 115.5,-375 115.5,-369 115.5,-369 115.5,-357 115.5,-357 115.5,-351 121.5,-345 127.5,-345 127.5,-345 193.5,-345 193.5,-345 199.5,-345 205.5,-351 205.5,-357 205.5,-357 205.5,-369 205.5,-369 205.5,-375 199.5,-381 193.5,-381"/>
+<text text-anchor="middle" x="160.5" y="-359.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Initialized</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M182,-320C182,-320 139,-320 139,-320 133,-320 127,-314 127,-308 127,-308 127,-296 127,-296 127,-290 133,-284 139,-284 139,-284 182,-284 182,-284 188,-284 194,-290 194,-296 194,-296 194,-308 194,-308 194,-314 188,-320 182,-320"/>
+<text text-anchor="middle" x="160.5" y="-298.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Ready</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M160.5,-344.93C160.5,-339.36 160.5,-333.05 160.5,-327.06"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="162.81,-326.83 160.5,-320.23 158.19,-326.83 162.81,-326.83"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M69,-249C69,-249 12,-249 12,-249 6,-249 0,-243 0,-237 0,-237 0,-225 0,-225 0,-219 6,-213 12,-213 12,-213 69,-213 69,-213 75,-213 81,-219 81,-225 81,-225 81,-237 81,-237 81,-243 75,-249 69,-249"/>
+<text text-anchor="middle" x="40.5" y="-227.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Standby</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M126.85,-290.94C98.83,-282.56 63.5,-272 63.5,-272 63.5,-272 58.87,-263.95 53.77,-255.07"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="55.68,-253.77 50.39,-249.2 51.67,-256.07 55.68,-253.77"/>
+<text text-anchor="middle" x="84.5" y="-264" font-family="DejaVu Sans" font-size="10.00" fill="#355663">selected</text>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M135.5,-178C135.5,-178 79.5,-178 79.5,-178 73.5,-178 67.5,-172 67.5,-166 67.5,-166 67.5,-154 67.5,-154 67.5,-148 73.5,-142 79.5,-142 79.5,-142 135.5,-142 135.5,-142 141.5,-142 147.5,-148 147.5,-154 147.5,-154 147.5,-166 147.5,-166 147.5,-172 141.5,-178 135.5,-178"/>
+<text text-anchor="middle" x="107.5" y="-156.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Running</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M45.23,-212.8C48.21,-201.96 51.5,-190 51.5,-190 51.5,-190 58.98,-186.13 68.48,-181.21"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="69.8,-183.12 74.6,-178.04 67.68,-179.02 69.8,-183.12"/>
+<text text-anchor="middle" x="78.5" y="-193" font-family="DejaVu Sans" font-size="10.00" fill="#355663">dispatched</text>
+</g>
+<!-- n3&#45;&gt;n1 -->
+<g id="edge4" class="edge">
+<title>n3-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M112.83,-178.39C120.7,-204.03 134.5,-249 134.5,-249 134.5,-249 141.95,-263.9 148.87,-277.74"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="146.97,-279.1 151.99,-283.97 151.1,-277.04 146.97,-279.1"/>
+<text text-anchor="middle" x="161.5" y="-228.5" font-family="DejaVu Sans" font-size="10.00" fill="#355663">preempted</text>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M215.5,-107C215.5,-107 163.5,-107 163.5,-107 157.5,-107 151.5,-101 151.5,-95 151.5,-95 151.5,-83 151.5,-83 151.5,-77 157.5,-71 163.5,-71 163.5,-71 215.5,-71 215.5,-71 221.5,-71 227.5,-77 227.5,-83 227.5,-83 227.5,-95 227.5,-95 227.5,-101 221.5,-107 215.5,-107"/>
+<text text-anchor="middle" x="189.5" y="-85.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Waiting</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge5" class="edge">
+<title>n3-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M127.77,-141.94C138.71,-132.74 152.32,-121.28 163.98,-111.48"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="165.62,-113.12 169.18,-107.1 162.64,-109.58 165.62,-113.12"/>
+<text text-anchor="middle" x="163.5" y="-122" font-family="DejaVu Sans" font-size="10.00" fill="#355663">wait</text>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#e1eee9" stroke="#77a393" d="M120,-107C120,-107 43,-107 43,-107 37,-107 31,-101 31,-95 31,-95 31,-83 31,-83 31,-77 37,-71 43,-71 43,-71 120,-71 120,-71 126,-71 132,-77 132,-83 132,-83 132,-95 132,-95 132,-101 126,-107 120,-107"/>
+<text text-anchor="middle" x="81.5" y="-85.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Terminated</text>
+</g>
+<!-- n3&#45;&gt;n6 -->
+<g id="edge9" class="edge">
+<title>n3-&gt;n6</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M101.07,-141.94C97.85,-133.38 93.89,-122.88 90.38,-113.56"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="92.52,-112.7 88.03,-107.34 88.2,-114.33 92.52,-112.7"/>
+<text text-anchor="middle" x="106" y="-122" font-family="DejaVu Sans" font-size="10.00" fill="#355663">exit</text>
+</g>
+<!-- n4&#45;&gt;n1 -->
+<g id="edge6" class="edge">
+<title>n4-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M189.39,-107.02C189.14,-148.03 188.5,-249 188.5,-249 188.5,-249 180.33,-264.17 172.82,-278.12"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="170.76,-277.07 169.67,-283.97 174.83,-279.26 170.76,-277.07"/>
+<text text-anchor="middle" x="209.5" y="-193" font-family="DejaVu Sans" font-size="10.00" fill="#355663">satisfied</text>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M255.5,-36C255.5,-36 189.5,-36 189.5,-36 183.5,-36 177.5,-30 177.5,-24 177.5,-24 177.5,-12 177.5,-12 177.5,-6 183.5,0 189.5,0 189.5,0 255.5,0 255.5,0 261.5,0 267.5,-6 267.5,-12 267.5,-12 267.5,-24 267.5,-24 267.5,-30 261.5,-36 255.5,-36"/>
+<text text-anchor="middle" x="222.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Transition</text>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge7" class="edge">
+<title>n4-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M179.41,-70.8C175.75,-64.55 172.5,-59 172.5,-59 172.5,-59 172.5,-48 172.5,-48 172.5,-48 178.93,-44.27 187.18,-39.49"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="188.58,-41.35 193.13,-36.04 186.26,-37.35 188.58,-41.35"/>
+<text text-anchor="middle" x="216" y="-51" font-family="DejaVu Sans" font-size="10.00" fill="#355663">stack unavailable</text>
+</g>
+<!-- n5&#45;&gt;n1 -->
+<g id="edge8" class="edge">
+<title>n5-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M244.45,-36.2C252.42,-42.45 259.5,-48 259.5,-48 259.5,-48 273.5,-88 273.5,-88 273.5,-232 273.5,-232 273.5,-232 273.5,-232 227.39,-260.16 194.07,-280.5"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="192.86,-278.53 188.43,-283.94 195.27,-282.48 192.86,-278.53"/>
+<text text-anchor="middle" x="293.5" y="-157.5" font-family="DejaVu Sans" font-size="10.00" fill="#355663">resident</text>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">Thread scheduling states</text><line x1="22" x2="530.245" y1="60" y2="60" stroke="#b6ced2"/></svg>

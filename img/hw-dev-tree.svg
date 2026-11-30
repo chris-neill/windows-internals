@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 568.5 638.1" width="569" height="638"><title>Enumeration creates a device tree</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="524.52" height="543.12" viewBox="0.00 0.00 338.40 350.40" x="22.0" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 343.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M182,-336C182,-336 149,-336 149,-336 143,-336 137,-330 137,-324 137,-324 137,-312 137,-312 137,-306 143,-300 149,-300 149,-300 182,-300 182,-300 188,-300 194,-306 194,-312 194,-312 194,-324 194,-324 194,-330 188,-336 182,-336"/>
+<text text-anchor="middle" x="165.5" y="-314.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Root</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M195.5,-276C195.5,-276 135.5,-276 135.5,-276 129.5,-276 123.5,-270 123.5,-264 123.5,-264 123.5,-252 123.5,-252 123.5,-246 129.5,-240 135.5,-240 135.5,-240 195.5,-240 195.5,-240 201.5,-240 207.5,-246 207.5,-252 207.5,-252 207.5,-264 207.5,-264 207.5,-270 201.5,-276 195.5,-276"/>
+<text text-anchor="middle" x="165.5" y="-254.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">ACPI bus</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M165.5,-299.91C165.5,-294.65 165.5,-288.75 165.5,-283.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="167.81,-282.77 165.5,-276.17 163.19,-282.77 167.81,-282.77"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M191,-216C191,-216 140,-216 140,-216 134,-216 128,-210 128,-204 128,-204 128,-192 128,-192 128,-186 134,-180 140,-180 140,-180 191,-180 191,-180 197,-180 203,-186 203,-192 203,-192 203,-204 203,-204 203,-210 197,-216 191,-216"/>
+<text text-anchor="middle" x="165.5" y="-194.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">PCI bus</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M165.5,-239.91C165.5,-234.65 165.5,-228.75 165.5,-223.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="167.81,-222.77 165.5,-216.17 163.19,-222.77 167.81,-222.77"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M146,-156C146,-156 15,-156 15,-156 9,-156 3,-150 3,-144 3,-144 3,-132 3,-132 3,-126 9,-120 15,-120 15,-120 146,-120 146,-120 152,-120 158,-126 158,-132 158,-132 158,-144 158,-144 158,-150 152,-156 146,-156"/>
+<text text-anchor="middle" x="80.5" y="-134.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">USB host controller</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M140.46,-179.91C131.29,-173.65 120.81,-166.5 111.2,-159.95"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="112.41,-157.98 105.66,-156.17 109.81,-161.79 112.41,-157.98"/>
+</g>
+<!-- n7 -->
+<g id="node8" class="node">
+<title>n7</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M312,-156C312,-156 189,-156 189,-156 183,-156 177,-150 177,-144 177,-144 177,-132 177,-132 177,-126 183,-120 189,-120 189,-120 312,-120 312,-120 318,-120 324,-126 324,-132 324,-132 324,-144 324,-144 324,-150 318,-156 312,-156"/>
+<text text-anchor="middle" x="250.5" y="-134.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Storage controller</text>
+</g>
+<!-- n2&#45;&gt;n7 -->
+<g id="edge7" class="edge">
+<title>n2-&gt;n7</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M190.54,-179.91C199.71,-173.65 210.19,-166.5 219.8,-159.95"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="221.19,-161.79 225.34,-156.17 218.59,-157.98 221.19,-161.79"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M110,-96C110,-96 51,-96 51,-96 45,-96 39,-90 39,-84 39,-84 39,-72 39,-72 39,-66 45,-60 51,-60 51,-60 110,-60 110,-60 116,-60 122,-66 122,-72 122,-72 122,-84 122,-84 122,-90 116,-96 110,-96"/>
+<text text-anchor="middle" x="80.5" y="-74.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">USB hub</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n3-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M80.5,-119.91C80.5,-114.65 80.5,-108.75 80.5,-103.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="82.81,-102.77 80.5,-96.17 78.19,-102.77 82.81,-102.77"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#e1eee9" stroke="#77a393" d="M57,-36C57,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 57,0 57,0 63,0 69,-6 69,-12 69,-12 69,-24 69,-24 69,-30 63,-36 57,-36"/>
+<text text-anchor="middle" x="34.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Mouse</text>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n4-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M66.95,-59.91C62.4,-54.18 57.26,-47.7 52.43,-41.61"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="54.03,-39.9 48.11,-36.17 50.41,-42.77 54.03,-39.9"/>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#e1eee9" stroke="#77a393" d="M154.5,-36C154.5,-36 100.5,-36 100.5,-36 94.5,-36 88.5,-30 88.5,-24 88.5,-24 88.5,-12 88.5,-12 88.5,-6 94.5,0 100.5,0 100.5,0 154.5,0 154.5,0 160.5,0 166.5,-6 166.5,-12 166.5,-12 166.5,-24 166.5,-24 166.5,-30 160.5,-36 154.5,-36"/>
+<text text-anchor="middle" x="127.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Camera</text>
+</g>
+<!-- n4&#45;&gt;n6 -->
+<g id="edge6" class="edge">
+<title>n4-&gt;n6</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M94.35,-59.91C98.99,-54.18 104.24,-47.7 109.18,-41.61"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="111.23,-42.75 113.59,-36.17 107.64,-39.84 111.23,-42.75"/>
+</g>
+<!-- n8 -->
+<g id="node9" class="node">
+<title>n8</title>
+<path fill="#e1eee9" stroke="#77a393" d="M265.5,-96C265.5,-96 235.5,-96 235.5,-96 229.5,-96 223.5,-90 223.5,-84 223.5,-84 223.5,-72 223.5,-72 223.5,-66 229.5,-60 235.5,-60 235.5,-60 265.5,-60 265.5,-60 271.5,-60 277.5,-66 277.5,-72 277.5,-72 277.5,-84 277.5,-84 277.5,-90 271.5,-96 265.5,-96"/>
+<text text-anchor="middle" x="250.5" y="-74.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Disk</text>
+</g>
+<!-- n7&#45;&gt;n8 -->
+<g id="edge8" class="edge">
+<title>n7-&gt;n8</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M250.5,-119.91C250.5,-114.65 250.5,-108.75 250.5,-103.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="252.81,-102.77 250.5,-96.17 248.19,-102.77 252.81,-102.77"/>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">Enumeration creates a device tree</text><line x1="22" x2="546.52" y1="60" y2="60" stroke="#b6ced2"/></svg>

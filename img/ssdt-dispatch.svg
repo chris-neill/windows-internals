@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550.0 731.1" width="550" height="731"><title>From a user stub to a system service</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="335.42" height="636.12" viewBox="0.00 0.00 216.40 410.40" x="107.28999999999999" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 403.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M150.5,-396C150.5,-396 51.5,-396 51.5,-396 45.5,-396 39.5,-390 39.5,-384 39.5,-384 39.5,-372 39.5,-372 39.5,-366 45.5,-360 51.5,-360 51.5,-360 150.5,-360 150.5,-360 156.5,-360 162.5,-366 162.5,-372 162.5,-372 162.5,-384 162.5,-384 162.5,-390 156.5,-396 150.5,-396"/>
+<text text-anchor="middle" x="101" y="-374.6" font-family="DejaVu Sans" font-size="13.00" fill="white">User-mode API</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M166,-336C166,-336 36,-336 36,-336 30,-336 24,-330 24,-324 24,-324 24,-312 24,-312 24,-306 30,-300 36,-300 36,-300 166,-300 166,-300 172,-300 178,-306 178,-312 178,-312 178,-324 178,-324 178,-330 172,-336 166,-336"/>
+<text text-anchor="middle" x="101" y="-314.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Native service stub</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M101,-359.91C101,-354.65 101,-348.75 101,-343.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="103.31,-342.77 101,-336.17 98.69,-342.77 103.31,-342.77"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M190,-276C190,-276 12,-276 12,-276 6,-276 0,-270 0,-264 0,-264 0,-252 0,-252 0,-246 6,-240 12,-240 12,-240 190,-240 190,-240 196,-240 202,-246 202,-252 202,-252 202,-264 202,-264 202,-270 196,-276 190,-276"/>
+<text text-anchor="middle" x="101" y="-254.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Architecture-specific entry</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M101,-299.91C101,-294.65 101,-288.75 101,-283.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="103.31,-282.77 101,-276.17 98.69,-282.77 103.31,-282.77"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M181,-216C181,-216 21,-216 21,-216 15,-216 9,-210 9,-204 9,-204 9,-192 9,-192 9,-186 15,-180 21,-180 21,-180 181,-180 181,-180 187,-180 193,-186 193,-192 193,-192 193,-204 193,-204 193,-210 187,-216 181,-216"/>
+<text text-anchor="middle" x="101" y="-194.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Decode service number</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M101,-239.91C101,-234.65 101,-228.75 101,-223.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="103.31,-222.77 101,-216.17 98.69,-222.77 103.31,-222.77"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M187.5,-156C187.5,-156 14.5,-156 14.5,-156 8.5,-156 2.5,-150 2.5,-144 2.5,-144 2.5,-132 2.5,-132 2.5,-126 8.5,-120 14.5,-120 14.5,-120 187.5,-120 187.5,-120 193.5,-120 199.5,-126 199.5,-132 199.5,-132 199.5,-144 199.5,-144 199.5,-150 193.5,-156 187.5,-156"/>
+<text text-anchor="middle" x="101" y="-134.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Select service table entry</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n3-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M101,-179.91C101,-174.65 101,-168.75 101,-163.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="103.31,-162.77 101,-156.17 98.69,-162.77 103.31,-162.77"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M155,-96C155,-96 47,-96 47,-96 41,-96 35,-90 35,-84 35,-84 35,-72 35,-72 35,-66 41,-60 47,-60 47,-60 155,-60 155,-60 161,-60 167,-66 167,-72 167,-72 167,-84 167,-84 167,-90 161,-96 155,-96"/>
+<text text-anchor="middle" x="101" y="-74.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Execute service</text>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n4-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M101,-119.91C101,-114.65 101,-108.75 101,-103.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="103.31,-102.77 101,-96.17 98.69,-102.77 103.31,-102.77"/>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#e1eee9" stroke="#77a393" d="M171,-36C171,-36 31,-36 31,-36 25,-36 19,-30 19,-24 19,-24 19,-12 19,-12 19,-6 25,0 31,0 31,0 171,0 171,0 177,0 183,-6 183,-12 183,-12 183,-24 183,-24 183,-30 177,-36 171,-36"/>
+<text text-anchor="middle" x="101" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Restore user context</text>
+</g>
+<!-- n5&#45;&gt;n6 -->
+<g id="edge6" class="edge">
+<title>n5-&gt;n6</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M101,-59.91C101,-54.65 101,-48.75 101,-43.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="103.31,-42.77 101,-36.17 98.69,-42.77 103.31,-42.77"/>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">From a user stub to a system service</text><line x1="22" x2="528" y1="60" y2="60" stroke="#b6ced2"/></svg>

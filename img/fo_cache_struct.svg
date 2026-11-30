@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864.0 322.4" width="864" height="322"><title>Per-open and per-stream cache state</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="820.0" height="227.44157441574416" viewBox="0.00 0.00 650.40 180.40" x="22.0" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 173.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M408,-166C408,-166 324,-166 324,-166 318,-166 312,-160 312,-154 312,-154 312,-142 312,-142 312,-136 318,-130 324,-130 324,-130 408,-130 408,-130 414,-130 420,-136 420,-142 420,-142 420,-154 420,-154 420,-160 414,-166 408,-166"/>
+<text text-anchor="middle" x="366" y="-144.6" font-family="DejaVu Sans" font-size="13.00" fill="white">File object A</text>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M335,-101C335,-101 195,-101 195,-101 189,-101 183,-95 183,-89 183,-89 183,-77 183,-77 183,-71 189,-65 195,-65 195,-65 335,-65 335,-65 341,-65 347,-71 347,-77 347,-77 347,-89 347,-89 347,-95 341,-101 335,-101"/>
+<text text-anchor="middle" x="265" y="-79.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Private cache map A</text>
+</g>
+<!-- n0&#45;&gt;n2 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M338.67,-129.95C326.21,-122.18 311.34,-112.9 298.24,-104.73"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="299.18,-102.6 292.35,-101.06 296.73,-106.52 299.18,-102.6"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M557.5,-106C557.5,-106 378.5,-106 378.5,-106 372.5,-106 366.5,-100 366.5,-94 366.5,-94 366.5,-72 366.5,-72 366.5,-66 372.5,-60 378.5,-60 378.5,-60 557.5,-60 557.5,-60 563.5,-60 569.5,-66 569.5,-72 569.5,-72 569.5,-94 569.5,-94 569.5,-100 563.5,-106 557.5,-106"/>
+<text text-anchor="middle" x="468" y="-86.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Section object pointers for</text>
+<text text-anchor="middle" x="468" y="-72.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">stream</text>
+</g>
+<!-- n0&#45;&gt;n4 -->
+<g id="edge3" class="edge">
+<title>n0-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M393.6,-129.95C403.75,-123.68 415.48,-116.44 426.58,-109.58"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="427.91,-111.48 432.31,-106.04 425.48,-107.54 427.91,-111.48"/>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#225563" stroke="#7298a7" d="M253,-166C253,-166 169,-166 169,-166 163,-166 157,-160 157,-154 157,-154 157,-142 157,-142 157,-136 163,-130 169,-130 169,-130 253,-130 253,-130 259,-130 265,-136 265,-142 265,-142 265,-154 265,-154 265,-160 259,-166 253,-166"/>
+<text text-anchor="middle" x="211" y="-144.6" font-family="DejaVu Sans" font-size="13.00" fill="white">File object B</text>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M152,-101C152,-101 12,-101 12,-101 6,-101 0,-95 0,-89 0,-89 0,-77 0,-77 0,-71 6,-65 12,-65 12,-65 152,-65 152,-65 158,-65 164,-71 164,-77 164,-77 164,-89 164,-89 164,-95 158,-101 152,-101"/>
+<text text-anchor="middle" x="82" y="-79.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Private cache map B</text>
+</g>
+<!-- n1&#45;&gt;n3 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M176.09,-129.95C159.74,-121.97 140.16,-112.4 123.1,-104.07"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="123.88,-101.88 116.94,-101.06 121.85,-106.03 123.88,-101.88"/>
+</g>
+<!-- n1&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n1-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M265.19,-133.72C296.04,-126.15 335.59,-116.46 371.56,-107.64"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="372.37,-109.82 378.23,-106.01 371.27,-105.33 372.37,-109.82"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#e1eee9" stroke="#77a393" d="M328.5,-36C328.5,-36 201.5,-36 201.5,-36 195.5,-36 189.5,-30 189.5,-24 189.5,-24 189.5,-12 189.5,-12 189.5,-6 195.5,0 201.5,0 201.5,0 328.5,0 328.5,0 334.5,0 340.5,-6 340.5,-12 340.5,-12 340.5,-24 340.5,-24 340.5,-30 334.5,-36 328.5,-36"/>
+<text text-anchor="middle" x="265" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Shared cache map</text>
+</g>
+<!-- n2&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n2-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M265,-64.78C265,-58.12 265,-50.37 265,-43.16"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="267.31,-42.79 265,-36.19 262.69,-42.79 267.31,-42.79"/>
+</g>
+<!-- n3&#45;&gt;n5 -->
+<g id="edge6" class="edge">
+<title>n3-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M131.52,-64.95C155.43,-56.72 184.21,-46.81 208.92,-38.31"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="209.95,-40.39 215.44,-36.06 208.45,-36.03 209.95,-40.39"/>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge7" class="edge">
+<title>n4-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M397,-59.97C374,-52.83 348.7,-44.98 326.46,-38.07"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="326.95,-35.81 319.96,-36.06 325.58,-40.22 326.95,-35.81"/>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#e1eee9" stroke="#77a393" d="M484.5,-36C484.5,-36 397.5,-36 397.5,-36 391.5,-36 385.5,-30 385.5,-24 385.5,-24 385.5,-12 385.5,-12 385.5,-6 391.5,0 397.5,0 397.5,0 484.5,0 484.5,0 490.5,0 496.5,-6 496.5,-12 496.5,-12 496.5,-24 496.5,-24 496.5,-30 490.5,-36 484.5,-36"/>
+<text text-anchor="middle" x="441" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Data section</text>
+</g>
+<!-- n4&#45;&gt;n6 -->
+<g id="edge8" class="edge">
+<title>n4-&gt;n6</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M458.56,-59.97C456.1,-54.23 453.45,-48.04 450.96,-42.25"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="453.08,-41.31 448.35,-36.16 448.83,-43.13 453.08,-41.31"/>
+</g>
+<!-- n7 -->
+<g id="node8" class="node">
+<title>n7</title>
+<path fill="#e1eee9" stroke="#77a393" d="M624,-36C624,-36 528,-36 528,-36 522,-36 516,-30 516,-24 516,-24 516,-12 516,-12 516,-6 522,0 528,0 528,0 624,0 624,0 630,0 636,-6 636,-12 636,-12 636,-24 636,-24 636,-30 630,-36 624,-36"/>
+<text text-anchor="middle" x="576" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Image section</text>
+</g>
+<!-- n4&#45;&gt;n7 -->
+<g id="edge9" class="edge">
+<title>n4-&gt;n7</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M505.77,-59.97C517.17,-53.32 529.63,-46.05 540.85,-39.51"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="542.05,-41.48 546.59,-36.16 539.72,-37.49 542.05,-41.48"/>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">Per-open and per-stream cache state</text><line x1="22" x2="842.0" y1="60" y2="60" stroke="#b6ced2"/></svg>

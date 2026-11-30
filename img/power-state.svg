@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864.0 241.7" width="864" height="242"><title>System power states</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="820.0" height="146.7466364078457" viewBox="0.00 0.00 616.90 110.40" x="22.0" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 103.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M319,-96C319,-96 232,-96 232,-96 226,-96 220,-90 220,-84 220,-84 220,-72 220,-72 220,-66 226,-60 232,-60 232,-60 319,-60 319,-60 325,-60 331,-66 331,-72 331,-72 331,-84 331,-84 331,-90 325,-96 319,-96"/>
+<text text-anchor="middle" x="275.5" y="-74.6" font-family="DejaVu Sans" font-size="13.00" fill="white">S0 • working</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#e1eee9" stroke="#77a393" d="M83,-36C83,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 83,0 83,0 89,0 95,-6 95,-12 95,-12 95,-24 95,-24 95,-30 89,-36 83,-36"/>
+<text text-anchor="middle" x="47.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">S1 • sleep</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M219.98,-63.69C170.05,-51.72 104.5,-36 104.5,-36 104.5,-36 103.43,-35.68 101.59,-35.13"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="102.07,-32.87 95.09,-33.19 100.75,-37.29 102.07,-32.87"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#e1eee9" stroke="#77a393" d="M197,-36C197,-36 126,-36 126,-36 120,-36 114,-30 114,-24 114,-24 114,-12 114,-12 114,-6 120,0 126,0 126,0 197,0 197,0 203,0 209,-6 209,-12 209,-12 209,-24 209,-24 209,-30 203,-36 197,-36"/>
+<text text-anchor="middle" x="161.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">S2 • sleep</text>
+</g>
+<!-- n0&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n0-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M241.91,-59.91C229.15,-53.42 214.5,-45.97 201.23,-39.21"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="202.17,-37.1 195.24,-36.17 200.08,-41.22 202.17,-37.1"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#e1eee9" stroke="#77a393" d="M311,-36C311,-36 240,-36 240,-36 234,-36 228,-30 228,-24 228,-24 228,-12 228,-12 228,-6 234,0 240,0 240,0 311,0 311,0 317,0 323,-6 323,-12 323,-12 323,-24 323,-24 323,-30 317,-36 311,-36"/>
+<text text-anchor="middle" x="275.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">S3 • sleep</text>
+</g>
+<!-- n0&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n0-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M275.5,-59.91C275.5,-54.65 275.5,-48.75 275.5,-43.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="277.81,-42.77 275.5,-36.17 273.19,-42.77 277.81,-42.77"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#e1eee9" stroke="#77a393" d="M465,-36C465,-36 354,-36 354,-36 348,-36 342,-30 342,-24 342,-24 342,-12 342,-12 342,-6 348,0 354,0 354,0 465,0 465,0 471,0 477,-6 477,-12 477,-12 477,-24 477,-24 477,-30 471,-36 465,-36"/>
+<text text-anchor="middle" x="409.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">S4 • hibernation</text>
+</g>
+<!-- n0&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n0-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M314.98,-59.91C330.25,-53.3 347.82,-45.7 363.64,-38.85"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="364.7,-40.91 369.84,-36.17 362.86,-36.67 364.7,-40.91"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#e1eee9" stroke="#77a393" d="M590.5,-36C590.5,-36 508.5,-36 508.5,-36 502.5,-36 496.5,-30 496.5,-24 496.5,-24 496.5,-12 496.5,-12 496.5,-6 502.5,0 508.5,0 508.5,0 590.5,0 590.5,0 596.5,0 602.5,-6 602.5,-12 602.5,-12 602.5,-24 602.5,-24 602.5,-30 596.5,-36 590.5,-36"/>
+<text text-anchor="middle" x="549.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">S5 • soft off</text>
+</g>
+<!-- n0&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n0-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M331.21,-66.17C393.73,-54.03 486.5,-36 486.5,-36 486.5,-36 487.75,-35.66 489.89,-35.09"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="490.57,-37.29 496.34,-33.34 489.37,-32.83 490.57,-37.29"/>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">System power states</text><line x1="22" x2="842.0" y1="60" y2="60" stroke="#b6ced2"/></svg>

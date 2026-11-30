@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 816.5 566.8" width="817" height="567"><title>Paths into the I/O system</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="772.52" height="471.82" viewBox="0.00 0.00 498.40 304.40" x="22.0" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 297.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M159,-290C159,-290 12,-290 12,-290 6,-290 0,-284 0,-278 0,-278 0,-266 0,-266 0,-260 6,-254 12,-254 12,-254 159,-254 159,-254 165,-254 171,-260 171,-266 171,-266 171,-278 171,-278 171,-284 165,-290 159,-290"/>
+<text text-anchor="middle" x="85.5" y="-268.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Application or service</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M143.5,-229C143.5,-229 27.5,-229 27.5,-229 21.5,-229 15.5,-223 15.5,-217 15.5,-217 15.5,-205 15.5,-205 15.5,-199 21.5,-193 27.5,-193 27.5,-193 143.5,-193 143.5,-193 149.5,-193 155.5,-199 155.5,-205 155.5,-205 155.5,-217 155.5,-217 155.5,-223 149.5,-229 143.5,-229"/>
+<text text-anchor="middle" x="85.5" y="-207.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Windows I/O APIs</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M85.5,-253.93C85.5,-248.36 85.5,-242.05 85.5,-236.06"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="87.81,-235.83 85.5,-229.23 83.19,-235.83 87.81,-235.83"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M127.5,-168C127.5,-168 43.5,-168 43.5,-168 37.5,-168 31.5,-162 31.5,-156 31.5,-156 31.5,-144 31.5,-144 31.5,-138 37.5,-132 43.5,-132 43.5,-132 127.5,-132 127.5,-132 133.5,-132 139.5,-138 139.5,-144 139.5,-144 139.5,-156 139.5,-156 139.5,-162 133.5,-168 127.5,-168"/>
+<text text-anchor="middle" x="85.5" y="-146.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">I/O Manager</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M85.5,-192.93C85.5,-187.36 85.5,-181.05 85.5,-175.06"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="87.81,-174.83 85.5,-168.23 83.19,-174.83 87.81,-174.83"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M339,-97C339,-97 156,-97 156,-97 150,-97 144,-91 144,-85 144,-85 144,-73 144,-73 144,-67 150,-61 156,-61 156,-61 339,-61 339,-61 345,-61 351,-67 351,-73 351,-73 351,-85 351,-85 351,-91 345,-97 339,-97"/>
+<text text-anchor="middle" x="247.5" y="-75.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">File system or device stack</text>
+</g>
+<!-- n2&#45;&gt;n5 -->
+<g id="edge3" class="edge">
+<title>n2-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M125.54,-131.94C148.42,-122.2 177.22,-109.93 201.08,-99.77"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="202.19,-101.81 207.35,-97.1 200.38,-97.56 202.19,-101.81"/>
+<text text-anchor="middle" x="200" y="-112" font-family="DejaVu Sans" font-size="10.00" fill="#355663">operation</text>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#225563" stroke="#7298a7" d="M324,-168C324,-168 171,-168 171,-168 165,-168 159,-162 159,-156 159,-156 159,-144 159,-144 159,-138 165,-132 171,-132 171,-132 324,-132 324,-132 330,-132 336,-138 336,-144 336,-144 336,-156 336,-156 336,-162 330,-168 324,-168"/>
+<text text-anchor="middle" x="247.5" y="-146.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Plug and Play Manager</text>
+</g>
+<!-- n3&#45;&gt;n5 -->
+<g id="edge4" class="edge">
+<title>n3-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M247.5,-131.94C247.5,-123.55 247.5,-113.28 247.5,-104.1"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="249.81,-103.94 247.5,-97.34 245.19,-103.94 249.81,-103.94"/>
+<text text-anchor="middle" x="268.5" y="-112" font-family="DejaVu Sans" font-size="10.00" fill="#355663">lifecycle</text>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#225563" stroke="#7298a7" d="M472,-168C472,-168 367,-168 367,-168 361,-168 355,-162 355,-156 355,-156 355,-144 355,-144 355,-138 361,-132 367,-132 367,-132 472,-132 472,-132 478,-132 484,-138 484,-144 484,-144 484,-156 484,-156 484,-162 478,-168 472,-168"/>
+<text text-anchor="middle" x="419.5" y="-146.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Power Manager</text>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n4-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M376.98,-131.94C352.59,-122.16 321.86,-109.83 296.46,-99.64"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="297.11,-97.41 290.12,-97.1 295.39,-101.7 297.11,-97.41"/>
+<text text-anchor="middle" x="359" y="-112" font-family="DejaVu Sans" font-size="10.00" fill="#355663">power</text>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#e1eee9" stroke="#77a393" d="M309,-36C309,-36 186,-36 186,-36 180,-36 174,-30 174,-24 174,-24 174,-12 174,-12 174,-6 180,0 186,0 186,0 309,0 309,0 315,0 321,-6 321,-12 321,-12 321,-24 321,-24 321,-30 315,-36 309,-36"/>
+<text text-anchor="middle" x="247.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Bus and hardware</text>
+</g>
+<!-- n5&#45;&gt;n6 -->
+<g id="edge6" class="edge">
+<title>n5-&gt;n6</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M247.5,-60.93C247.5,-55.36 247.5,-49.05 247.5,-43.06"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="249.81,-42.83 247.5,-36.23 245.19,-42.83 249.81,-42.83"/>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">Paths into the I/O system</text><line x1="22" x2="794.52" y1="60" y2="60" stroke="#b6ced2"/></svg>

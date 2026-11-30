@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 707.2 467.6" width="707" height="468"><title>Virtual trust levels within a partition</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="663.245" height="372.62" viewBox="0.00 0.00 427.90 240.40" x="22.0" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 233.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M171,-226C171,-226 38,-226 38,-226 32,-226 26,-220 26,-214 26,-214 26,-202 26,-202 26,-196 32,-190 38,-190 38,-190 171,-190 171,-190 177,-190 183,-196 183,-202 183,-202 183,-214 183,-214 183,-220 177,-226 171,-226"/>
+<text text-anchor="middle" x="104.5" y="-204.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Applications • VTL0</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M197,-166C197,-166 12,-166 12,-166 6,-166 0,-160 0,-154 0,-154 0,-132 0,-132 0,-126 6,-120 12,-120 12,-120 197,-120 197,-120 203,-120 209,-126 209,-132 209,-132 209,-154 209,-154 209,-160 203,-166 197,-166"/>
+<text text-anchor="middle" x="104.5" y="-146.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Windows kernel and drivers</text>
+<text text-anchor="middle" x="104.5" y="-132.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">• VTL0</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M104.5,-189.78C104.5,-184.55 104.5,-178.64 104.5,-172.86"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="106.81,-172.77 104.5,-166.17 102.19,-172.77 106.81,-172.77"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M297.5,-96C297.5,-96 117.5,-96 117.5,-96 111.5,-96 105.5,-90 105.5,-84 105.5,-84 105.5,-72 105.5,-72 105.5,-66 111.5,-60 117.5,-60 117.5,-60 297.5,-60 297.5,-60 303.5,-60 309.5,-66 309.5,-72 309.5,-72 309.5,-84 309.5,-84 309.5,-90 303.5,-96 297.5,-96"/>
+<text text-anchor="middle" x="207.5" y="-74.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Hypervisor access controls</text>
+</g>
+<!-- n1&#45;&gt;n4 -->
+<g id="edge3" class="edge">
+<title>n1-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M140.52,-119.97C151.29,-113.38 163.06,-106.18 173.68,-99.69"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="175.02,-101.57 179.45,-96.16 172.61,-97.63 175.02,-101.57"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#225563" stroke="#7298a7" d="M401.5,-226C401.5,-226 221.5,-226 221.5,-226 215.5,-226 209.5,-220 209.5,-214 209.5,-214 209.5,-202 209.5,-202 209.5,-196 215.5,-190 221.5,-190 221.5,-190 401.5,-190 401.5,-190 407.5,-190 413.5,-196 413.5,-202 413.5,-202 413.5,-214 413.5,-214 413.5,-220 407.5,-226 401.5,-226"/>
+<text text-anchor="middle" x="311.5" y="-204.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Isolated user mode • VTL1</text>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M383,-161C383,-161 240,-161 240,-161 234,-161 228,-155 228,-149 228,-149 228,-137 228,-137 228,-131 234,-125 240,-125 240,-125 383,-125 383,-125 389,-125 395,-131 395,-137 395,-137 395,-149 395,-149 395,-155 389,-161 383,-161"/>
+<text text-anchor="middle" x="311.5" y="-139.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Secure kernel • VTL1</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge2" class="edge">
+<title>n2-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M311.5,-189.78C311.5,-183.12 311.5,-175.37 311.5,-168.16"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="313.81,-167.79 311.5,-161.19 309.19,-167.79 313.81,-167.79"/>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n3-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M283.36,-124.95C270.41,-117.11 254.94,-107.74 241.36,-99.51"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="242.51,-97.51 235.67,-96.06 240.11,-101.46 242.51,-97.51"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#e1eee9" stroke="#77a393" d="M265,-36C265,-36 150,-36 150,-36 144,-36 138,-30 138,-24 138,-24 138,-12 138,-12 138,-6 144,0 150,0 150,0 265,0 265,0 271,0 277,-6 277,-12 277,-12 277,-24 277,-24 277,-30 271,-36 265,-36"/>
+<text text-anchor="middle" x="207.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Physical memory</text>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n4-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M207.5,-59.91C207.5,-54.65 207.5,-48.75 207.5,-43.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="209.81,-42.77 207.5,-36.17 205.19,-42.77 209.81,-42.77"/>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">Virtual trust levels within a partition</text><line x1="22" x2="685.245" y1="60" y2="60" stroke="#b6ced2"/></svg>

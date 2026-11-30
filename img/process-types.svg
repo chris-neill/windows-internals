@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 771.6 359.1" width="772" height="359"><title>Process types and service dispatch</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="727.5699999999999" height="264.12" viewBox="0.00 0.00 469.40 170.40" x="22.0" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 163.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M157,-96C157,-96 12,-96 12,-96 6,-96 0,-90 0,-84 0,-84 0,-72 0,-72 0,-66 6,-60 12,-60 12,-60 157,-60 157,-60 163,-60 169,-66 169,-72 169,-72 169,-84 169,-84 169,-90 163,-96 157,-96"/>
+<text text-anchor="middle" x="84.5" y="-74.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Conventional process</text>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#e1eee9" stroke="#77a393" d="M337,-36C337,-36 174,-36 174,-36 168,-36 162,-30 162,-24 162,-24 162,-12 162,-12 162,-6 168,0 174,0 174,0 337,0 337,0 343,0 349,-6 349,-12 349,-12 349,-24 349,-24 349,-30 343,-36 337,-36"/>
+<text text-anchor="middle" x="255.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">NT executive and kernel</text>
+</g>
+<!-- n0&#45;&gt;n3 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M134.88,-59.91C154.97,-53.1 178.19,-45.22 198.86,-38.21"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="199.68,-40.37 205.18,-36.07 198.19,-36 199.68,-40.37"/>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#225563" stroke="#7298a7" d="M310.5,-96C310.5,-96 200.5,-96 200.5,-96 194.5,-96 188.5,-90 188.5,-84 188.5,-84 188.5,-72 188.5,-72 188.5,-66 194.5,-60 200.5,-60 200.5,-60 310.5,-60 310.5,-60 316.5,-60 322.5,-66 322.5,-72 322.5,-72 322.5,-84 322.5,-84 322.5,-90 316.5,-96 310.5,-96"/>
+<text text-anchor="middle" x="255.5" y="-74.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Minimal process</text>
+</g>
+<!-- n1&#45;&gt;n3 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M255.5,-59.91C255.5,-54.65 255.5,-48.75 255.5,-43.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="257.81,-42.77 255.5,-36.17 253.19,-42.77 257.81,-42.77"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#225563" stroke="#7298a7" d="M441,-156C441,-156 356,-156 356,-156 350,-156 344,-150 344,-144 344,-144 344,-132 344,-132 344,-126 350,-120 356,-120 356,-120 441,-120 441,-120 447,-120 453,-126 453,-132 453,-132 453,-144 453,-144 453,-150 447,-156 441,-156"/>
+<text text-anchor="middle" x="398.5" y="-134.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Pico process</text>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M443,-96C443,-96 354,-96 354,-96 348,-96 342,-90 342,-84 342,-84 342,-72 342,-72 342,-66 348,-60 354,-60 354,-60 443,-60 443,-60 449,-60 455,-66 455,-72 455,-72 455,-84 455,-84 455,-90 449,-96 443,-96"/>
+<text text-anchor="middle" x="398.5" y="-74.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Pico provider</text>
+</g>
+<!-- n2&#45;&gt;n4 -->
+<g id="edge3" class="edge">
+<title>n2-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M398.5,-119.91C398.5,-114.65 398.5,-108.75 398.5,-103.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="400.81,-102.77 398.5,-96.17 396.19,-102.77 400.81,-102.77"/>
+</g>
+<!-- n4&#45;&gt;n3 -->
+<g id="edge4" class="edge">
+<title>n4-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M356.37,-59.91C339.93,-53.25 320.99,-45.56 303.99,-38.67"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="304.81,-36.51 297.82,-36.17 303.07,-40.79 304.81,-36.51"/>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">Process types and service dispatch</text><line x1="22" x2="749.5699999999999" y1="60" y2="60" stroke="#b6ced2"/></svg>

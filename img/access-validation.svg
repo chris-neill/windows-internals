@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 828.1 487.8" width="828" height="488"><title>How an access request is evaluated</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="784.145" height="392.77000000000004" viewBox="0.00 0.00 505.90 253.40" x="22.0" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 246.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M105,-239C105,-239 12,-239 12,-239 6,-239 0,-233 0,-227 0,-227 0,-215 0,-215 0,-209 6,-203 12,-203 12,-203 105,-203 105,-203 111,-203 117,-209 117,-215 117,-215 117,-227 117,-227 117,-233 111,-239 105,-239"/>
+<text text-anchor="middle" x="58.5" y="-217.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Subject token</text>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M296,-178C296,-178 119,-178 119,-178 113,-178 107,-172 107,-166 107,-166 107,-154 107,-154 107,-148 113,-142 119,-142 119,-142 296,-142 296,-142 302,-142 308,-148 308,-154 308,-154 308,-166 308,-166 308,-172 302,-178 296,-178"/>
+<text text-anchor="middle" x="207.5" y="-156.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Mandatory integrity check</text>
+</g>
+<!-- n0&#45;&gt;n3 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M101.6,-202.93C119.2,-195.96 139.67,-187.86 157.9,-180.64"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="159.21,-182.6 164.5,-178.03 157.51,-178.31 159.21,-182.6"/>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#225563" stroke="#7298a7" d="M262.5,-239C262.5,-239 148.5,-239 148.5,-239 142.5,-239 136.5,-233 136.5,-227 136.5,-227 136.5,-215 136.5,-215 136.5,-209 142.5,-203 148.5,-203 148.5,-203 262.5,-203 262.5,-203 268.5,-203 274.5,-209 274.5,-215 274.5,-215 274.5,-227 274.5,-227 274.5,-233 268.5,-239 262.5,-239"/>
+<text text-anchor="middle" x="205.5" y="-217.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Requested rights</text>
+</g>
+<!-- n1&#45;&gt;n3 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M206.08,-202.93C206.27,-197.36 206.48,-191.05 206.68,-185.06"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="209,-184.91 206.92,-178.23 204.38,-184.75 209,-184.91"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#225563" stroke="#7298a7" d="M479.5,-239C479.5,-239 305.5,-239 305.5,-239 299.5,-239 293.5,-233 293.5,-227 293.5,-227 293.5,-215 293.5,-215 293.5,-209 299.5,-203 305.5,-203 305.5,-203 479.5,-203 479.5,-203 485.5,-203 491.5,-209 491.5,-215 491.5,-215 491.5,-227 491.5,-227 491.5,-233 485.5,-239 479.5,-239"/>
+<text text-anchor="middle" x="392.5" y="-217.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Object security descriptor</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M338.99,-202.93C316.56,-195.78 290.37,-187.43 267.31,-180.07"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="267.88,-177.83 260.89,-178.03 266.48,-182.23 267.88,-177.83"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M469,-107C469,-107 286,-107 286,-107 280,-107 274,-101 274,-95 274,-95 274,-83 274,-83 274,-77 280,-71 286,-71 286,-71 469,-71 469,-71 475,-71 481,-77 481,-83 481,-83 481,-95 481,-95 481,-101 475,-107 469,-107"/>
+<text text-anchor="middle" x="377.5" y="-85.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Discretionary access check</text>
+</g>
+<!-- n2&#45;&gt;n4 -->
+<g id="edge6" class="edge">
+<title>n2-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M390.51,-202.74C387.89,-180.01 383.26,-139.93 380.29,-114.19"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="382.55,-113.63 379.5,-107.33 377.96,-114.16 382.55,-113.63"/>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n3-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M249.52,-141.94C273.63,-132.16 304.01,-119.83 329.11,-109.64"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="330.13,-111.72 335.37,-107.1 328.39,-107.44 330.13,-111.72"/>
+<text text-anchor="middle" x="319.5" y="-122" font-family="DejaVu Sans" font-size="10.00" fill="#355663">passes</text>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#e1eee9" stroke="#77a393" d="M256.5,-36C256.5,-36 158.5,-36 158.5,-36 152.5,-36 146.5,-30 146.5,-24 146.5,-24 146.5,-12 146.5,-12 146.5,-6 152.5,0 158.5,0 158.5,0 256.5,0 256.5,0 262.5,0 268.5,-6 268.5,-12 268.5,-12 268.5,-24 268.5,-24 268.5,-30 262.5,-36 256.5,-36"/>
+<text text-anchor="middle" x="207.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Access denied</text>
+</g>
+<!-- n3&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n3-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M207.5,-141.83C207.5,-117.06 207.5,-71.19 207.5,-43.05"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="209.81,-42.91 207.5,-36.31 205.19,-42.91 209.81,-42.91"/>
+<text text-anchor="middle" x="224.5" y="-86.5" font-family="DejaVu Sans" font-size="10.00" fill="#355663">denied</text>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge7" class="edge">
+<title>n4-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M335.48,-70.94C311.37,-61.16 280.99,-48.83 255.89,-38.64"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="256.61,-36.44 249.63,-36.1 254.87,-40.72 256.61,-36.44"/>
+<text text-anchor="middle" x="319.5" y="-51" font-family="DejaVu Sans" font-size="10.00" fill="#355663">denied</text>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#e1eee9" stroke="#77a393" d="M479.5,-36C479.5,-36 299.5,-36 299.5,-36 293.5,-36 287.5,-30 287.5,-24 287.5,-24 287.5,-12 287.5,-12 287.5,-6 293.5,0 299.5,0 299.5,0 479.5,0 479.5,0 485.5,0 491.5,-6 491.5,-12 491.5,-12 491.5,-24 491.5,-24 491.5,-30 485.5,-36 479.5,-36"/>
+<text text-anchor="middle" x="389.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Handle with granted rights</text>
+</g>
+<!-- n4&#45;&gt;n6 -->
+<g id="edge8" class="edge">
+<title>n4-&gt;n6</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M380.47,-70.94C381.93,-62.55 383.71,-52.28 385.31,-43.1"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="387.63,-43.24 386.48,-36.34 383.08,-42.45 387.63,-43.24"/>
+<text text-anchor="middle" x="402.5" y="-51" font-family="DejaVu Sans" font-size="10.00" fill="#355663">granted</text>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">How an access request is evaluated</text><line x1="22" x2="806.145" y1="60" y2="60" stroke="#b6ced2"/></svg>

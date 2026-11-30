@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550.0 669.1" width="550" height="669"><title>Roles in a layered device stack</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="335.42" height="574.12" viewBox="0.00 0.00 216.40 370.40" x="107.28999999999999" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 363.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M145,-356C145,-356 57,-356 57,-356 51,-356 45,-350 45,-344 45,-344 45,-332 45,-332 45,-326 51,-320 57,-320 57,-320 145,-320 145,-320 151,-320 157,-326 157,-332 157,-332 157,-344 157,-344 157,-350 151,-356 145,-356"/>
+<text text-anchor="middle" x="101" y="-334.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Incoming IRP</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M190,-296C190,-296 12,-296 12,-296 6,-296 0,-290 0,-284 0,-284 0,-272 0,-272 0,-266 6,-260 12,-260 12,-260 190,-260 190,-260 196,-260 202,-266 202,-272 202,-272 202,-284 202,-284 202,-290 196,-296 190,-296"/>
+<text text-anchor="middle" x="101" y="-274.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Upper filter device objects</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M101,-319.91C101,-314.65 101,-308.75 101,-303.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="103.31,-302.77 101,-296.17 98.69,-302.77 103.31,-302.77"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M183.5,-236C183.5,-236 18.5,-236 18.5,-236 12.5,-236 6.5,-230 6.5,-224 6.5,-224 6.5,-202 6.5,-202 6.5,-196 12.5,-190 18.5,-190 18.5,-190 183.5,-190 183.5,-190 189.5,-190 195.5,-196 195.5,-202 195.5,-202 195.5,-224 195.5,-224 195.5,-230 189.5,-236 183.5,-236"/>
+<text text-anchor="middle" x="101" y="-216.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Function device object •</text>
+<text text-anchor="middle" x="101" y="-202.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">FDO</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M101,-259.78C101,-254.55 101,-248.64 101,-242.86"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="103.31,-242.77 101,-236.17 98.69,-242.77 103.31,-242.77"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M189.5,-166C189.5,-166 12.5,-166 12.5,-166 6.5,-166 0.5,-160 0.5,-154 0.5,-154 0.5,-142 0.5,-142 0.5,-136 6.5,-130 12.5,-130 12.5,-130 189.5,-130 189.5,-130 195.5,-130 201.5,-136 201.5,-142 201.5,-142 201.5,-154 201.5,-154 201.5,-160 195.5,-166 189.5,-166"/>
+<text text-anchor="middle" x="101" y="-144.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Lower filter device objects</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M101,-189.97C101,-184.48 101,-178.57 101,-172.99"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="103.31,-172.76 101,-166.16 98.69,-172.76 103.31,-172.76"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M182,-106C182,-106 20,-106 20,-106 14,-106 8,-100 8,-94 8,-94 8,-72 8,-72 8,-66 14,-60 20,-60 20,-60 182,-60 182,-60 188,-60 194,-66 194,-72 194,-72 194,-94 194,-94 194,-100 188,-106 182,-106"/>
+<text text-anchor="middle" x="101" y="-86.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Physical device object •</text>
+<text text-anchor="middle" x="101" y="-72.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">PDO</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n3-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M101,-129.78C101,-124.55 101,-118.64 101,-112.86"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="103.31,-112.77 101,-106.17 98.69,-112.77 103.31,-112.77"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#e1eee9" stroke="#77a393" d="M135.5,-36C135.5,-36 66.5,-36 66.5,-36 60.5,-36 54.5,-30 54.5,-24 54.5,-24 54.5,-12 54.5,-12 54.5,-6 60.5,0 66.5,0 66.5,0 135.5,0 135.5,0 141.5,0 147.5,-6 147.5,-12 147.5,-12 147.5,-24 147.5,-24 147.5,-30 141.5,-36 135.5,-36"/>
+<text text-anchor="middle" x="101" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Bus driver</text>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n4-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M101,-59.97C101,-54.48 101,-48.57 101,-42.99"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="103.31,-42.76 101,-36.16 98.69,-42.76 103.31,-42.76"/>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">Roles in a layered device stack</text><line x1="22" x2="528" y1="60" y2="60" stroke="#b6ced2"/></svg>

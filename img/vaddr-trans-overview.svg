@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 722.0 599.4" width="722" height="599"><title>Virtual-to-physical translation</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="677.97" height="504.37" viewBox="0.00 0.00 437.40 325.40" x="22.0" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 318.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M242.5,-311C242.5,-311 104.5,-311 104.5,-311 98.5,-311 92.5,-305 92.5,-299 92.5,-299 92.5,-287 92.5,-287 92.5,-281 98.5,-275 104.5,-275 104.5,-275 242.5,-275 242.5,-275 248.5,-275 254.5,-281 254.5,-287 254.5,-287 254.5,-299 254.5,-299 254.5,-305 248.5,-311 242.5,-311"/>
+<text text-anchor="middle" x="173.5" y="-289.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Virtual page number</text>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M211.5,-250C211.5,-250 135.5,-250 135.5,-250 129.5,-250 123.5,-244 123.5,-238 123.5,-238 123.5,-226 123.5,-226 123.5,-220 129.5,-214 135.5,-214 135.5,-214 211.5,-214 211.5,-214 217.5,-214 223.5,-220 223.5,-226 223.5,-226 223.5,-238 223.5,-238 223.5,-244 217.5,-250 211.5,-250"/>
+<text text-anchor="middle" x="173.5" y="-228.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">TLB lookup</text>
+</g>
+<!-- n0&#45;&gt;n2 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M173.5,-274.93C173.5,-269.36 173.5,-263.05 173.5,-257.06"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="175.81,-256.83 173.5,-250.23 171.19,-256.83 175.81,-256.83"/>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#225563" stroke="#7298a7" d="M411,-97C411,-97 334,-97 334,-97 328,-97 322,-91 322,-85 322,-85 322,-73 322,-73 322,-67 328,-61 334,-61 334,-61 411,-61 411,-61 417,-61 423,-67 423,-73 423,-73 423,-85 423,-85 423,-91 417,-97 411,-97"/>
+<text text-anchor="middle" x="372.5" y="-75.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Page offset</text>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#e1eee9" stroke="#77a393" d="M382.5,-36C382.5,-36 270.5,-36 270.5,-36 264.5,-36 258.5,-30 258.5,-24 258.5,-24 258.5,-12 258.5,-12 258.5,-6 264.5,0 270.5,0 270.5,0 382.5,0 382.5,0 388.5,0 394.5,-6 394.5,-12 394.5,-12 394.5,-24 394.5,-24 394.5,-30 388.5,-36 382.5,-36"/>
+<text text-anchor="middle" x="326.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Physical address</text>
+</g>
+<!-- n1&#45;&gt;n5 -->
+<g id="edge7" class="edge">
+<title>n1-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M359.19,-60.93C354.47,-54.87 349.07,-47.95 344.05,-41.51"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="345.81,-40.02 339.93,-36.23 342.17,-42.86 345.81,-40.02"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M175.5,-179C175.5,-179 67.5,-179 67.5,-179 61.5,-179 55.5,-173 55.5,-167 55.5,-167 55.5,-155 55.5,-155 55.5,-149 61.5,-143 67.5,-143 67.5,-143 175.5,-143 175.5,-143 181.5,-143 187.5,-149 187.5,-155 187.5,-155 187.5,-167 187.5,-167 187.5,-173 181.5,-179 175.5,-179"/>
+<text text-anchor="middle" x="121.5" y="-157.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Page-table walk</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M160.65,-213.94C154.01,-205.14 145.82,-194.27 138.65,-184.76"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="140.38,-183.22 134.57,-179.34 136.69,-186 140.38,-183.22"/>
+<text text-anchor="middle" x="163.5" y="-194" font-family="DejaVu Sans" font-size="10.00" fill="#355663">miss</text>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M291,-97C291,-97 136,-97 136,-97 130,-97 124,-91 124,-85 124,-85 124,-73 124,-73 124,-67 130,-61 136,-61 136,-61 291,-61 291,-61 297,-61 303,-67 303,-73 303,-73 303,-85 303,-85 303,-91 297,-97 291,-97"/>
+<text text-anchor="middle" x="213.5" y="-75.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Physical frame number</text>
+</g>
+<!-- n2&#45;&gt;n4 -->
+<g id="edge2" class="edge">
+<title>n2-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M181.03,-213.97C187.74,-198.81 196.5,-179 196.5,-179 196.5,-179 211.5,-131 211.5,-131 211.5,-131 212.04,-117.27 212.56,-104.05"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="214.87,-103.95 212.82,-97.27 210.26,-103.77 214.87,-103.95"/>
+<text text-anchor="middle" x="214" y="-158.5" font-family="DejaVu Sans" font-size="10.00" fill="#355663">hit</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n3-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M128.27,-142.73C134.07,-127.94 141.5,-109 141.5,-109 141.5,-109 152.05,-104.75 165.07,-99.51"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="165.94,-101.65 171.2,-97.04 164.22,-97.36 165.94,-101.65"/>
+<text text-anchor="middle" x="176.5" y="-117.5" font-family="DejaVu Sans" font-size="10.00" fill="#355663">valid mapping</text>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#e1eee9" stroke="#77a393" d="M81,-97C81,-97 12,-97 12,-97 6,-97 0,-91 0,-85 0,-85 0,-73 0,-73 0,-67 6,-61 12,-61 12,-61 81,-61 81,-61 87,-61 93,-67 93,-73 93,-73 93,-85 93,-85 93,-91 87,-97 81,-97"/>
+<text text-anchor="middle" x="46.5" y="-75.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Page fault</text>
+</g>
+<!-- n3&#45;&gt;n6 -->
+<g id="edge5" class="edge">
+<title>n3-&gt;n6</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M78.03,-142.96C61.92,-136.65 47.5,-131 47.5,-131 47.5,-131 47.23,-117.27 46.97,-104.05"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="49.28,-103.82 46.84,-97.27 44.66,-103.91 49.28,-103.82"/>
+<text text-anchor="middle" x="82.5" y="-123" font-family="DejaVu Sans" font-size="10.00" fill="#355663">unavailable or</text>
+<text text-anchor="middle" x="82.5" y="-112" font-family="DejaVu Sans" font-size="10.00" fill="#355663">disallowed</text>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge6" class="edge">
+<title>n4-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M246.18,-60.93C259.19,-54.15 274.25,-46.28 287.79,-39.21"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="289.11,-41.13 293.89,-36.03 286.97,-37.03 289.11,-41.13"/>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">Virtual-to-physical translation</text><line x1="22" x2="699.97" y1="60" y2="60" stroke="#b6ced2"/></svg>

@@ -1,0 +1,27 @@
+# System cache
+
+[Chapter 07 — File Objects, Volume Mounts, Caching, and Oplocks](../../07-file-objects-volume-mounts-caching-and-oplocks.md)
+
+For cached file I/O, the Cache Manager works with the [Memory Manager](../05-virtual-address-spaces-paging-and-memory-allocation/memory-manager.md) to map regions of a file and retain resident data. Cache identity follows the stream and file offset. Read-ahead can populate pages before the next read, while lazy writing can persist modified pages after the caller's write has returned. A successful cached write and durable storage are consequently different milestones.[^sym-3]
+
+The deferred operation and the data copy have separate entry points. `CcDeferWrite` can enqueue deferred work and schedule a lazy-write scan, whereas `CcCopyWrite` passes the file, offset, length and caller's wait preference into the copy path. A deferred-write stack explains why the producer paused; it does not identify a completed write of those bytes to a storage device.[^nt-evidence-2]
+
+For an ordinary stream, file size sets the logical end, valid data length (VDL) marks the initialized prefix, and allocation size describes backing space. Suppose a file has been extended to 64 KiB but its VDL is 16 KiB. With those assumed sizes, an ordinary read wholly within the uninitialized range at 32 KiB would yield zeros. A read beginning at 64 KiB would start at end of file. Extending the stream can thus preserve zero-read semantics without exposing old cluster contents.
+
+File systems can also use the cache to modify their own metadata. Pinning a region gives the file system a stable cached buffer while it edits it. The file system marks the pinned data dirty and releases the pin when finished. A logging file system can associate a log sequence number with the update so the required log records reach storage before the affected metadata. Releasing the pin ends the caller's use of the buffer. Persistence remains a separate event.[^source-2]
+
+A cached writer can produce dirty pages faster than storage can absorb them. The file system can ask `CcCanIWrite` whether a write may proceed and use `CcDeferWrite` to arrange a callback when the cache can admit more work. A caller can therefore experience storage pressure while still on the cached write path, before any device request for its particular bytes appears. Compare the backlog of dirty pages with writeback progress when interpreting that interval.[^source-4]
+
+Correlate the stream and byte range across the caller's cached write and later paging I/O. Those operations can occur on different threads and use different file objects. Matching only the initiating thread can hide the eventual writeback.
+
+The scope of write throttling can vary even within one kernel build. `CcCanIWrite` obtains cache-partition state for a file and checks whether per-volume lazy writing is enabled. That choice changes which deferred-write list it consults before stream-level admission checks. If writes stall on one volume, compare that volume's outstanding cached writes and writeback progress with activity elsewhere. The presence of the per-volume branch in the binary does not establish which mode a running machine selected.[^kernel-build-3]
+
+[^sym-3]: Initializing a stream’s cache map — `nt!CcInitializeCacheMap`, line 535,491 in `ntoskrnl.26200.8737.c`. [CcInitializeCacheMap](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/ntifs/nf-ntifs-ccinitializecachemap)
+
+[^nt-evidence-2]: `ntoskrnl.26200.8737.c`, `nt!CcDeferWrite` (line 788,714), `nt!CcCopyWrite` (line 601,854).
+
+[^source-2]: David Probert, *Cache Manager*, “The Three File Sizes,” “Valid Data Length” and “Mapping/Pinning Method”; *Windows NT File System Internals*, chapters 6–8.
+
+[^source-4]: David Probert, *Cache Manager*, “Write Throttling”.
+
+[^kernel-build-3]: Windows 11 x64 decompilation, `ntoskrnl.26200.8737.c`, `nt!CcCanIWrite` (line 649,998).

@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864.0 501.5" width="864" height="502"><title>Filesystem paths in WSL 1</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="820.0" height="406.54893546789896" viewBox="0.00 0.00 605.90 300.40" x="22.0" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 293.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M325.5,-286C325.5,-286 232.5,-286 232.5,-286 226.5,-286 220.5,-280 220.5,-274 220.5,-274 220.5,-262 220.5,-262 220.5,-256 226.5,-250 232.5,-250 232.5,-250 325.5,-250 325.5,-250 331.5,-250 337.5,-256 337.5,-262 337.5,-262 337.5,-274 337.5,-274 337.5,-280 331.5,-286 325.5,-286"/>
+<text text-anchor="middle" x="279" y="-264.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Linux process</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M342,-226C342,-226 216,-226 216,-226 210,-226 204,-220 204,-214 204,-214 204,-202 204,-202 204,-196 210,-190 216,-190 216,-190 342,-190 342,-190 348,-190 354,-196 354,-202 354,-202 354,-214 354,-214 354,-220 348,-226 342,-226"/>
+<text text-anchor="middle" x="279" y="-204.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Linux syscall entry</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M279,-249.91C279,-244.65 279,-238.75 279,-233.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="281.31,-232.77 279,-226.17 276.69,-232.77 281.31,-232.77"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M362.5,-166C362.5,-166 195.5,-166 195.5,-166 189.5,-166 183.5,-160 183.5,-154 183.5,-154 183.5,-142 183.5,-142 183.5,-136 189.5,-130 195.5,-130 195.5,-130 362.5,-130 362.5,-130 368.5,-130 374.5,-136 374.5,-142 374.5,-142 374.5,-154 374.5,-154 374.5,-160 368.5,-166 362.5,-166"/>
+<text text-anchor="middle" x="279" y="-144.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">LxCore virtual filesystem</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M279,-189.91C279,-184.65 279,-178.75 279,-173.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="281.31,-172.77 279,-166.17 276.69,-172.77 281.31,-172.77"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M158,-101C158,-101 12,-101 12,-101 6,-101 0,-95 0,-89 0,-89 0,-77 0,-77 0,-71 6,-65 12,-65 12,-65 158,-65 158,-65 164,-65 170,-71 170,-77 170,-77 170,-89 170,-89 170,-95 164,-101 158,-101"/>
+<text text-anchor="middle" x="85" y="-79.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">LxFs distro filesystem</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M226.5,-129.95C201.05,-121.69 170.39,-111.73 144.12,-103.2"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="144.53,-100.9 137.54,-101.06 143.1,-105.3 144.53,-100.9"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M357,-101C357,-101 201,-101 201,-101 195,-101 189,-95 189,-89 189,-89 189,-77 189,-77 189,-71 195,-65 201,-65 201,-65 357,-65 357,-65 363,-65 369,-71 369,-77 369,-77 369,-89 369,-89 369,-95 363,-101 357,-101"/>
+<text text-anchor="middle" x="279" y="-79.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">DrvFs Windows mounts</text>
+</g>
+<!-- n2&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n2-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M279,-129.78C279,-123.12 279,-115.37 279,-108.16"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="281.31,-107.79 279,-101.19 276.69,-107.79 281.31,-107.79"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#e1eee9" stroke="#77a393" d="M579.5,-106C579.5,-106 400.5,-106 400.5,-106 394.5,-106 388.5,-100 388.5,-94 388.5,-94 388.5,-72 388.5,-72 388.5,-66 394.5,-60 400.5,-60 400.5,-60 579.5,-60 579.5,-60 585.5,-60 591.5,-66 591.5,-72 591.5,-72 591.5,-94 591.5,-94 591.5,-100 585.5,-106 579.5,-106"/>
+<text text-anchor="middle" x="490" y="-86.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Virtual filesystems such as</text>
+<text text-anchor="middle" x="490" y="-72.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">procfs</text>
+</g>
+<!-- n2&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n2-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M336.1,-129.95C358.73,-123.19 385.16,-115.3 409.66,-107.99"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="410.51,-110.14 416.18,-106.04 409.19,-105.72 410.51,-110.14"/>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#e1eee9" stroke="#77a393" d="M278,-36C278,-36 86,-36 86,-36 80,-36 74,-30 74,-24 74,-24 74,-12 74,-12 74,-6 80,0 86,0 86,0 278,0 278,0 284,0 290,-6 290,-12 290,-12 290,-24 290,-24 290,-30 284,-36 278,-36"/>
+<text text-anchor="middle" x="182" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Windows filesystem services</text>
+</g>
+<!-- n3&#45;&gt;n6 -->
+<g id="edge6" class="edge">
+<title>n3-&gt;n6</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M111.25,-64.95C123.22,-57.18 137.5,-47.9 150.08,-39.73"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="151.45,-41.59 155.73,-36.06 148.94,-37.72 151.45,-41.59"/>
+</g>
+<!-- n4&#45;&gt;n6 -->
+<g id="edge7" class="edge">
+<title>n4-&gt;n6</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M252.75,-64.95C240.78,-57.18 226.5,-47.9 213.92,-39.73"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="215.06,-37.72 208.27,-36.06 212.55,-41.59 215.06,-37.72"/>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">Filesystem paths in WSL 1</text><line x1="22" x2="842.0" y1="60" y2="60" stroke="#b6ced2"/></svg>

@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550.0 669.1" width="550" height="669"><title>Hyper-V partitions and device services</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="457.87" height="574.12" viewBox="0.00 0.00 295.40 370.40" x="46.065" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 363.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M217,-226C217,-226 124,-226 124,-226 118,-226 112,-220 112,-214 112,-214 112,-202 112,-202 112,-196 118,-190 124,-190 124,-190 217,-190 217,-190 223,-190 229,-196 229,-202 229,-202 229,-214 229,-214 229,-220 223,-226 217,-226"/>
+<text text-anchor="middle" x="170.5" y="-204.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Root partition</text>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M153,-166C153,-166 12,-166 12,-166 6,-166 0,-160 0,-154 0,-154 0,-132 0,-132 0,-126 6,-120 12,-120 12,-120 153,-120 153,-120 159,-120 165,-126 165,-132 165,-132 165,-154 165,-154 165,-160 159,-166 153,-166"/>
+<text text-anchor="middle" x="82.5" y="-146.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Virtualization service</text>
+<text text-anchor="middle" x="82.5" y="-132.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">provider</text>
+</g>
+<!-- n0&#45;&gt;n2 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M146.45,-189.78C137.95,-183.69 128.17,-176.7 118.87,-170.04"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="120.17,-168.13 113.46,-166.17 117.49,-171.89 120.17,-168.13"/>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M269,-161C269,-161 196,-161 196,-161 190,-161 184,-155 184,-149 184,-149 184,-137 184,-137 184,-131 190,-125 196,-125 196,-125 269,-125 269,-125 275,-125 281,-131 281,-137 281,-137 281,-149 281,-149 281,-155 275,-161 269,-161"/>
+<text text-anchor="middle" x="232.5" y="-139.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Hypervisor</text>
+</g>
+<!-- n0&#45;&gt;n6 -->
+<g id="edge7" class="edge">
+<title>n0-&gt;n6</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M187.44,-189.78C194.69,-182.42 203.23,-173.74 210.92,-165.93"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="212.6,-167.52 215.58,-161.19 209.3,-164.28 212.6,-167.52"/>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#225563" stroke="#7298a7" d="M206.5,-356C206.5,-356 110.5,-356 110.5,-356 104.5,-356 98.5,-350 98.5,-344 98.5,-344 98.5,-332 98.5,-332 98.5,-326 104.5,-320 110.5,-320 110.5,-320 206.5,-320 206.5,-320 212.5,-320 218.5,-326 218.5,-332 218.5,-332 218.5,-344 218.5,-344 218.5,-350 212.5,-356 206.5,-356"/>
+<text text-anchor="middle" x="158.5" y="-334.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Child partition</text>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M173,-296C173,-296 32,-296 32,-296 26,-296 20,-290 20,-284 20,-284 20,-262 20,-262 20,-256 26,-250 32,-250 32,-250 173,-250 173,-250 179,-250 185,-256 185,-262 185,-262 185,-284 185,-284 185,-290 179,-296 173,-296"/>
+<text text-anchor="middle" x="102.5" y="-276.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Virtualization service</text>
+<text text-anchor="middle" x="102.5" y="-262.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">client</text>
+</g>
+<!-- n1&#45;&gt;n3 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M143.2,-319.78C138.14,-314.09 132.38,-307.61 126.81,-301.35"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="128.32,-299.57 122.2,-296.17 124.86,-302.63 128.32,-299.57"/>
+</g>
+<!-- n1&#45;&gt;n6 -->
+<g id="edge8" class="edge">
+<title>n1-&gt;n6</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M173.56,-319.85C183.42,-308.61 194.5,-296 194.5,-296 194.5,-296 238.5,-226 238.5,-226 238.5,-226 238.5,-190 238.5,-190 238.5,-190 237.06,-178.96 235.59,-167.7"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="237.88,-167.37 234.73,-161.13 233.3,-167.97 237.88,-167.37"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M175,-96C175,-96 22,-96 22,-96 16,-96 10,-90 10,-84 10,-84 10,-72 10,-72 10,-66 16,-60 22,-60 22,-60 175,-60 175,-60 181,-60 187,-66 187,-72 187,-72 187,-84 187,-84 187,-90 181,-96 175,-96"/>
+<text text-anchor="middle" x="98.5" y="-74.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Physical device drivers</text>
+</g>
+<!-- n2&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n2-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M88.1,-119.97C89.52,-114.35 91.06,-108.3 92.5,-102.62"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="94.76,-103.12 94.14,-96.16 90.28,-101.99 94.76,-103.12"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M81,-226C81,-226 34,-226 34,-226 28,-226 22,-220 22,-214 22,-214 22,-202 22,-202 22,-196 28,-190 34,-190 34,-190 81,-190 81,-190 87,-190 93,-196 93,-202 93,-202 93,-214 93,-214 93,-220 87,-226 81,-226"/>
+<text text-anchor="middle" x="57.5" y="-204.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">VMBus</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge3" class="edge">
+<title>n3-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M86.76,-249.97C82.58,-244.11 78.05,-237.78 73.84,-231.88"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="75.47,-230.19 69.76,-226.16 71.71,-232.87 75.47,-230.19"/>
+</g>
+<!-- n4&#45;&gt;n2 -->
+<g id="edge4" class="edge">
+<title>n4-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M64.33,-189.78C66.45,-184.43 68.86,-178.39 71.2,-172.48"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="73.42,-173.15 73.7,-166.17 69.12,-171.45 73.42,-173.15"/>
+</g>
+<!-- n7 -->
+<g id="node8" class="node">
+<title>n7</title>
+<path fill="#e1eee9" stroke="#77a393" d="M189.5,-36C189.5,-36 123.5,-36 123.5,-36 117.5,-36 111.5,-30 111.5,-24 111.5,-24 111.5,-12 111.5,-12 111.5,-6 117.5,0 123.5,0 123.5,0 189.5,0 189.5,0 195.5,0 201.5,-6 201.5,-12 201.5,-12 201.5,-24 201.5,-24 201.5,-30 195.5,-36 189.5,-36"/>
+<text text-anchor="middle" x="156.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Hardware</text>
+</g>
+<!-- n5&#45;&gt;n7 -->
+<g id="edge6" class="edge">
+<title>n5-&gt;n7</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M115.59,-59.91C121.55,-53.95 128.33,-47.17 134.63,-40.87"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="136.3,-42.47 139.33,-36.17 133.03,-39.2 136.3,-42.47"/>
+</g>
+<!-- n6&#45;&gt;n7 -->
+<g id="edge9" class="edge">
+<title>n6-&gt;n7</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M224.87,-124.61C214.3,-100.54 196.5,-60 196.5,-60 196.5,-60 187.41,-50.68 177.9,-40.93"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="179.49,-39.26 173.23,-36.15 176.19,-42.49 179.49,-39.26"/>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">Hyper-V partitions and device services</text><line x1="22" x2="528" y1="60" y2="60" stroke="#b6ced2"/></svg>

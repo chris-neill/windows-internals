@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 666.2 359.1" width="666" height="359"><title>Membership in a nested job hierarchy</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="622.17" height="264.12" viewBox="0.00 0.00 401.40 170.40" x="22.0" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 163.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M266,-156C266,-156 230,-156 230,-156 224,-156 218,-150 218,-144 218,-144 218,-132 218,-132 218,-126 224,-120 230,-120 230,-120 266,-120 266,-120 272,-120 278,-126 278,-132 278,-132 278,-144 278,-144 278,-150 272,-156 266,-156"/>
+<text text-anchor="middle" x="248" y="-134.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Job 1</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M172,-96C172,-96 136,-96 136,-96 130,-96 124,-90 124,-84 124,-84 124,-72 124,-72 124,-66 130,-60 136,-60 136,-60 172,-60 172,-60 178,-60 184,-66 184,-72 184,-72 184,-84 184,-84 184,-90 178,-96 172,-96"/>
+<text text-anchor="middle" x="154" y="-74.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Job 2</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M220.31,-119.91C210.07,-113.6 198.36,-106.37 187.65,-99.76"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="188.65,-97.67 181.82,-96.17 186.23,-101.6 188.65,-97.67"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M266,-96C266,-96 230,-96 230,-96 224,-96 218,-90 218,-84 218,-84 218,-72 218,-72 218,-66 224,-60 230,-60 230,-60 266,-60 266,-60 272,-60 278,-66 278,-72 278,-72 278,-84 278,-84 278,-90 272,-96 266,-96"/>
+<text text-anchor="middle" x="248" y="-74.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Job 3</text>
+</g>
+<!-- n0&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n0-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M248,-119.91C248,-114.65 248,-108.75 248,-103.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="250.31,-102.77 248,-96.17 245.69,-102.77 250.31,-102.77"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#e1eee9" stroke="#77a393" d="M375,-96C375,-96 309,-96 309,-96 303,-96 297,-90 297,-84 297,-84 297,-72 297,-72 297,-66 303,-60 309,-60 309,-60 375,-60 375,-60 381,-60 387,-66 387,-72 387,-72 387,-84 387,-84 387,-90 381,-96 375,-96"/>
+<text text-anchor="middle" x="342" y="-74.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Process 4</text>
+</g>
+<!-- n0&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n0-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M275.69,-119.91C285.93,-113.6 297.64,-106.37 308.35,-99.76"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="309.77,-101.6 314.18,-96.17 307.35,-97.67 309.77,-101.6"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#e1eee9" stroke="#77a393" d="M78,-36C78,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 78,0 78,0 84,0 90,-6 90,-12 90,-12 90,-24 90,-24 90,-30 84,-36 78,-36"/>
+<text text-anchor="middle" x="45" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Process 1</text>
+</g>
+<!-- n1&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n1-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M123.93,-61C111.36,-54.31 96.6,-46.46 83.28,-39.37"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="84.18,-37.23 77.26,-36.17 82.01,-41.31 84.18,-37.23"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#e1eee9" stroke="#77a393" d="M187,-36C187,-36 121,-36 121,-36 115,-36 109,-30 109,-24 109,-24 109,-12 109,-12 109,-6 115,0 121,0 121,0 187,0 187,0 193,0 199,-6 199,-12 199,-12 199,-24 199,-24 199,-30 193,-36 187,-36"/>
+<text text-anchor="middle" x="154" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Process 3</text>
+</g>
+<!-- n1&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n1-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M154,-59.91C154,-54.65 154,-48.75 154,-43.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="156.31,-42.77 154,-36.17 151.69,-42.77 156.31,-42.77"/>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#e1eee9" stroke="#77a393" d="M296,-36C296,-36 230,-36 230,-36 224,-36 218,-30 218,-24 218,-24 218,-12 218,-12 218,-6 224,0 230,0 230,0 296,0 296,0 302,0 308,-6 308,-12 308,-12 308,-24 308,-24 308,-30 302,-36 296,-36"/>
+<text text-anchor="middle" x="263" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Process 2</text>
+</g>
+<!-- n2&#45;&gt;n6 -->
+<g id="edge6" class="edge">
+<title>n2-&gt;n6</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M252.42,-59.91C253.81,-54.53 255.37,-48.49 256.86,-42.73"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="259.14,-43.13 258.56,-36.17 254.67,-41.98 259.14,-43.13"/>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">Membership in a nested job hierarchy</text><line x1="22" x2="644.17" y1="60" y2="60" stroke="#b6ced2"/></svg>

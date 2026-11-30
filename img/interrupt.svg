@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550.0 793.1" width="550" height="793"><title>From a device interrupt to deferred work</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="352.47" height="698.12" viewBox="0.00 0.00 227.40 450.40" x="98.76499999999999" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 443.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M183,-436C183,-436 30,-436 30,-436 24,-436 18,-430 18,-424 18,-424 18,-412 18,-412 18,-406 24,-400 30,-400 30,-400 183,-400 183,-400 189,-400 195,-406 195,-412 195,-412 195,-424 195,-424 195,-430 189,-436 183,-436"/>
+<text text-anchor="middle" x="106.5" y="-414.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Device raises interrupt</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M190.5,-376C190.5,-376 22.5,-376 22.5,-376 16.5,-376 10.5,-370 10.5,-364 10.5,-364 10.5,-352 10.5,-352 10.5,-346 16.5,-340 22.5,-340 22.5,-340 190.5,-340 190.5,-340 196.5,-340 202.5,-346 202.5,-352 202.5,-352 202.5,-364 202.5,-364 202.5,-370 196.5,-376 190.5,-376"/>
+<text text-anchor="middle" x="106.5" y="-354.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Processor dispatches ISR</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M106.5,-399.91C106.5,-394.65 106.5,-388.75 106.5,-383.11"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="108.81,-382.77 106.5,-376.17 104.19,-382.77 108.81,-382.77"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M190.5,-316C190.5,-316 22.5,-316 22.5,-316 16.5,-316 10.5,-310 10.5,-304 10.5,-304 10.5,-282 10.5,-282 10.5,-276 16.5,-270 22.5,-270 22.5,-270 190.5,-270 190.5,-270 196.5,-270 202.5,-276 202.5,-282 202.5,-282 202.5,-304 202.5,-304 202.5,-310 196.5,-316 190.5,-316"/>
+<text text-anchor="middle" x="106.5" y="-296.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Acknowledge device and</text>
+<text text-anchor="middle" x="106.5" y="-282.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">capture state</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M106.5,-339.78C106.5,-334.55 106.5,-328.64 106.5,-322.86"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="108.81,-322.77 106.5,-316.17 104.19,-322.77 108.81,-322.77"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M145,-246C145,-246 68,-246 68,-246 62,-246 56,-240 56,-234 56,-234 56,-222 56,-222 56,-216 62,-210 68,-210 68,-210 145,-210 145,-210 151,-210 157,-216 157,-222 157,-222 157,-234 157,-234 157,-240 151,-246 145,-246"/>
+<text text-anchor="middle" x="106.5" y="-224.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Queue DPC</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M106.5,-269.97C106.5,-264.48 106.5,-258.57 106.5,-252.99"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="108.81,-252.76 106.5,-246.16 104.19,-252.76 108.81,-252.76"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M193.5,-186C193.5,-186 19.5,-186 19.5,-186 13.5,-186 7.5,-180 7.5,-174 7.5,-174 7.5,-152 7.5,-152 7.5,-146 13.5,-140 19.5,-140 19.5,-140 193.5,-140 193.5,-140 199.5,-140 205.5,-146 205.5,-152 205.5,-152 205.5,-174 205.5,-174 205.5,-180 199.5,-186 193.5,-186"/>
+<text text-anchor="middle" x="106.5" y="-166.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">DPC processes completed</text>
+<text text-anchor="middle" x="106.5" y="-152.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">work</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n3-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M106.5,-209.78C106.5,-204.55 106.5,-198.64 106.5,-192.86"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="108.81,-192.77 106.5,-186.17 104.19,-192.77 108.81,-192.77"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M201,-116C201,-116 12,-116 12,-116 6,-116 0,-110 0,-104 0,-104 0,-82 0,-82 0,-76 6,-70 12,-70 12,-70 201,-70 201,-70 207,-70 213,-76 213,-82 213,-82 213,-104 213,-104 213,-110 207,-116 201,-116"/>
+<text text-anchor="middle" x="106.5" y="-96.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Queue work item if blocking</text>
+<text text-anchor="middle" x="106.5" y="-82.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">is required</text>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n4-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M106.5,-139.73C106.5,-134.4 106.5,-128.62 106.5,-123.02"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="108.81,-122.68 106.5,-116.08 104.19,-122.68 108.81,-122.68"/>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#e1eee9" stroke="#77a393" d="M158,-46C158,-46 55,-46 55,-46 49,-46 43,-40 43,-34 43,-34 43,-12 43,-12 43,-6 49,0 55,0 55,0 158,0 158,0 164,0 170,-6 170,-12 170,-12 170,-34 170,-34 170,-40 164,-46 158,-46"/>
+<text text-anchor="middle" x="106.5" y="-26.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Worker runs at</text>
+<text text-anchor="middle" x="106.5" y="-12.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">PASSIVE_LEVEL</text>
+</g>
+<!-- n5&#45;&gt;n6 -->
+<g id="edge6" class="edge">
+<title>n5-&gt;n6</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M106.5,-69.73C106.5,-64.4 106.5,-58.62 106.5,-53.02"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="108.81,-52.68 106.5,-46.08 104.19,-52.68 108.81,-52.68"/>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">From a device interrupt to deferred work</text><line x1="22" x2="528" y1="60" y2="60" stroke="#b6ced2"/></svg>

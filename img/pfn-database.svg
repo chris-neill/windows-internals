@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864.0 390.9" width="864" height="391"><title>PTE states and corresponding PFN records</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="820.0" height="295.8958816188269" viewBox="0.00 0.00 560.90 202.40" x="22.0" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 195.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M131,-112C131,-112 12,-112 12,-112 6,-112 0,-106 0,-100 0,-100 0,-88 0,-88 0,-82 6,-76 12,-76 12,-76 131,-76 131,-76 137,-76 143,-82 143,-88 143,-88 143,-100 143,-100 143,-106 137,-112 131,-112"/>
+<text text-anchor="middle" x="71.5" y="-90.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Valid process PTE</text>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#e1eee9" stroke="#77a393" d="M174.5,-36C174.5,-36 62.5,-36 62.5,-36 56.5,-36 50.5,-30 50.5,-24 50.5,-24 50.5,-12 50.5,-12 50.5,-6 56.5,0 62.5,0 62.5,0 174.5,0 174.5,0 180.5,0 186.5,-6 186.5,-12 186.5,-12 186.5,-24 186.5,-24 186.5,-30 180.5,-36 174.5,-36"/>
+<text text-anchor="middle" x="118.5" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Active PFN entry</text>
+</g>
+<!-- n0&#45;&gt;n4 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M82.4,-75.84C88.81,-65.75 96.99,-52.87 103.94,-41.92"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="106.07,-42.88 107.66,-36.07 102.17,-40.4 106.07,-42.88"/>
+<text text-anchor="middle" x="134.5" y="-51" font-family="DejaVu Sans" font-size="10.00" fill="#355663">frame number</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#225563" stroke="#7298a7" d="M499,-188C499,-188 404,-188 404,-188 398,-188 392,-182 392,-176 392,-176 392,-164 392,-164 392,-158 398,-152 404,-152 404,-152 499,-152 499,-152 505,-152 511,-158 511,-164 511,-164 511,-176 511,-176 511,-182 505,-188 499,-188"/>
+<text text-anchor="middle" x="451.5" y="-166.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Transition PTE</text>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#e1eee9" stroke="#77a393" d="M534.5,-117C534.5,-117 368.5,-117 368.5,-117 362.5,-117 356.5,-111 356.5,-105 356.5,-105 356.5,-83 356.5,-83 356.5,-77 362.5,-71 368.5,-71 368.5,-71 534.5,-71 534.5,-71 540.5,-71 546.5,-77 546.5,-83 546.5,-83 546.5,-105 546.5,-105 546.5,-111 540.5,-117 534.5,-117"/>
+<text text-anchor="middle" x="451.5" y="-97.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Standby or modified PFN</text>
+<text text-anchor="middle" x="451.5" y="-83.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">entry</text>
+</g>
+<!-- n1&#45;&gt;n5 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M451.5,-151.84C451.5,-143.52 451.5,-133.31 451.5,-123.85"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="453.81,-123.73 451.5,-117.13 449.19,-123.73 453.81,-123.73"/>
+<text text-anchor="middle" x="488" y="-132" font-family="DejaVu Sans" font-size="10.00" fill="#355663">resident frame</text>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#225563" stroke="#7298a7" d="M297,-188C297,-188 202,-188 202,-188 196,-188 190,-182 190,-176 190,-176 190,-164 190,-164 190,-158 196,-152 202,-152 202,-152 297,-152 297,-152 303,-152 309,-158 309,-164 309,-164 309,-176 309,-176 309,-182 303,-188 297,-188"/>
+<text text-anchor="middle" x="249.5" y="-166.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Prototype PTE</text>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M325,-112C325,-112 174,-112 174,-112 168,-112 162,-106 162,-100 162,-100 162,-88 162,-88 162,-82 168,-76 174,-76 174,-76 325,-76 325,-76 331,-76 337,-82 337,-88 337,-88 337,-100 337,-100 337,-106 331,-112 325,-112"/>
+<text text-anchor="middle" x="249.5" y="-90.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Shared physical frame</text>
+</g>
+<!-- n2&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n2-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M249.5,-151.84C249.5,-142.03 249.5,-129.58 249.5,-118.84"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="251.81,-118.67 249.5,-112.07 247.19,-118.67 251.81,-118.67"/>
+<text text-anchor="middle" x="287" y="-132" font-family="DejaVu Sans" font-size="10.00" fill="#355663">shared backing</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n3-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M220.77,-75.99C199.25,-63.24 173.5,-48 173.5,-48 173.5,-48 166.15,-44.13 156.83,-39.21"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="157.73,-37.07 150.81,-36.04 155.57,-41.16 157.73,-37.07"/>
+<text text-anchor="middle" x="216.5" y="-51" font-family="DejaVu Sans" font-size="10.00" fill="#355663">metadata</text>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">PTE states and corresponding PFN records</text><line x1="22" x2="842.0" y1="60" y2="60" stroke="#b6ced2"/></svg>

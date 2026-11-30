@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864.0 435.4" width="864" height="435"><title>Heap allocation paths</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="820.0" height="340.41284403669727" viewBox="0.00 0.00 610.40 253.40" x="22.0" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 246.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M360.5,-239C360.5,-239 283.5,-239 283.5,-239 277.5,-239 271.5,-233 271.5,-227 271.5,-227 271.5,-215 271.5,-215 271.5,-209 277.5,-203 283.5,-203 283.5,-203 360.5,-203 360.5,-203 366.5,-203 372.5,-209 372.5,-215 372.5,-215 372.5,-227 372.5,-227 372.5,-233 366.5,-239 360.5,-239"/>
+<text text-anchor="middle" x="322" y="-217.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Application</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M353,-178C353,-178 291,-178 291,-178 285,-178 279,-172 279,-166 279,-166 279,-154 279,-154 279,-148 285,-142 291,-142 291,-142 353,-142 353,-142 359,-142 365,-148 365,-154 365,-154 365,-166 365,-166 365,-172 359,-178 353,-178"/>
+<text text-anchor="middle" x="322" y="-156.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Heap API</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M322,-202.93C322,-197.36 322,-191.05 322,-185.06"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="324.31,-184.83 322,-178.23 319.69,-184.83 324.31,-184.83"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M204,-107C204,-107 12,-107 12,-107 6,-107 0,-101 0,-95 0,-95 0,-83 0,-83 0,-77 6,-71 12,-71 12,-71 204,-71 204,-71 210,-71 216,-77 216,-83 216,-83 216,-95 216,-95 216,-101 210,-107 204,-107"/>
+<text text-anchor="middle" x="108" y="-85.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Low-fragmentation front end</text>
+</g>
+<!-- n1&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n1-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M278.95,-145.12C246.89,-134.78 202.74,-120.55 167.33,-109.13"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="167.82,-106.86 160.83,-107.03 166.4,-111.26 167.82,-106.86"/>
+<text text-anchor="middle" x="259" y="-122" font-family="DejaVu Sans" font-size="10.00" fill="#355663">small blocks</text>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M397,-107C397,-107 247,-107 247,-107 241,-107 235,-101 235,-95 235,-95 235,-83 235,-83 235,-77 241,-71 247,-71 247,-71 397,-71 397,-71 403,-71 409,-77 409,-83 409,-83 409,-95 409,-95 409,-101 403,-107 397,-107"/>
+<text text-anchor="middle" x="322" y="-85.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Variable-size allocator</text>
+</g>
+<!-- n1&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n1-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M322,-141.94C322,-133.55 322,-123.28 322,-114.1"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="324.31,-113.94 322,-107.34 319.69,-113.94 324.31,-113.94"/>
+<text text-anchor="middle" x="356" y="-122" font-family="DejaVu Sans" font-size="10.00" fill="#355663">variable sizes</text>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M584,-107C584,-107 440,-107 440,-107 434,-107 428,-101 428,-95 428,-95 428,-83 428,-83 428,-77 434,-71 440,-71 440,-71 584,-71 584,-71 590,-71 596,-77 596,-83 596,-83 596,-95 596,-95 596,-101 590,-107 584,-107"/>
+<text text-anchor="middle" x="512" y="-85.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Large allocation path</text>
+</g>
+<!-- n1&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n1-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M365.11,-143.34C392.92,-133.25 429.27,-120.04 458.86,-109.3"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="459.65,-111.47 465.06,-107.05 458.07,-107.13 459.65,-111.47"/>
+<text text-anchor="middle" x="458" y="-122" font-family="DejaVu Sans" font-size="10.00" fill="#355663">large blocks</text>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#e1eee9" stroke="#77a393" d="M406,-36C406,-36 238,-36 238,-36 232,-36 226,-30 226,-24 226,-24 226,-12 226,-12 226,-6 232,0 238,0 238,0 406,0 406,0 412,0 418,-6 418,-12 418,-12 418,-24 418,-24 418,-30 412,-36 406,-36"/>
+<text text-anchor="middle" x="322" y="-14.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Virtual memory manager</text>
+</g>
+<!-- n2&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n2-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M160.9,-70.94C191.76,-60.99 230.78,-48.41 262.69,-38.12"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="263.4,-40.32 268.97,-36.1 261.98,-35.93 263.4,-40.32"/>
+<text text-anchor="middle" x="247.5" y="-51" font-family="DejaVu Sans" font-size="10.00" fill="#355663">backing</text>
+</g>
+<!-- n3&#45;&gt;n5 -->
+<g id="edge6" class="edge">
+<title>n3-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M322,-70.94C322,-62.55 322,-52.28 322,-43.1"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="324.31,-42.94 322,-36.34 319.69,-42.94 324.31,-42.94"/>
+<text text-anchor="middle" x="341.5" y="-51" font-family="DejaVu Sans" font-size="10.00" fill="#355663">backing</text>
+</g>
+<!-- n4&#45;&gt;n5 -->
+<g id="edge7" class="edge">
+<title>n4-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M465.03,-70.94C437.86,-61.07 403.57,-48.62 375.37,-38.38"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="376.08,-36.18 369.08,-36.1 374.5,-40.52 376.08,-36.18"/>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">Heap allocation paths</text><line x1="22" x2="842.0" y1="60" y2="60" stroke="#b6ced2"/></svg>

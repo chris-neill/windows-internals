@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864.0 311.6" width="864" height="312"><title>Resources reached from a process</title><rect x="0" y="0" width="100%" height="100%" fill="white"/><svg xmlns:xlink="http://www.w3.org/1999/xlink" width="820.0000000000001" height="216.6173671108508" viewBox="0.00 0.00 682.90 180.40" x="22.0" y="73">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(7.2 173.2)">
+<title>G</title>
+<!-- n0 -->
+<g id="node1" class="node">
+<title>n0</title>
+<path fill="#225563" stroke="#7298a7" d="M376.5,-166C376.5,-166 277.5,-166 277.5,-166 271.5,-166 265.5,-160 265.5,-154 265.5,-154 265.5,-142 265.5,-142 265.5,-136 271.5,-130 277.5,-130 277.5,-130 376.5,-130 376.5,-130 382.5,-130 388.5,-136 388.5,-142 388.5,-142 388.5,-154 388.5,-154 388.5,-160 382.5,-166 376.5,-166"/>
+<text text-anchor="middle" x="327" y="-144.6" font-family="DejaVu Sans" font-size="13.00" fill="white">Process object</text>
+</g>
+<!-- n1 -->
+<g id="node2" class="node">
+<title>n1</title>
+<path fill="#e1eee9" stroke="#77a393" d="M106,-106C106,-106 12,-106 12,-106 6,-106 0,-100 0,-94 0,-94 0,-82 0,-82 0,-76 6,-70 12,-70 12,-70 106,-70 106,-70 112,-70 118,-76 118,-82 118,-82 118,-94 118,-94 118,-100 112,-106 106,-106"/>
+<text text-anchor="middle" x="59" y="-84.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Primary token</text>
+</g>
+<!-- n0&#45;&gt;n1 -->
+<g id="edge1" class="edge">
+<title>n0-&gt;n1</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M265.4,-134.31C206.95,-122.27 128,-106 128,-106 128,-106 126.76,-105.69 124.61,-105.17"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="125.07,-102.9 118.11,-103.56 123.97,-107.39 125.07,-102.9"/>
+</g>
+<!-- n2 -->
+<g id="node3" class="node">
+<title>n2</title>
+<path fill="#e1eee9" stroke="#77a393" d="M329,-106C329,-106 149,-106 149,-106 143,-106 137,-100 137,-94 137,-94 137,-82 137,-82 137,-76 143,-70 149,-70 149,-70 329,-70 329,-70 335,-70 341,-76 341,-82 341,-82 341,-94 341,-94 341,-100 335,-106 329,-106"/>
+<text text-anchor="middle" x="239" y="-84.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Virtual address descriptors</text>
+</g>
+<!-- n0&#45;&gt;n2 -->
+<g id="edge2" class="edge">
+<title>n0-&gt;n2</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M301.07,-129.91C291.58,-123.65 280.73,-116.5 270.78,-109.95"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="271.83,-107.87 265.05,-106.17 269.29,-111.73 271.83,-107.87"/>
+</g>
+<!-- n3 -->
+<g id="node4" class="node">
+<title>n3</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M458.5,-106C458.5,-106 371.5,-106 371.5,-106 365.5,-106 359.5,-100 359.5,-94 359.5,-94 359.5,-82 359.5,-82 359.5,-76 365.5,-70 371.5,-70 371.5,-70 458.5,-70 458.5,-70 464.5,-70 470.5,-76 470.5,-82 470.5,-82 470.5,-94 470.5,-94 470.5,-100 464.5,-106 458.5,-106"/>
+<text text-anchor="middle" x="415" y="-84.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Handle table</text>
+</g>
+<!-- n0&#45;&gt;n3 -->
+<g id="edge3" class="edge">
+<title>n0-&gt;n3</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M352.93,-129.91C362.42,-123.65 373.27,-116.5 383.22,-109.95"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="384.71,-111.73 388.95,-106.17 382.17,-107.87 384.71,-111.73"/>
+</g>
+<!-- n5 -->
+<g id="node6" class="node">
+<title>n5</title>
+<path fill="#eef5f6" stroke="#7298a7" d="M567.5,-106C567.5,-106 518.5,-106 518.5,-106 512.5,-106 506.5,-100 506.5,-94 506.5,-94 506.5,-82 506.5,-82 506.5,-76 512.5,-70 518.5,-70 518.5,-70 567.5,-70 567.5,-70 573.5,-70 579.5,-76 579.5,-82 579.5,-82 579.5,-94 579.5,-94 579.5,-100 573.5,-106 567.5,-106"/>
+<text text-anchor="middle" x="543" y="-84.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Thread</text>
+</g>
+<!-- n0&#45;&gt;n5 -->
+<g id="edge5" class="edge">
+<title>n0-&gt;n5</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M388.79,-130.44C431.25,-119.06 480,-106 480,-106 480,-106 488.73,-103.64 499.69,-100.69"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="500.58,-102.84 506.35,-98.89 499.38,-98.38 500.58,-102.84"/>
+</g>
+<!-- n4 -->
+<g id="node5" class="node">
+<title>n4</title>
+<path fill="#e1eee9" stroke="#77a393" d="M454.5,-41C454.5,-41 341.5,-41 341.5,-41 335.5,-41 329.5,-35 329.5,-29 329.5,-29 329.5,-17 329.5,-17 329.5,-11 335.5,-5 341.5,-5 341.5,-5 454.5,-5 454.5,-5 460.5,-5 466.5,-11 466.5,-17 466.5,-17 466.5,-29 466.5,-29 466.5,-35 460.5,-41 454.5,-41"/>
+<text text-anchor="middle" x="398" y="-19.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Executive object</text>
+</g>
+<!-- n3&#45;&gt;n4 -->
+<g id="edge4" class="edge">
+<title>n3-&gt;n4</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M410.35,-69.78C408.52,-62.98 406.38,-55.04 404.4,-47.71"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="406.59,-46.96 402.64,-41.19 402.13,-48.17 406.59,-46.96"/>
+</g>
+<!-- n6 -->
+<g id="node7" class="node">
+<title>n6</title>
+<path fill="#e1eee9" stroke="#77a393" d="M656.5,-46C656.5,-46 497.5,-46 497.5,-46 491.5,-46 485.5,-40 485.5,-34 485.5,-34 485.5,-12 485.5,-12 485.5,-6 491.5,0 497.5,0 497.5,0 656.5,0 656.5,0 662.5,0 668.5,-6 668.5,-12 668.5,-12 668.5,-34 668.5,-34 668.5,-40 662.5,-46 656.5,-46"/>
+<text text-anchor="middle" x="577" y="-26.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">Optional impersonation</text>
+<text text-anchor="middle" x="577" y="-12.6" font-family="DejaVu Sans" font-size="13.00" fill="#16364b">token</text>
+</g>
+<!-- n5&#45;&gt;n6 -->
+<g id="edge6" class="edge">
+<title>n5-&gt;n6</title>
+<path fill="none" stroke="#477380" stroke-width="1.35" d="M552.29,-69.78C555.24,-64.32 558.58,-58.13 561.83,-52.1"/>
+<polygon fill="#477380" stroke="#477380" stroke-width="1.35" points="563.94,-53.07 565.04,-46.17 559.87,-50.88 563.94,-53.07"/>
+</g>
+</g>
+</svg><rect x="22" y="21" width="4" height="26" fill="#187069"/><text x="36" y="42" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#16364b" font-weight="bold">Resources reached from a process</text><line x1="22" x2="842.0000000000001" y1="60" y2="60" stroke="#b6ced2"/></svg>
