@@ -8,6 +8,21 @@
 
 On the ordinary cancellation path, `IoCancelIrp` takes the cancel spin lock and exchanges the IRP's cancel-routine pointer with NULL. If it obtains a routine it can call it. This explains why a later NULL routine pointer is ambiguous: a routine might never have been installed, might have been removed by the driver, or might already have been claimed for cancellation. To determine whether cancellation took effect, inspect the status delivered at completion. A canceled request completes with `STATUS_CANCELLED`. A signaled event can tell a waiting caller when to read its I/O status block.[^nt-evidence-2]
 
+**Pseudocode** · `nt!IoCancelIrp`, `ntoskrnl.26200.8737.c`, lines 470,656–470,689
+
+```text
+saved_irql = acquire_cancel_spin_lock()
+irp.Cancel = true
+routine = atomic_exchange(irp.CancelRoutine, NULL)
+if routine == NULL:
+    release_cancel_spin_lock(saved_irql)
+    return false
+
+irp.CancelIrql = saved_irql
+routine(irp.CurrentStackLocation.DeviceObject, irp)  // ordinary dispatch
+return true
+```
+
 When a driver finishes its part of an IRP and takes responsibility for completing it, IoCompleteRequest begins the unwind. A higher driver can request a completion callback on success, failure, or cancellation. Its callback can run in an arbitrary thread context at up to DISPATCH_LEVEL. Returning STATUS_MORE_PROCESSING_REQUIRED stops further completion while that driver retains ownership. Depending on the request's origin, the driver may resume completion later or dispose of an IRP it allocated.
 
 Final delivery depends on how the request was issued. The I/O Manager may copy buffered results, update an I/O status block, signal an event, or arrange asynchronous notification. A pending return alone does not establish that every request follows a two-stage APC path.

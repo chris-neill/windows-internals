@@ -6,4 +6,6 @@ After Object Manager lookup reaches a volume, the file system interprets the res
 
 A directory junction changes how traversal proceeds. Its reparse data identifies a target directory, which can reside on another local volume. A path that passes through the junction can therefore start on one volume and open a file on another. To attribute that change of route, look for the reparse tag and target on the traversed directory and the volume of the final open. A final file ID alone cannot reconstruct the path taken. Other reparse tags have other meanings. For the kernel-side validation of a reparse buffer, see `nt!FsRtlValidateReparsePointBuffer`; the file system or filter handling the tag supplies its semantics. [Reparse points](https://learn.microsoft.com/en-us/windows/win32/fileio/reparse-points)[^reparse-buffer]
 
+[How a cloud placeholder supplies a missing range](cloud-files-hydration.md)
+
 [^reparse-buffer]: Windows 11 x64 build 26200.8737, `nt!FsRtlValidateReparsePointBuffer` (line 510,099) in `ntoskrnl.26200.8737.c`.

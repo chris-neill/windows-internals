@@ -15,4 +15,14 @@ In `ALPC_MESSAGE_ATTRIBUTES`, `AllocatedAttributes` describes the available slot
 
 Allocation and validity are separate even in the helper implementations. `AlpcInitializeMessageAttribute` reports the required buffer size and, for a supplied buffer of sufficient size, writes the requested allocation mask and clears the valid mask. `AlpcGetMessageAttribute` locates a single requested slot from the allocation mask and layout. It does not consult the valid mask. Immediately after initialization a lookup can therefore return a non-null slot pointer even though no attribute is valid yet. On a received message, check the valid bit before interpreting the slot as a delivered resource.[^kernel-build-1]
 
+**Pseudocode** · `nt!AlpcGetMessageAttribute`, `ntoskrnl.26200.8737.c`, lines 518,900–518,903
+
+```text
+allocated = header.AllocatedAttributes
+if (allocated & requested_bit) == 0 or requested_bit has multiple bits set:
+    return NULL
+preceding_slots = allocated & mask_of_bits_above(requested_bit)
+return address(header) + AlpcGetHeaderSize(preceding_slots)
+```
+
 [^kernel-build-1]: Windows 11 x64 decompilation, `ntoskrnl.26200.8737.c`, `nt!AlpcInitializeMessageAttribute` (line 518,907), `nt!AlpcGetMessageAttribute` (line 518,898).

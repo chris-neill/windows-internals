@@ -10,6 +10,8 @@ For a read from a nonresident stream, split the byte offset into a virtual clust
 
 Correlate the create target with the mounted volume, then distinguish the directory index used for lookup from the stream's allocation metadata. If the trace contains only a pathname and timestamp, it cannot identify the physical clusters accessed.
 
+[Reading a volume allocation bitmap](volume-allocation-bitmap.md)
+
 [^sym-1]: Implementation entry point — `nt!IoRegisterFileSystem`, line 1,082,286 in `ntoskrnl.26200.8737.c`.
 
 [^source-1]: David Probert, *NTFS*, “File Records” through “Mapping Pairs” and “Indexes”.

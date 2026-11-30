@@ -12,6 +12,10 @@ Memory integrity uses virtualization-based security to isolate kernel code-integ
 
 When reading a stack from an isolated user-mode component, ask two questions about each frame. Which trust level owns the memory, and at what processor privilege did the code run? A call from an isolated application into the secure kernel changes privilege within VTL1. A request from ordinary Windows into the secure kernel crosses from VTL0 to VTL1. A normal-kernel dump can expose the caller of the latter while leaving the secure side unobserved.
 
+[Following an LSA host call into a VBS enclave](../../field-notes/12-hyper-v-virtual-trust-levels-windows-sandbox-and-wsl/sfape-enclave.md)
+
+[Interpreting firmware verification, TPM measurements and Windows VBS status](../10-access-tokens-integrity-policy-and-platform-protection/secure-boot.md#what-the-running-system-can-report-about-boot)
+
 [^sym-2]: Checking secure-kernel presence from NT — `nt!VslIsSecureKernelRunning`, line 625,835 in `ntoskrnl.26200.8737.c`.
 
 [^nt-evidence-2]: `ntoskrnl.26200.8737.c`, `nt!VslQueryVirtualMemory` (line 615,790), `nt!VslpEnterIumSecureMode` (line 392,903).

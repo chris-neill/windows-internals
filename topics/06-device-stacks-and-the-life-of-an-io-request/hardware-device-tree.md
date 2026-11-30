@@ -10,4 +10,6 @@ A bus driver reports child [devices](device-object.md) to Plug and Play. For eac
 
 Use the devnode parent to find the enumerating bus. Follow attached device objects to find the drivers that receive I/O for this device.
 
+[Following an enumerated USB device to its configured pipes](usb-configuration-and-pipes.md)
+
 [^sym-4]: Implementation entry point — `nt!IoInvalidateDeviceRelations`, line 588,302 in `ntoskrnl.26200.8737.c`.

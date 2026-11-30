@@ -10,4 +10,8 @@ A file-size query illustrates why an IRP-only trace can miss an operation. In `F
 
 [Recursive I/O on a file-system stack](../../field-notes/07-file-objects-volume-mounts-caching-and-oplocks/file-system-filter.md)
 
+[Reading pool counts for minifilter contexts](../../field-notes/07-file-objects-volume-mounts-caching-and-oplocks/filter-context-lifetime.md)
+
+[Following a read through Cloud Files hydration](cloud-files-hydration.md)
+
 [^kernel-build-2]: Windows 11 x64 decompilation, `ntoskrnl.26200.8737.c`, `nt!FsRtlGetFileSize` (line 1,596,889).

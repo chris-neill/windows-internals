@@ -4,6 +4,28 @@
 
 A virtual address descriptor represents an interval of virtual page numbers and records properties such as protection and the nature of its backing. Searching the process's VAD tree identifies the allocation that covers an address. It does not establish residency. Two neighboring pages covered by the same VAD can be in different translation states.[^sym-6]
 
+**Pseudocode** · `nt!MiLocateAddress`, `ntoskrnl.26200.8737.c`, lines 308,551–308,584
+
+```text
+vad = process.cached_vad
+if vad == NULL:
+    return NULL
+vpn = address >> 12
+if vad.first_page <= vpn <= vad.last_page:
+    return vad
+
+vad = process.vad_tree.root
+while vad exists:
+    if vpn < vad.first_page:
+        vad = vad.left
+    else if vpn > vad.last_page:
+        vad = vad.right
+    else:
+        process.cached_vad = vad
+        return vad
+return NULL
+```
+
 ![Searching a virtual address descriptor tree](../../img/vad.svg)
 
 For a file-backed VAD, follow the backing relationship to identify the mapped file. Inspect the PTE separately for the state of the particular page.

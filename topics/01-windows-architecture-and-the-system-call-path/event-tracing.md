@@ -18,4 +18,6 @@ The private `Microsoft-Antimalware-Engine` provider illustrates why a decoder ne
 
 *Implementation example:* `telemetry.zip`, `defendetw.txt` (controller and consumer), `etwformat.txt` and `etwformat_h.txt` (decoder and property representation).
 
+[Following an ETW input into an aggregate report](../../field-notes/01-windows-architecture-and-the-system-call-path/etw-aggregated-report.md)
+
 [^nt-evidence-4]: `ntoskrnl.26200.8737.c`, `nt!PsOpenProcess` (line 1,332,845), `nt!EtwTiLogReadWriteVm` (line 1,602,342).

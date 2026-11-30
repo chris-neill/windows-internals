@@ -12,6 +12,10 @@ The mapping API carries both a section and a destination process. `MmMapViewOfSe
 
 Follow a mapped VAD to its section backing where symbols permit. A shared backing control area can explain corresponding views at different virtual addresses. A private copy-on-write page can diverge even while the VAD still identifies the original mapping.
 
+### When an image mapping fails
+
+In the .NET Framework 4 loader path James Forshaw examined, the runtime first requested an image section for an assembly file. When that mapping failed with `ERROR_BAD_EXE_FORMAT` and the applicable policy check allowed the load to continue, the runtime constructed a `FlatImageLayout`. It requested a read-only data mapping of the file and checked the PE format. In a trace, follow both mapping requests for that file: the first return explains why the loader took the fallback, while the second tells you whether the runtime obtained a view of the bytes. Execution of managed code is a later observation. [Forshaw’s loader analysis](https://projectzero.google/2026/11/virtualbox-process-hardening.html)
+
 [^sym-14]: Implementation entry point — `nt!NtCreateSection`, line 1,549,709 in `ntoskrnl.26200.8737.c`.
 
 [^nt-evidence-2]: `ntoskrnl.26200.8737.c`, `nt!MmMapViewOfSection` (line 1,451,686), `nt!MmUnmapViewOfSection` (line 1,393,235).

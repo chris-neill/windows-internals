@@ -33,4 +33,6 @@ A pathname query such as `GetFileAttributes` describes what the name resolved to
 
 [Oplock grants and breaks](oplocks.md)
 
+[The same open from the oplock holder and competing caller](../../field-notes/07-file-objects-volume-mounts-caching-and-oplocks/rh-oplock-two-opens.md)
+
 [^fastfat-retry]: Microsoft Fastfat sample, revision `d49bb7d`: [create path](https://github.com/microsoft/Windows-driver-samples/blob/d49bb7d72f3651952b2b6e4ad28d14fe2247eb69/filesys/fastfat/create.c#L2931), [oplock completion callback](https://github.com/microsoft/Windows-driver-samples/blob/d49bb7d72f3651952b2b6e4ad28d14fe2247eb69/filesys/fastfat/workque.c#L34), and [worker create dispatch](https://github.com/microsoft/Windows-driver-samples/blob/d49bb7d72f3651952b2b6e4ad28d14fe2247eb69/filesys/fastfat/fspdisp.c#L154).

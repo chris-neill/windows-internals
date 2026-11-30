@@ -79,3 +79,7 @@ For a read pending below a filter driver, the I/O request packet (IRP) tells you
 - [I/O completion ports](topics/06-device-stacks-and-the-life-of-an-io-request/io-completion-ports.md)
 
 [Field notes and listings](field-notes/06-device-stacks-and-the-life-of-an-io-request.md)
+
+<a id="usb-configuration-and-pipes"></a>
+
+- [From a USB configuration descriptor to a pipe](topics/06-device-stacks-and-the-life-of-an-io-request/usb-configuration-and-pipes.md)

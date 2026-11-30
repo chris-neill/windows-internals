@@ -10,6 +10,8 @@ Use the mapping base and size in `IMAGE_INFO` to locate the image in the reporte
 
 [Microsoft Learn — Load-image notification arguments](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/ntddk/nc-ntddk-pload_image_notify_routine)
 
+A managed runtime can also obtain assembly bytes through a [read-only data mapping after an image mapping fails](../05-virtual-address-spaces-paging-and-memory-allocation/section-object.md#when-an-image-mapping-fails).
+
 [^sym-16]: Implementation entry point — `nt!PsSetLoadImageNotifyRoutine`, line 1,164,385 in `ntoskrnl.26200.8737.c`.
 
 [^nt-evidence-3]: `ntoskrnl.26200.8737.c`, `nt!PsCallImageNotifyRoutines` (line 1,507,356).

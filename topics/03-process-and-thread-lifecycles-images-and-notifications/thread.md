@@ -6,6 +6,21 @@ Windows schedules threads. A KTHREAD carries kernel scheduling state, including 
 
 `PsGetNextProcessThread` takes a process, traverses thread membership under synchronization and attempts to acquire a safe reference to the next thread. The reference keeps the returned thread object available for inspection. It says nothing about whether the scheduler dispatched the thread during the enumeration.[^nt-evidence-2]
 
+**Pseudocode** · `nt!PsGetNextProcessThread`, `ntoskrnl.26200.8737.c`, lines 1,466,125–1,466,147
+
+```text
+candidate = successor of previous thread, or first thread if starting
+while candidate is a list entry:
+    if a safe object reference can be taken on its thread:
+        selected = candidate.thread
+        break
+    candidate = candidate.next
+release the process thread-list lock
+if previous thread was supplied:
+    drop its reference
+return the referenced thread, or NULL if none was selected
+```
+
 ![Thread scheduling states](../../img/thread-states.svg)
 
 ![Thread priority across waits and CPU bursts](../../img/priority-boost.svg)

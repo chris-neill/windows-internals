@@ -1,0 +1,9 @@
+# Following an LSA host call into a VBS enclave
+
+[Field notes — Hyper-V, Virtual Trust Levels, Windows Sandbox, and WSL](../12-hyper-v-virtual-trust-levels-windows-sandbox-and-wsl.md)
+
+Doyensec examined the Enhanced Phishing Protection components on Windows 11 25H2 build 26200.8973, with `SFAPE.dll` version 10.0.26100.8875. In that configuration `lsass.exe` loads the LSA package `SFAPM.dll` in VTL0. The host creates a VBS enclave and loads `SFAPE.dll` as its primary VTL1 image. The similar module names identify opposite sides of the call. The enclave keeps private credential-comparison state while the host supplies input from the normal Windows environment. [Doyensec’s component and build analysis](https://blog.doyensec.com/2026/10/13/Sfape.html)
+
+Follow initialization at three points. The LSA package exposes `SpLsaModeInitialize` on the host side. Reaching that entry places LSASS in package initialization. A host-side `CallEnclave` identifies an invocation across the boundary; resolve its target against the enclave image to identify the requested operation. Inside `SFAPE!Initialize`, the published analysis shows an initialization-state check and an operation status returned through the request. Read the operation result before concluding that this invocation initialized the enclave. Loading the package, entering the enclave and completing initialization can appear at different points in a trace.
+
+Other exports include `CharactersInput` and `ClipboardInput`. These receive different forms of input for the protection feature. A host stack that reaches one of these calls identifies which operation the host requested. A user-visible warning belongs to a later stage of the feature. The enclave is hosted in the LSASS process; the [isolated LSA trustlet](../../topics/12-hyper-v-virtual-trust-levels-windows-sandbox-and-wsl/trustlet.md) illustrates a separate isolated-process arrangement.

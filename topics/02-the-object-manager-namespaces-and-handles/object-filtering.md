@@ -8,4 +8,6 @@ Registration, preoperation processing and postoperation processing appear as dis
 
 The final handle entry records the rights granted. To attribute a reduction to a particular callback, capture the access mask before and after that callback.
 
+For a process object, `OB_OPERATION_HANDLE_CREATE` and `OB_OPERATION_HANDLE_DUPLICATE` identify two handle-table operations. Their callback arguments describe the target object and the access requested for that operation. To determine whether an image was mapped into the target process, inspect an [image-load notification](../03-process-and-thread-lifecycles-images-and-notifications/image-callback.md) or the corresponding image event for that process lifetime. A handle callback has no field for the base or size of a new image mapping. [Object callback operations](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdm/ns-wdm-_ob_operation_registration)
+
 [^nt-evidence-3]: `ntoskrnl.26200.8737.c`, `nt!ObRegisterCallbacks` (line 1,644,442), `nt!ObpCallPreOperationCallbacks` (line 1,578,179), `nt!ObpCallPostOperationCallbacks` (line 1,578,359).

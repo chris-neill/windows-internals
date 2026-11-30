@@ -55,3 +55,11 @@ A client holds an oplock and a second client asks to open the same file for writ
 - [When the holder does not acknowledge](topics/07-file-objects-volume-mounts-caching-and-oplocks/when-the-holder-does-not-acknowledge.md)
 
 [Field notes and listings](field-notes/07-file-objects-volume-mounts-caching-and-oplocks.md)
+
+<a id="volume-allocation-bitmap"></a>
+
+- [Reading a volume allocation bitmap](topics/07-file-objects-volume-mounts-caching-and-oplocks/volume-allocation-bitmap.md)
+
+<a id="cloud-files-hydration"></a>
+
+- [Following a read through Cloud Files hydration](topics/07-file-objects-volume-mounts-caching-and-oplocks/cloud-files-hydration.md)

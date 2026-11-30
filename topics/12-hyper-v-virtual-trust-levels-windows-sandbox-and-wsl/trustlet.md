@@ -16,6 +16,8 @@ The direction of a call determines which dispatcher sees it. In *Virtual Secure 
 
 Identify the isolated process and its normal-world service partner. A request observed in ordinary LSA identifies its side of the exchange. Conclusions about protected data or secure-side processing need evidence from the corresponding boundary.
 
+[An enclave hosted by an LSA package](../../field-notes/12-hyper-v-virtual-trust-levels-windows-sandbox-and-wsl/sfape-enclave.md)
+
 [^sym-3]: NT side of secure-process creation — `nt!VslCreateSecureProcess`, line 1,803,743 in `ntoskrnl.26200.8737.c`.
 
 [^nt-evidence-4]: `ntoskrnl.26200.8737.c`, `nt!VslpEnterIumSecureMode` (line 392,903).

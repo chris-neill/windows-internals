@@ -6,6 +6,19 @@ For cached file I/O, the Cache Manager works with the [Memory Manager](../05-vir
 
 The deferred operation and the data copy have separate entry points. `CcDeferWrite` can enqueue deferred work and schedule a lazy-write scan, whereas `CcCopyWrite` passes the file, offset, length and caller's wait preference into the copy path. A deferred-write stack explains why the producer paused; it does not identify a completed write of those bytes to a storage device.[^nt-evidence-2]
 
+**Pseudocode** · `nt!CcDeferWrite`, `ntoskrnl.26200.8737.c`, lines 788,734–788,765
+
+```text
+if a deferred-write record was allocated:
+    save the callback and its two context arguments in the record
+    if Retrying:
+        insert record at the head of the deferred-write queue
+    else:
+        insert record at the tail
+    CcPostDeferredWrites(...)
+    schedule a lazy-write scan under the partition lock
+```
+
 For an ordinary stream, file size sets the logical end, valid data length (VDL) marks the initialized prefix, and allocation size describes backing space. Suppose a file has been extended to 64 KiB but its VDL is 16 KiB. With those assumed sizes, an ordinary read wholly within the uninitialized range at 32 KiB would yield zeros. A read beginning at 64 KiB would start at end of file. Extending the stream can thus preserve zero-read semantics without exposing old cluster contents.
 
 File systems can also use the cache to modify their own metadata. Pinning a region gives the file system a stable cached buffer while it edits it. The file system marks the pinned data dirty and releases the pin when finished. A logging file system can associate a log sequence number with the update so the required log records reach storage before the affected metadata. Releasing the pin ends the caller's use of the buffer. Persistence remains a separate event.[^source-2]

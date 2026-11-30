@@ -6,6 +6,23 @@ A hive's base block begins with the regf signature and contains versioning and r
 
 For the live lookup, `CmpFindValueByName` delegates the key's value list and the requested name to a lookup helper. The helper has distinct paths for obtaining flat or paged cells and comparing names. This is the in-memory counterpart of the on-disk walk below: an index identifies a hive cell, and the hive implementation supplies access to its current contents.[^nt-evidence-1]
 
+**Pseudocode** · `nt!CmpFindNameInListWithStatus`, `ntoskrnl.26200.8737.c`, lines 1,360,401–1,360,522
+
+```text
+for each cell_index in the key’s value list:
+    if hive uses flat cells:
+        value = HvpGetCellFlat(hive, cell_index)
+    else:
+        value = HvpGetCellPaged(hive, cell_index)
+    match = compare stored and requested names using their respective encodings
+    release the cell using the corresponding flat or paged path
+    if match:
+        output_cell = cell_index
+        return STATUS_SUCCESS
+output_cell = invalid_cell_index
+return STATUS_OBJECT_NAME_NOT_FOUND
+```
+
 The in-memory hive descriptor distinguishes stable storage from volatile storage. When a cell is freed, its space can be reused or split to satisfy another allocation. Logs associated with a persistent hive support recovery across interrupted writes. The presence of a key in live memory alone says little about which version of it has reached the primary file.
 
 A named value lookup illustrates the on-disk references. Starting at the key-node cell, the reader obtains the number of values and the index of the value-list cell. That list contains cell indexes for value records. Matching a record's name selects its type, length and data representation. Small payloads can reside in the value record itself, whereas others require a separate data cell. A cell index identifies a location in hive storage, so dereferencing it as a kernel pointer skips the hive's mapping step.[^source-1]

@@ -10,6 +10,18 @@ Suppose an application needs to read two ranges of a file. With an I/O ring, it 
 
 For the two reads, the application calls `BuildIoRingReadFile` twice, assigning a distinct `UserData` value to each outstanding read. At this point it has built two entries. `SubmitIoRing` makes the queued work available for processing. In the Windows 11 x64 build 26200.8737 decompilation, `nt!NtSubmitIoRing` references the ring handle against `IoRingObjectType` and calls `nt!IopProcessIoRingEntry` as it processes the batch. A stack stopped in that dispatcher places the thread on the submission path. To determine how either read finished, follow its completion.[^build]
 
+**Pseudocode** · `nt!NtSubmitIoRing`, `ntoskrnl.26200.8737.c`, lines 632,115–632,132
+
+```text
+head = submission_queue.head
+while head != tail_captured_for_this_batch:
+    slot = head & ring_mask
+    entry = copy_64_bytes(submission_queue.entries[slot])
+    head = head + 1
+    submission_queue.head = head
+    IopProcessIoRingEntry(ring, entry, batch_state)
+```
+
 An SQE can refer directly to a file handle and buffer, or use resources registered with that ring. A registered-buffer reference identifies a slot and an offset within the registered range. The ring keeps the registration state across submissions. In gengstah’s architecture overview, `IORING_OBJECT` represents the ring and `IOP_MC_BUFFER_ENTRY` describes an individual registered buffer. In a dump, use symbols for the captured build to interpret the registration. Distinguish the offset within the **destination buffer** from the read’s **file offset**, which selects the bytes to fetch.[^architecture]
 
 ### Reading the result

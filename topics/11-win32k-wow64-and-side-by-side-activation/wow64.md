@@ -6,6 +6,16 @@ WOW64 lets a 32-bit application use a 32-bit user-mode environment on a 64-bit W
 
 The process machine type matters on exception paths as well as at normal service entry. `KiDispatchException` consults `PsWow64GetProcessMachine` when preparing some contexts. This supplies kernel-side evidence for selecting the machine view of a captured exception. User-mode thunking and the loader's assembly or COM binding decisions require evidence from the relevant runtime.[^nt-evidence-3]
 
+**Pseudocode** · `nt!PsWow64GetProcessMachine`, `ntoskrnl.26200.8737.c`, lines 1,503,984–1,503,992
+
+```text
+if process has WOW64 state:
+    machine = process machine field
+    if machine != 0:
+        return machine
+return 0x8664    // AMD64 fallback in this x64 build
+```
+
 When a 32-bit application requests a DLL, inspect its 32-bit stack at the load to find the caller. If the dependency uses side-by-side binding, consult the [activation context](activation-context.md) in force on that thread and the resolved assembly identity in a parsed `sxstrace` log. The image-load record gives the path Windows actually mapped.
 
 [A WOW64 return sequence on x64](../../field-notes/11-win32k-wow64-and-side-by-side-activation/wow64.md)

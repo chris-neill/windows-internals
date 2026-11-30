@@ -25,3 +25,7 @@
 <a id="kuser-shared-data"></a>
 
 - [Shared-data addresses on x64](01-windows-architecture-and-the-system-call-path/kuser-shared-data.md)
+
+<a id="etw-aggregated-report"></a>
+
+- [Following an ETW input into an aggregate report](01-windows-architecture-and-the-system-call-path/etw-aggregated-report.md)

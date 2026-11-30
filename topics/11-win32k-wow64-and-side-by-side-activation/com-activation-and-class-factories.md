@@ -6,4 +6,6 @@ COM activation introduces another name-resolution step. For an ordinary class, a
 
 If binding returns a factory and `CreateInstance` then fails, class-object resolution succeeded. Inspect the status from instance creation.
 
+For the common File Open dialog, the class moniker names `CLSID_FileOpenDialog`. If the client binds for `IID_IClassFactory`, the returned pointer belongs to the factory. The client can then call `IClassFactory::CreateInstance` with `IID_IFileOpenDialog`. A successful second call supplies the dialog interface on which the client can call `Show`. [Common File Open dialog interface](https://learn.microsoft.com/en-us/windows/win32/api/shobjidl_core/nn-shobjidl_core-ifileopendialog)
+
 [^source-3]: *Creating COM Objects with the Class Moniker (CoGetObject)*, “The Class Moniker and CoGetObject”.

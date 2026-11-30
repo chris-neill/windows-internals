@@ -17,3 +17,11 @@
 <a id="file-system-filter"></a>
 
 - [Recursive I/O on a file-system stack](07-file-objects-volume-mounts-caching-and-oplocks/file-system-filter.md)
+
+<a id="rh-oplock-two-opens"></a>
+
+- [Following an RH oplock across two opens](07-file-objects-volume-mounts-caching-and-oplocks/rh-oplock-two-opens.md)
+
+<a id="filter-context-lifetime"></a>
+
+- [Reading pool counts for minifilter contexts](07-file-objects-volume-mounts-caching-and-oplocks/filter-context-lifetime.md)

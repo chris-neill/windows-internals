@@ -18,4 +18,6 @@ On Windows 11 build 26200.8737, `FsRtlCheckOplock` examines the incoming IRP's m
 
 [Where the file system retries a blocked create](where-the-file-system-retries-a-blocked-create.md) · [When the holder does not acknowledge](when-the-holder-does-not-acknowledge.md)
 
+[Following an RH oplock across two opens](../../field-notes/07-file-objects-volume-mounts-caching-and-oplocks/rh-oplock-two-opens.md)
+
 [^kernel-build-4]: Windows 11 x64 decompilation, `ntoskrnl.26200.8737.c`, `nt!FsRtlCheckOplock` (line 424,326).

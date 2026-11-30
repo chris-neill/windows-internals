@@ -25,3 +25,7 @@
 <a id="wsl"></a>
 
 - [Identifying a WSL 1 trace](12-hyper-v-virtual-trust-levels-windows-sandbox-and-wsl/wsl.md)
+
+<a id="sfape-enclave"></a>
+
+- [Following an LSA host call into a VBS enclave](12-hyper-v-virtual-trust-levels-windows-sandbox-and-wsl/sfape-enclave.md)

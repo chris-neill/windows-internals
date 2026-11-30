@@ -20,6 +20,19 @@ For two simultaneous opens, compare the `FILE_OBJECT` addresses first, then each
 
 Two routines expose the stages of device selection. `IoGetBaseFileSystemDeviceObject` selects a device from the mount information or falls back to the file object's device. `IoGetRelatedDeviceObject` also considers attachments. If the file object supplies a device hint, the Windows 11 build 26200.8737 implementation walks the attachment chain to confirm the hinted device is reachable. Otherwise it follows the chain to the top. The file object's stored device, the mounted file-system device, and the selected I/O target can consequently be different addresses.[^kernel-build-1]
 
+**Pseudocode** · `nt!IoGetRelatedDeviceObject`, `ntoskrnl.26200.8737.c`, lines 120,521–120,544
+
+```text
+device = device selected from the VPB or file object
+if device.AttachedDevice exists:
+    hint = device hint from the file-object extension, if present
+    if hint exists and is reachable from device via AttachedDevice:
+        return hint
+    while device.AttachedDevice exists:
+        device = device.AttachedDevice
+return device
+```
+
 [^sym-2]: Implementation entry point — `nt!IopDeleteFile`, line 1,318,287 in `ntoskrnl.26200.8737.c`.
 
 [^source-3]: *Windows NT File System Internals*, chapters 9–11; David Probert, *Object Manager*, “Object Methods”.

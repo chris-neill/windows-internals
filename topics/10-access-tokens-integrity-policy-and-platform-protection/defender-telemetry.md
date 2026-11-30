@@ -22,4 +22,10 @@ Provider identity distinguishes different accounts of the same investigation. Th
 
 *Implementation example:* `telemetry.zip`, `detect.txt` (embedded records, matching, and deduplication) and `detect_h.txt` (consumer interface).
 
+### Following a detection into the user session
+
+A Defender detection record identifies the threat and resource. To investigate whether Windows displayed a notification, follow the matching notification into the affected user session. A call to the WinRT method `ToastNotifier.Show`, if captured for that notification, identifies a request to present it. To establish that a banner appeared, look for a shell-side observation of that banner in the session, such as a contemporaneous screen recording showing its contents. Defender’s notification settings also affect which messages a user receives. [ToastNotifier.Show](https://learn.microsoft.com/en-us/uwp/api/windows.ui.notifications.toastnotifier.show) · [Defender notification settings](https://learn.microsoft.com/en-us/defender-endpoint/configure-notifications-microsoft-defender-antivirus)
+
+Windows Security Center has a separate meaning of *notification*. A client that calls `WscRegisterForChanges` registers a callback for changes that could affect security-provider health. Seeing that callback run gives the client a reason to query health again. It supplies neither a Defender detection ID nor a record of a banner appearing. [Windows Security Center change callback](https://learn.microsoft.com/en-us/windows/win32/api/wscapi/nf-wscapi-wscregisterforchanges)
+
 [^nt-evidence-3]: `ntoskrnl.26200.8737.c`, `nt!PsOpenProcess` (line 1,332,845), `nt!EtwTiLogReadWriteVm` (line 1,602,342).

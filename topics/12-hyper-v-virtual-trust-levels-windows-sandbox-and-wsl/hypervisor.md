@@ -6,6 +6,16 @@ Hyper-V places a hypervisor beneath [Windows](../01-windows-architecture-and-the
 
 The kernel's interface query first tests for a hypervisor. When the test succeeds, `HviGetHypervisorInterface` reads CPUID leaf 0x40000001; otherwise it clears the output. The returned value identifies the interface exposed to the guest. Which physical CPU actually ran a virtual processor during an interval requires scheduler evidence from the appropriate partition or hypervisor.[^nt-evidence-1]
 
+**Pseudocode** · `nt!HviGetHypervisorInterface`, `ntoskrnl.26200.8737.c`, lines 985,834–985,847
+
+```text
+if HviIsAnyHypervisorPresent():
+    registers = cpuid(0x40000001)
+    output = [registers.eax, registers.ebx, registers.ecx, registers.edx]
+else:
+    output = [0, 0, 0, 0]
+```
+
 ![Hyper-V partitions and device services](../../img/hv_architecture.svg)
 
 A partition has its own guest-physical address space and virtual processors. The hypervisor schedules each virtual processor on a logical processor. Hyper-V also exposes a synthetic interrupt controller (SynIC) per virtual processor. A synthetic interrupt can notify the guest that a message or event is available, after which the guest handler consumes the corresponding state. This gives a trace three separate identities to track during notification delivery: the target partition, the target virtual processor and the logical processor executing it at that instant.[^source-1]

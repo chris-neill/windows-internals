@@ -24,6 +24,17 @@ Minh Tran compared the two views on Windows 7 x64 kernel **6.1.7601.24000**. In 
 
 In the Windows 11 x64 build 26200.8737 decompilation, `nt!KiInitializeBootStructures` selects `KiSystemCall64Shadow` when `KiKvaShadow` is set and writes the selected address to `IA32_LSTAR` (MSR `0xC0000082`). That write identifies the configured entry. To follow the instructions executed on a particular machine, resolve that processor’s LSTAR value with symbols for its kernel build.[^build]
 
+**Pseudocode** · `nt!KiInitializeBootStructures`, `ntoskrnl.26200.8737.c`, lines 1,902,885–1,902,912
+
+```text
+entry64 = KiSystemCall64
+if processor.Number == 0:
+    KiEnableKvaShadowing(...)
+if KiKvaShadow:
+    entry64 = KiSystemCall64Shadow
+write_msr(IA32_LSTAR, address(entry64))
+```
+
 Changing roots also affects the translation lookaside buffer (TLB), which caches address translations. Where Windows enables the process-context identifier (PCID) optimization, tagged translations can survive a root switch. To check a running system, Microsoft’s SpeculationControl report exposes `KVAShadowWindowsSupportEnabled` for the mitigation and `KVAShadowPcidEnabled` for the optimization. [Microsoft’s guide to the reported fields](https://support.microsoft.com/help/4074629)
 
 [^tran]: Minh Tran, [A Deep Dive Analysis of Microsoft’s Kernel Virtual Address Shadow Feature](https://www.fortinet.com/blog/threat-research/a-deep-dive-analysis-of-microsoft-s-kernel-virtual-address-shadow-feature), especially figures 3, 8, and 11–14.
