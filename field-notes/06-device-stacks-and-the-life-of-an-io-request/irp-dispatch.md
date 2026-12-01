@@ -31,6 +31,8 @@ Watch `CurrentLocation`, `CurrentStackLocation` and the device object written in
 }
 ```
 
+The last line of the listing gives you an address to inspect in a dump. In the x64 Slingshot sample Kaspersky analyzed, the affected `null.sys` dispatch entries resolved inside the loaded `null.sys` image. The instructions at those addresses included jumps to code Kaspersky identified as part of Cahnadr. Start with the request’s major function, resolve the corresponding `DRIVER_OBJECT.MajorFunction` entry, then disassemble at that address and follow the branch. A module-range lookup alone would have attributed the entry address to `null.sys` without identifying the code that handled the request. [Slingshot analysis, p. 8](https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2018/03/09133534/The-Slingshot-APT_report_ENG_final.pdf#page=8)
+
 [Chapter discussion — IRP dispatch](../../topics/06-device-stacks-and-the-life-of-an-io-request/irp-dispatch.md)
 
 **Build and component scope.** The I/O Manager supplies routing and completion machinery. A device-specific result or the behavior of an individual driver requires its own implementation or request trace.

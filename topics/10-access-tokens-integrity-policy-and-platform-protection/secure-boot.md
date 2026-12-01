@@ -18,6 +18,15 @@ If firmware rejects an image before Windows starts, the relevant evidence is in 
 
 Kazuki Matsuo’s *Shade Core* considers the BIOS as part of the threat model even when the later hypervisor is intact. For a boot investigation, record which component supplied each observation. A running [VBS environment](../12-hyper-v-virtual-trust-levels-windows-sandbox-and-wsl/virtual-secure-mode.md) can report its own state; evaluating earlier firmware requires evidence rooted in the platform’s measurement and attestation design. [FFRI research summary](https://www.ffri.jp/research) · [Measured Boot and device health attestation](https://learn.microsoft.com/en-us/windows/security/operating-system-security/system-security/protect-high-value-assets-by-controlling-the-health-of-windows-10-based-devices) · [Windows VBS status fields](https://learn.microsoft.com/en-us/windows/security/hardware-security/enable-virtualization-based-protection-of-code-integrity)
 
+### Locating a pre-boot component
+
+Two ESET investigations illustrate why the stage at which code executes and the medium from which it loads are separate questions. Before interpreting a clean acquisition, check which medium it actually includes.
+
+| Case | Where ESET found the pre-boot component | What to examine |
+| --- | --- | --- |
+| LoJax | Motherboard SPI flash | A firmware acquisition that includes the affected flash region. A Windows-side agent can also appear on disk, but its presence alone leaves its source unresolved. [ESET’s LoJax analysis](https://www.welivesecurity.com/2018/09/27/lojax-first-uefi-rootkit-found-wild-courtesy-sednit-group/) |
+| ESPecter | EFI System Partition on disk | An image that includes the EFI System Partition and its boot files. An acquisition limited to the Windows volume omits that partition. [ESET’s ESPecter analysis](https://www.welivesecurity.com/2021/10/05/uefi-threats-moving-esp-introducing-especter-bootkit/) |
+
 [^source-2]: *In-depth dive into the security features of the Intel/Windows platform secure boot process*, “Loading the boot loader” and “Windows Boot”.
 
 [^sym-10]: Reading a Secure Boot policy value from NT — `nt!SeQuerySecureBootPolicyValue`, line 1,185,747 in `ntoskrnl.26200.8737.c`.

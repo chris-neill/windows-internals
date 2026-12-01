@@ -22,6 +22,10 @@ The [WSL diagrams](topics/12-hyper-v-virtual-trust-levels-windows-sandbox-and-ws
 
 - [Virtual secure mode](topics/12-hyper-v-virtual-trust-levels-windows-sandbox-and-wsl/virtual-secure-mode.md)
 
+<a id="secure-call-dispatch"></a>
+
+- [Following an NT secure call into VTL1](topics/12-hyper-v-virtual-trust-levels-windows-sandbox-and-wsl/secure-call-dispatch.md)
+
 <a id="trustlet"></a>
 
 - [Trustlet](topics/12-hyper-v-virtual-trust-levels-windows-sandbox-and-wsl/trustlet.md)

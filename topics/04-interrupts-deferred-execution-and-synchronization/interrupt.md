@@ -12,6 +12,8 @@ An ISR stack establishes which handler ran on the selected processor. Match the 
 
 [Interrupt routing on x86](../../field-notes/04-interrupts-deferred-execution-and-synchronization/interrupt.md)
 
+[Following an ARM64 interrupt from the controller to the ISR](arm64-interrupt-dispatch.md)
+
 [^sym-2]: Implementation entry point — `nt!KiCallInterruptServiceRoutine`, line 274,228 in `ntoskrnl.26200.8737.c`.
 
 [^source-3]: Geoff Chappell, *TimerControlFlags*.

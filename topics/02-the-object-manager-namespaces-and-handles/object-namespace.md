@@ -16,6 +16,8 @@ At a device name, separate the object-directory prefix from the suffix passed to
 
 [Directories to inspect in the Object Manager namespace](../../field-notes/02-the-object-manager-namespaces-and-handles/object-namespace.md)
 
+A program can encode a PID in an object name. The [Flame mutex example](../04-interrupts-deferred-execution-and-synchronization/mutex.md#what-a-pid-in-a-mutex-name-identifies) shows how to distinguish that label from the processes holding handles and the thread owning the mutex.
+
 [^nt-evidence-1]: `ntoskrnl.26200.8737.c`, `nt!ObpLookupObjectName` (line 1,404,413), `nt!ObQueryNameStringMode` (line 1,547,979).
 
 [^source-1]: David Probert, *Object Manager*, “Object Manager lookups” and “IopParseDevice”.

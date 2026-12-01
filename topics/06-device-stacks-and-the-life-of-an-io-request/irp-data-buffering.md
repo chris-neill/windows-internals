@@ -13,6 +13,8 @@ For an `IRP_MJ_DEVICE_CONTROL` request, start at `Parameters.DeviceIoControl.IoC
 | `METHOD_OUT_DIRECT` | Input copied into `SystemBuffer` | `Irp->MdlAddress` describes pages checked for write access. The driver can return data here. |
 | `METHOD_NEITHER` | `Parameters.DeviceIoControl.Type3InputBuffer` in the current I/O stack location | `Irp->UserBuffer` in the IRP. Both are caller addresses supplied without I/O Manager validation or mapping. |
 
+Suppose a buffered IOCTL takes a selector at the beginning of its input and the driver writes its reply at the beginning of `Irp->AssociatedIrp.SystemBuffer`. A dump taken after that write can still show the control code and `InputBufferLength` in the stack location. Recovering the overwritten selector requires a capture from before the write or a copy retained elsewhere.
+
 For example, a direct-output query can carry a small selector in the system buffer and return a larger result through the [MDL](../05-virtual-address-spaces-paging-and-memory-allocation/mdl.md). The stack location records the first and second lengths in `InputBufferLength` and `OutputBufferLength`, respectively, even when the driver reads the second buffer for `METHOD_IN_DIRECT`.
 
 ![Buffered IOCTL data movement](../../img/method-buffered.svg)

@@ -20,4 +20,10 @@ The private `Microsoft-Antimalware-Engine` provider illustrates why a decoder ne
 
 [Following an ETW input into an aggregate report](../../field-notes/01-windows-architecture-and-the-system-call-path/etw-aggregated-report.md)
 
+### Reading a live logger context
+
+Connor McGarr’s WinDbg capture shows the `SecurityTrace` flag set on two live `_WMI_LOGGER_CONTEXT` objects. Their `LoggerName` fields identify `DefenderApiLogger` and `DefenderAuditLogger`. Both were AutoLogger sessions: the kernel could start them during boot from registry configuration. Looking for a `StartTrace` call in a Defender process would miss that startup path.
+
+The AutoLogger registry entry describes the configured session. The logger context shows which session existed and which flags it held when inspected. To establish that a particular provider event reached the recording, inspect the event record for its provider and event ID. Neither the logger name nor the security flag identifies an individual event. [McGarr’s logger-context reading](https://connormcgarr.github.io/securitytrace-etw-ppl/)
+
 [^nt-evidence-4]: `ntoskrnl.26200.8737.c`, `nt!PsOpenProcess` (line 1,332,845), `nt!EtwTiLogReadWriteVm` (line 1,602,342).

@@ -20,6 +20,10 @@ A driver might acknowledge an interrupt, queue a deferred procedure call (DPC), 
 
 - [Interrupt](topics/04-interrupts-deferred-execution-and-synchronization/interrupt.md)
 
+<a id="arm64-interrupt-dispatch"></a>
+
+- [Following an ARM64 interrupt from the controller to the ISR](topics/04-interrupts-deferred-execution-and-synchronization/arm64-interrupt-dispatch.md)
+
 <a id="irql"></a>
 
 - [IRQL](topics/04-interrupts-deferred-execution-and-synchronization/irql.md)

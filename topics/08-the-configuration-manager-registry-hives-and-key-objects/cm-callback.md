@@ -8,6 +8,8 @@ The query, set and explicit-flush services each have paths through the Configura
 
 For a value write, decode `Argument1` as a `REG_NOTIFY_CLASS`. With `RegNtPreSetValueKey`, `Argument2` points to a `REG_SET_VALUE_KEY_INFORMATION` whose `ValueName` identifies the value. With `RegNtPostSetValueKey`, it points to a `REG_POST_OPERATION_INFORMATION`. Its `Status` gives the operation result presented to that callback.
 
+Suppose a trace shows a successful value set, but a copy of the primary hive file still contains the previous value. Start by resolving the caller’s [registry view and virtualization](registry-views-and-virtualization.md). A virtualized write may have updated the user’s store while the examiner is reading the machine hive. Once the key, value name and backing hive match, check when the primary file was acquired relative to the set and the [hive flush](hive-tracking.md). The callback can report success while the changed hive data is still dirty in memory.
+
 [Microsoft Learn — Registry notification classes and argument structures](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdm/nc-wdm-ex_callback_function)
 
 [^sym-7]: Implementation entry point — `nt!CmRegisterCallbackEx`, line 1,822,532 in `ntoskrnl.26200.8737.c`.

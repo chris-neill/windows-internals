@@ -6,6 +6,8 @@ The [kernel](kernel-overview.md) processor control region (KPCR) provides access
 
 For systems with processor groups, distinguish the processor index from the group-relative processor number. On Windows 11 build 26200.8737, `KeGetProcessorNumberFromIndex` writes the group and group-relative number to the caller’s `PROCESSOR_NUMBER`. Preserve both when correlating per-processor samples.[^nt-evidence-5]
 
+On Windows ARM64, establish the execution mode of the captured register context before following `x18`. Windows reserves it as the platform register. In kernel mode it points to the current processor’s KPCR; in user mode it points to the current thread’s [TEB](../03-process-and-thread-lifecycles-images-and-notifications/teb.md). An exception can leave both a current kernel context and a saved user context available to the debugger. Decode the register from the context you selected. [McGarr’s ARM64 register discussion](https://connormcgarr.github.io/arm64-windows-internals-basics/) · [ARM64 interrupt entry](../04-interrupts-deferred-execution-and-synchronization/arm64-interrupt-dispatch.md)
+
 [^source-3]: Geoff Chappell, *KPRCB*.
 
 [^nt-evidence-5]: `ntoskrnl.26200.8737.c`, `nt!KeGetProcessorNumberFromIndex` (line 342,879).

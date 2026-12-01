@@ -16,6 +16,12 @@ Follow a mapped VAD to its section backing where symbols permit. A shared backin
 
 In the .NET Framework 4 loader path James Forshaw examined, the runtime first requested an image section for an assembly file. When that mapping failed with `ERROR_BAD_EXE_FORMAT` and the applicable policy check allowed the load to continue, the runtime constructed a `FlatImageLayout`. It requested a read-only data mapping of the file and checked the PE format. In a trace, follow both mapping requests for that file: the first return explains why the loader took the fallback, while the second tells you whether the runtime obtained a view of the bytes. Execution of managed code is a later observation. [Forshaw’s loader analysis](https://projectzero.google/2026/11/virtualbox-process-hardening.html)
 
+### What the Secure Kernel keeps for an image
+
+In Connor McGarr’s analysis of secure image creation, the normal kernel supplies the image’s prototype PTEs. As the Secure Kernel processes the PE sections, `securekernel!SkmiPopulateImagePrototypes` records references to those prototypes. The secure image also retains section information used to locate relocation data when present. The PE header describes the image layout, the prototypes describe the shared image pages, and the secure image ties that information to the Secure Kernel’s processing of the image.
+
+A stop in that initialization path establishes that the Secure Kernel is preparing image metadata. To determine whether a particular address was resident in a process at capture time, inspect the process mapping and its PTE. Evidence of execution requires a separate observation, such as an instruction pointer in that mapped range. [McGarr’s secure image analysis](https://connormcgarr.github.io/secure-images/)
+
 [^sym-14]: Implementation entry point — `nt!NtCreateSection`, line 1,549,709 in `ntoskrnl.26200.8737.c`.
 
 [^nt-evidence-2]: `ntoskrnl.26200.8737.c`, `nt!MmMapViewOfSection` (line 1,451,686), `nt!MmUnmapViewOfSection` (line 1,393,235).

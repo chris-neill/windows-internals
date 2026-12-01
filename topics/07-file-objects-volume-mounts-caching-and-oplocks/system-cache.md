@@ -29,6 +29,10 @@ Correlate the stream and byte range across the caller's cached write and later p
 
 The scope of write throttling can vary even within one kernel build. `CcCanIWrite` obtains cache-partition state for a file and checks whether per-volume lazy writing is enabled. That choice changes which deferred-write list it consults before stream-level admission checks. If writes stall on one volume, compare that volume's outstanding cached writes and writeback progress with activity elsewhere. The presence of the per-volume branch in the binary does not establish which mode a running machine selected.[^kernel-build-3]
 
+### Comparing a cached read with a disk read
+
+F-Secure’s TDL3 analysis describes an infected storage driver whose file contents appeared clean in the system cache. The same variant could substitute data returned by live reads of protected disk sectors. Suppose a cached file read and a live sector read yield identical hashes for the corresponding bytes. The first read could have been satisfied from memory, while the second still traversed the affected storage stack. Agreement establishes what the two callers received. To establish what the medium contained, compare the same extents in an image acquired through an independent, trusted storage path and account for any changes between acquisitions. [F-Secure, *The Case of a [T]rojan [D]own[L]oader*, §§VI.7–VI.8](https://archive.f-secure.com/weblog/archives/The_Case_of_TDL3.pdf#page=32)
+
 [^sym-3]: Initializing a stream’s cache map — `nt!CcInitializeCacheMap`, line 535,491 in `ntoskrnl.26200.8737.c`. [CcInitializeCacheMap](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/ntifs/nf-ntifs-ccinitializecachemap)
 
 [^nt-evidence-2]: `ntoskrnl.26200.8737.c`, `nt!CcDeferWrite` (line 788,714), `nt!CcCopyWrite` (line 601,854).

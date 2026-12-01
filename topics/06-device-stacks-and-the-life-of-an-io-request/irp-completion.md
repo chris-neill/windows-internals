@@ -33,6 +33,8 @@ A driver that queues an IRP introduces two possible owners of the next action. A
 
 Inspect IoStatus.Status, IoStatus.Information and any completion routine that retained the IRP. STATUS_MORE_PROCESSING_REQUIRED can stop the current unwind and transfer responsibility. The upper caller can still be waiting after a lower driver finished.
 
+A completion routine can also change a result buffer during unwind. The [Stuxnet directory-query example](../07-file-objects-volume-mounts-caching-and-oplocks/directory-change-notifications.md#where-a-directory-entry-went-missing) follows the names returned for one IRP across that boundary.
+
 [^nt-evidence-2]: `ntoskrnl.26200.8737.c`, `nt!IoCancelIrp` (line 470,644).
 
 [^source-1]: David Probert, *I/O Architecture*, “Path of an Async IO request” and “Canceling IRPs”.

@@ -16,6 +16,8 @@ When reading a stack from an isolated user-mode component, ask two questions abo
 
 [Interpreting firmware verification, TPM measurements and Windows VBS status](../10-access-tokens-integrity-policy-and-platform-protection/secure-boot.md#what-the-running-system-can-report-about-boot)
 
+[Following an NT secure call into VTL1](secure-call-dispatch.md)
+
 [^sym-2]: Checking secure-kernel presence from NT — `nt!VslIsSecureKernelRunning`, line 625,835 in `ntoskrnl.26200.8737.c`.
 
 [^nt-evidence-2]: `ntoskrnl.26200.8737.c`, `nt!VslQueryVirtualMemory` (line 615,790), `nt!VslpEnterIumSecureMode` (line 392,903).
