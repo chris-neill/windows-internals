@@ -20,6 +20,6 @@ The physical page number selects a PFN database entry, but the page's current us
 
 The PTE describes one mapping. Its PFN selects the record for the underlying physical page, which can participate in several mappings.
 
-[^sym-10]: Using page-frame metadata to recover a virtual address — `nt!MmGetVirtualForPhysical`, line 997,838 in `ntoskrnl.26200.8737.c`.
+[^sym-10]: Using page-frame metadata to recover a virtual address — `nt!MmGetVirtualForPhysical`, line 997,838 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!MmGetVirtualForPhysical` (lines 1,016,858–1,016,862).
 
 [^source-1]: Geoff Chappell, *MMPFN Union 1*; David Probert, *Advanced Virtual Memory*, “PFN Fields”.

@@ -8,4 +8,4 @@ HyperGuard extends kernel integrity protection using the [hypervisor](../12-hype
 
 In *HyperGuard – Secure Kernel Patch Guard*, Yarden Shafir identifies the monitor’s `Skpg` routines in `SecureKernel.exe`. A VTL0 dump may contain the kernel state under inspection while omitting the monitor's private VTL1 state.[^source-3]
 
-[^source-3]: Yarden Shafir, *HyperGuard – Secure Kernel Patch Guard*, part 1, “SKPG Initialization”.
+[^source-3]: Yarden Shafir, *HyperGuard – Secure Kernel Patch Guard*, [part 1, “SKPG Initialization”](https://windows-internals.com/hyperguard-secure-kernel-patch-guard-part-1-skpg-initialization/).

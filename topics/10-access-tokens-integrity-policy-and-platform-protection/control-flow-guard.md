@@ -9,4 +9,4 @@ With Control Flow Guard instrumentation, an indirect call is checked against the
 
 Distinguish image load-configuration metadata, process mitigation policy and the indirect call that failed. The presence of CFG metadata in an image establishes instrumentation information. Inspect the exception context to attribute a particular failure.
 
-[^sym-8]: Marking a kernel call target — `nt!MiMarkKernelCfgTarget`, line 574,342 in `ntoskrnl.26200.8737.c`.
+[^sym-8]: Marking a kernel call target — `nt!MiMarkKernelCfgTarget`, line 574,342 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!MiMarkKernelCfgTarget` (lines 589,062–589,067).

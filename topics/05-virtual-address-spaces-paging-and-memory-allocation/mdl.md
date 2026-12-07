@@ -10,4 +10,4 @@ To calculate an MDL size, choose a 32-byte buffer starting 16 bytes before a 4 K
 
 [A buffer beginning partway through a page](../../field-notes/05-virtual-address-spaces-paging-and-memory-allocation/mdl.md)
 
-[^kernel-build-1]: Windows 11 x64 decompilation, `ntoskrnl.26200.8737.c`, `nt!MmSizeOfMdl` (line 530,925), `nt!IoAllocateMdl` (line 122,607).
+[^kernel-build-1]: Windows 11 x64 decompilation, `ntoskrnl.26200.8737.c`, `nt!MmSizeOfMdl` (line 530,925), `nt!IoAllocateMdl` (line 122,607). See also `ntoskrnl.exe.26300.10075.c`, `nt!MmSizeOfMdl` (lines 550,107–550,110).

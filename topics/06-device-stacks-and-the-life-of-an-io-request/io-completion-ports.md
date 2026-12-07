@@ -8,4 +8,4 @@ The issuing thread can already be doing other work when a worker receives the pa
 
 For a caller using an [I/O ring](io-rings.md), the result is retrieved from the ring’s completion queue with the user data supplied for that operation.
 
-[^port-dequeue]: Windows 11 x64 build 26200.8737, `nt!NtRemoveIoCompletion` (line 1,576,333), `nt!IoRemoveIoCompletion` (line 217,546) in `ntoskrnl.26200.8737.c`.
+[^port-dequeue]: Windows 11 x64 build 26200.8737, `nt!NtRemoveIoCompletion` (line 1,576,333), `nt!IoRemoveIoCompletion` (line 217,546) in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!NtRemoveIoCompletion` (lines 1,639,767–1,639,837).

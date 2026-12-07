@@ -8,4 +8,4 @@ A committed guard page marks the growth boundary. Touching it triggers a guard-p
 
 Compare the TEB stack base and limit with the reserved virtual range. A guard-page fault near the committed boundary can precede normal user-stack growth. A later stack-overflow status is a separate outcome.
 
-[^sym-18]: Implementation entry point — `nt!MmGrowKernelStack`, line 1,002,355 in `ntoskrnl.26200.8737.c`.
+[^sym-18]: Implementation entry point — `nt!MmGrowKernelStack`, line 1,002,355 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!MmGrowKernelStack` (lines 1,021,756–1,021,759).

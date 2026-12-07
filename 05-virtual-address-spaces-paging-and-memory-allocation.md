@@ -110,4 +110,4 @@ The [section object](topics/05-virtual-address-spaces-paging-and-memory-allocati
 
 [^nt-evidence-1]: `ntoskrnl.26200.8737.c`, `nt!MmAccessFault` (line 103,284), `nt!MiResolveTransitionFault` (line 105,870), `nt!MiIssueHardFault` (line 316,561).
 
-[^nt-evidence-2]: `ntoskrnl.26200.8737.c`, `nt!MmMapViewOfSection` (line 1,451,686), `nt!MmUnmapViewOfSection` (line 1,393,235).
+[^nt-evidence-2]: `ntoskrnl.26200.8737.c`, `nt!MmMapViewOfSection` (line 1,451,686), `nt!MmUnmapViewOfSection` (line 1,393,235). See also `ntoskrnl.exe.26300.10075.c`, `nt!MmUnmapViewOfSection` (lines 1,486,461–1,486,464).

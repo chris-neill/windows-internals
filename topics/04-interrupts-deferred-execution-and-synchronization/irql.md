@@ -13,4 +13,4 @@ Interrupt request level describes what can preempt the current processor. Raisin
 
 A single IRQL sample gives no duration. To investigate a stall, inspect ISR and DPC execution times on the affected processor.
 
-[^sym-3]: Implementation entry point — `nt!KeRaiseIrqlToDpcLevel`, line 453,619 in `ntoskrnl.26200.8737.c`.
+[^sym-3]: Implementation entry point — `nt!KeRaiseIrqlToDpcLevel`, line 453,619 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!KeRaiseIrqlToDpcLevel` (lines 467,014–467,023).

@@ -6,4 +6,4 @@ Use the owner and waiter information for the specific `ERESOURCE` when examining
 
 [Chapter discussion — ERESOURCE](../../topics/04-interrupts-deferred-execution-and-synchronization/eresource.md)
 
-**Build and component scope.** The current kernel supplies dispatcher, APC and DPC paths. Historical processor and interrupt-controller diagrams illustrate the named hardware or generation.
+**Build and component scope.** The cited kernel build supplies dispatcher, APC and DPC paths. Historical processor and interrupt-controller diagrams illustrate the named hardware or generation.

@@ -6,9 +6,9 @@
 
 ![How IRP completion unwinds](../../img/irp-complete.svg)
 
-On the ordinary cancellation path, `IoCancelIrp` takes the cancel spin lock and exchanges the IRP's cancel-routine pointer with NULL. If it obtains a routine it can call it. This explains why a later NULL routine pointer is ambiguous: a routine might never have been installed, might have been removed by the driver, or might already have been claimed for cancellation. To determine whether cancellation took effect, inspect the status delivered at completion. A canceled request completes with `STATUS_CANCELLED`. A signaled event can tell a waiting caller when to read its I/O status block.[^nt-evidence-2]
+On the ordinary cancellation path, `IoCancelIrp` takes the cancel spin lock and exchanges the IRP's cancel-routine pointer with NULL. If it obtains a routine it can call it. This explains why a later NULL routine pointer is ambiguous: a routine might never have been installed, might have been removed by the driver, or might already have been claimed for cancellation. To determine whether cancellation took effect, inspect the status delivered at completion. The helper returns TRUE after invoking a cancel routine and FALSE if it found no routine to invoke. Neither branch assigns the final I/O status. A completion reporting `STATUS_CANCELLED` establishes that outcome for the request. A signaled event can tell a waiting caller when to read its I/O status block.[^nt-evidence-2]
 
-**Pseudocode** · `nt!IoCancelIrp`, `ntoskrnl.26200.8737.c`, lines 470,656–470,689
+**Pseudocode** · `nt!IoCancelIrp`, `ntoskrnl.26200.8737.c`, lines 470,656–470,689. The same return paths appear in `ntoskrnl.exe.26300.10075.c`, lines 220,172–220,195
 
 ```text
 saved_irql = acquire_cancel_spin_lock()

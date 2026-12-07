@@ -10,4 +10,4 @@ The [TDL3 cached-read example](../07-file-objects-volume-mounts-caching-and-oplo
 
 [^sym-8]: Implementation entry point — `nt!IoAttachDeviceToDeviceStackSafe`, line 400,001 in `ntoskrnl.26200.8737.c`.
 
-[^filter-attach]: Windows 11 x64 export, `nt!IopAttachDeviceToDeviceStackSafe`, line 399,785 in `ntoskrnl.26200.8737.c`.
+[^filter-attach]: Windows 11 x64 export, `nt!IopAttachDeviceToDeviceStackSafe`, line 399,785 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!IopAttachDeviceToDeviceStackSafe` (lines 477,729–477,913).

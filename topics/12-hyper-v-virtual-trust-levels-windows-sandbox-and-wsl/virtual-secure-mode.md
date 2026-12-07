@@ -6,6 +6,8 @@ Virtual secure mode uses virtual trust levels to create an isolation boundary wi
 
 `VslQueryVirtualMemory` builds a request for `VslpEnterIumSecureMode`. The latter contains the normal-kernel transition into VTL1 and return-side processing. A stack at this boundary identifies a request into the secure environment. Verification of the service's internal decisions requires the secure kernel or evidence from that trust level.[^nt-evidence-2]
 
+In build 26300.10075, `nt!VslIsSecureKernelRunning` returns the kernel’s `VslVsmEnabled` flag (`ntoskrnl.exe.26300.10075.c`, lines 641,837–641,840). The flag describes system state. To place a specific operation at the trust boundary, inspect the transition on that thread.
+
 Memory integrity uses virtualization-based security to isolate kernel code-integrity checks. Executable kernel pages must pass those checks before becoming executable and are protected against writes. [Memory integrity](https://learn.microsoft.com/en-us/windows/security/hardware-security/enable-virtualization-based-protection-of-code-integrity)
 
 ![Virtual trust levels within a partition](../../img/vsm-arch.svg)
@@ -18,6 +20,6 @@ When reading a stack from an isolated user-mode component, ask two questions abo
 
 [Following an NT secure call into VTL1](secure-call-dispatch.md)
 
-[^sym-2]: Checking secure-kernel presence from NT — `nt!VslIsSecureKernelRunning`, line 625,835 in `ntoskrnl.26200.8737.c`.
+[^sym-2]: Checking secure-kernel presence from NT — `nt!VslIsSecureKernelRunning`, line 625,835 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!VslIsSecureKernelRunning` (lines 641,837–641,840).
 
-[^nt-evidence-2]: `ntoskrnl.26200.8737.c`, `nt!VslQueryVirtualMemory` (line 615,790), `nt!VslpEnterIumSecureMode` (line 392,903).
+[^nt-evidence-2]: `ntoskrnl.26200.8737.c`, `nt!VslQueryVirtualMemory` (line 615,790), `nt!VslpEnterIumSecureMode` (line 392,903). See also `ntoskrnl.exe.26300.10075.c`, `nt!VslQueryVirtualMemory` (lines 631,156–631,176).

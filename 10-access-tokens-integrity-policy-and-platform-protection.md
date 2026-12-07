@@ -78,4 +78,4 @@ In Dobin Rutishauser’s [Defender recording](topics/10-access-tokens-integrity-
 
 [Field notes and listings](field-notes/10-access-tokens-integrity-policy-and-platform-protection.md)
 
-[^nt-evidence-2]: `ntoskrnl.26200.8737.c`, `nt!NtOpenProcess_0` (line 1,332,832), `nt!PsOpenProcess` (line 1,332,845), `nt!NtReadVirtualMemory` (line 1,602,196), `nt!MiReadWriteVirtualMemory` (line 1,602,202), `nt!EtwTiLogReadWriteVm` (line 1,602,342).
+[^nt-evidence-2]: `ntoskrnl.26200.8737.c`, `nt!NtOpenProcess_0` (line 1,332,832), `nt!PsOpenProcess` (line 1,332,845), `nt!NtReadVirtualMemory` (line 1,602,196), `nt!MiReadWriteVirtualMemory` (line 1,602,202), `nt!EtwTiLogReadWriteVm` (line 1,602,342). See also `ntoskrnl.exe.26300.10075.c`, `nt!NtReadVirtualMemory` (lines 1,652,876–1,652,879), `nt!EtwTiLogReadWriteVm` (lines 1,653,022–1,653,154).

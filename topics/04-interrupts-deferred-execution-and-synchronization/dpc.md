@@ -10,4 +10,4 @@ Initialization records the deferred routine and context in the KDPC. A later ins
 
 A queued KDPC identifies a deferred routine and context. Once it runs, the routine may be visible on a processor stack even though it has left the queue. Use queue and execution timestamps to distinguish delayed dispatch from a long-running routine.
 
-[^nt-evidence-1]: `ntoskrnl.26200.8737.c`, `nt!KeInitializeDpc` (line 527,619), `nt!KeInsertQueueDpc` (line 153,403), `nt!KiInsertQueueDpc` (line 153,409).
+[^nt-evidence-1]: `ntoskrnl.26200.8737.c`, `nt!KeInitializeDpc` (line 527,619), `nt!KeInsertQueueDpc` (line 153,403), `nt!KiInsertQueueDpc` (line 153,409). See also `ntoskrnl.exe.26300.10075.c`, `nt!KeInitializeDpc` (lines 545,833–545,840), `nt!KeInsertQueueDpc` (lines 275,078–275,081).

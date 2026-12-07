@@ -46,6 +46,6 @@ In a registry callback for `RegNtPostSetValueKey`, a successful `REG_POST_OPERAT
 
 [Field notes and listings](field-notes/08-the-configuration-manager-registry-hives-and-key-objects.md)
 
-[^nt-evidence-1]: `ntoskrnl.26200.8737.c`, `nt!CmpFindValueByName` (line 1,358,791), `nt!CmpFindNameInListWithStatus` (line 1,360,342).
+[^nt-evidence-1]: `ntoskrnl.26200.8737.c`, `nt!CmpFindValueByName` (line 1,358,791), `nt!CmpFindNameInListWithStatus` (line 1,360,342). See also `ntoskrnl.exe.26300.10075.c`, `nt!CmpFindValueByName` (lines 1,422,248–1,422,261).
 
 [^kernel-build-1]: Windows 11 x64 decompilation, `ntoskrnl.26200.8737.c`, `nt!NtFlushKey` (line 1,789,314).

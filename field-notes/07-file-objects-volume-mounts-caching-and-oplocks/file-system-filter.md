@@ -36,7 +36,7 @@ int RouteGeneratedRead(READ_REQUEST *read, const READ_CALLBACK *slots,
 }
 ```
 
-The first possible callback index is `origin + 1`. A breakpoint in the originating callback will miss this read. A breakpoint in a later callback can see it, and a breakpoint in the lower read routine fires only if the walk reaches `lower(read)`. That ordering follows from this driver’s loop.
+The loop starts at `origin + 1`, so it skips the callback that issued the read. A breakpoint in a later callback can see it, and a breakpoint in the lower read routine fires only if the walk reaches `lower(read)`.
 
 [Chapter discussion — File system filter](../../topics/07-file-objects-volume-mounts-caching-and-oplocks/file-system-filter.md)
 

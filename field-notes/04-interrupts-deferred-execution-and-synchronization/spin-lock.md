@@ -6,4 +6,4 @@ A `KLOCK_QUEUE_HANDLE` on the caller’s stack belongs to an in-stack queued acq
 
 [Chapter discussion — Spin lock](../../topics/04-interrupts-deferred-execution-and-synchronization/spin-lock.md)
 
-**Build and component scope.** The current kernel supplies dispatcher, APC and DPC paths. Historical processor and interrupt-controller diagrams illustrate the named hardware or generation.
+**Build and component scope.** The cited kernel build supplies dispatcher, APC and DPC paths. Historical processor and interrupt-controller diagrams illustrate the named hardware or generation.

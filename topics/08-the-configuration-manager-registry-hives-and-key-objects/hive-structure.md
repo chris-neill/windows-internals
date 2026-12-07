@@ -39,8 +39,8 @@ A named value lookup illustrates the on-disk references. Starting at the key-nod
 
 [Stable and volatile hive storage](../../field-notes/08-the-configuration-manager-registry-hives-and-key-objects/hive-structure.md)
 
-[^sym-4]: Implementation entry point — `nt!HvpGetCellPaged`, line 1,367,820 in `ntoskrnl.26200.8737.c`.
+[^sym-4]: Implementation entry point — `nt!HvpGetCellPaged`, line 1,367,820 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!HvpGetCellPaged` (lines 1,360,696–1,360,715).
 
-[^nt-evidence-1]: `ntoskrnl.26200.8737.c`, `nt!CmpFindValueByName` (line 1,358,791), `nt!CmpFindNameInListWithStatus` (line 1,360,342).
+[^nt-evidence-1]: `ntoskrnl.26200.8737.c`, `nt!CmpFindValueByName` (line 1,358,791), `nt!CmpFindNameInListWithStatus` (line 1,360,342). See also `ntoskrnl.exe.26300.10075.c`, `nt!CmpFindValueByName` (lines 1,422,248–1,422,261).
 
 [^source-1]: David Probert, *NT Registry Implementation*, “Cell” and “Example – value lookup”.

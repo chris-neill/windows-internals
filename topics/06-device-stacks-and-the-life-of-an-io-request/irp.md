@@ -17,4 +17,4 @@ A request packet's storage can have several origins. `IoAllocateIrp` can dispatc
 
 With a known outstanding request, `!irp <address> 1` displays its stack locations and completion information. Match the marked location's device object to `!devstack <device-object>` to place the current target among the attached drivers. The attached device stack describes the available route. The IRP records state for this particular operation. [WinDbg IRP display](https://learn.microsoft.com/en-us/windows-hardware/drivers/debuggercmds/-irp) Use tracing if the question is which drivers actually ran earlier.
 
-[^nt-evidence-3]: `ntoskrnl.26200.8737.c`, `nt!IoInitializeIrp` (line 508,067), `nt!IoAllocateIrp` (line 119,357).
+[^nt-evidence-3]: `ntoskrnl.26200.8737.c`, `nt!IoInitializeIrp` (line 508,067), `nt!IoAllocateIrp` (line 119,357). See also `ntoskrnl.exe.26300.10075.c`, `nt!IoInitializeIrp` (lines 524,600–524,619), `nt!IoAllocateIrp` (lines 274,078–274,087).

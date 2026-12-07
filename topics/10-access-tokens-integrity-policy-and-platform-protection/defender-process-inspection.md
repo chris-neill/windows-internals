@@ -18,4 +18,4 @@ In build 26200.8737, the process-open path in `PsOpenProcess` emits an audit rec
 
 The SQLite schema examined in the experiment has a process table with a PID, process start time and image filename. Its engine table records engine and signature versions. These are useful fields for comparing evidence across process lifetimes and engine revisions. To tell whether the engine inserted a row during this run, inspect the database changes. To tell whether it read one, trace the query.
 
-[^nt-evidence-2]: `ntoskrnl.26200.8737.c`, `nt!NtOpenProcess_0` (line 1,332,832), `nt!PsOpenProcess` (line 1,332,845), `nt!NtReadVirtualMemory` (line 1,602,196), `nt!MiReadWriteVirtualMemory` (line 1,602,202), `nt!EtwTiLogReadWriteVm` (line 1,602,342).
+[^nt-evidence-2]: `ntoskrnl.26200.8737.c`, `nt!NtOpenProcess_0` (line 1,332,832), `nt!PsOpenProcess` (line 1,332,845), `nt!NtReadVirtualMemory` (line 1,602,196), `nt!MiReadWriteVirtualMemory` (line 1,602,202), `nt!EtwTiLogReadWriteVm` (line 1,602,342). See also `ntoskrnl.exe.26300.10075.c`, `nt!NtReadVirtualMemory` (lines 1,652,876–1,652,879), `nt!EtwTiLogReadWriteVm` (lines 1,653,022–1,653,154).

@@ -10,4 +10,4 @@ Compare the saved user stack pointer with the bounds in that thread's TEB. For W
 
 In a Windows ARM64 user-mode register context, `x18` supplies the current TEB address. Selecting a kernel-mode context changes how Windows uses that register. [Interpreting x18 in the selected context](../01-windows-architecture-and-the-system-call-path/kpcr.md)
 
-[^sym-5]: Retrieving the thread environment block — `nt!PsGetThreadTeb`, line 529,515 in `ntoskrnl.26200.8737.c`.
+[^sym-5]: Retrieving the thread environment block — `nt!PsGetThreadTeb`, line 529,515 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!PsGetThreadTeb` (lines 548,629–548,632).

@@ -64,10 +64,10 @@ At the server, first match the received message to the connected port and reques
 
 [Field notes and listings](field-notes/09-lpc-alpc-and-the-client-server-runtime-subsystem.md)
 
-[^sym-4]: Implementation entry point — `nt!NtAlpcCreatePortSection`, line 1,390,374 in `ntoskrnl.26200.8737.c`.
+[^sym-4]: Implementation entry point — `nt!NtAlpcCreatePortSection`, line 1,390,374 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!NtAlpcCreatePortSection` (lines 1,729,686–1,729,761).
 
-[^sym-5]: Implementation entry point — `nt!AlpcpCreateRegion`, line 1,390,455 in `ntoskrnl.26200.8737.c`.
+[^sym-5]: Implementation entry point — `nt!AlpcpCreateRegion`, line 1,390,455 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!AlpcpCreateRegion` (lines 1,493,285–1,493,377).
 
 [^nt-evidence-2]: `ntoskrnl.26200.8737.c`, `nt!NtAlpcCreateSectionView` (line 1,391,940), `nt!NtAlpcDeleteSectionView` (line 1,712,984).
 
-[^kernel-build-1]: Windows 11 x64 decompilation, `ntoskrnl.26200.8737.c`, `nt!AlpcInitializeMessageAttribute` (line 518,907), `nt!AlpcGetMessageAttribute` (line 518,898).
+[^kernel-build-1]: Windows 11 x64 decompilation, `ntoskrnl.26200.8737.c`, `nt!AlpcInitializeMessageAttribute` (line 518,907), `nt!AlpcGetMessageAttribute` (line 518,898). See also `ntoskrnl.exe.26300.10075.c`, `nt!AlpcGetMessageAttribute` (lines 534,021–534,027).

@@ -8,4 +8,4 @@ A spinning stack at elevated IRQL locates an acquisition path. Sample the other 
 
 [Spotting an in-stack queued acquisition](../../field-notes/04-interrupts-deferred-execution-and-synchronization/spin-lock.md)
 
-[^sym-13]: Implementation entry point — `nt!KeAcquireSpinLockRaiseToDpc`, line 153,761 in `ntoskrnl.26200.8737.c`.
+[^sym-13]: Implementation entry point — `nt!KeAcquireSpinLockRaiseToDpc`, line 153,761 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!KeAcquireSpinLockRaiseToDpc` (lines 275,435–275,453).

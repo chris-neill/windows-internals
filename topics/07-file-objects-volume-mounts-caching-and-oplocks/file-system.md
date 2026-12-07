@@ -12,6 +12,20 @@ Correlate the create target with the mounted volume, then distinguish the direct
 
 [Reading a volume allocation bitmap](volume-allocation-bitmap.md)
 
+### Where NTFS gets standard file information
+
+In build 26300.10075, `NtfsQueryStandardInfo` can fill the result from stream state already in memory. On another path it first looks up the attribute in the file record and updates the stream control block (SCB). If lookup misses, the tested attribute type matters. Type `0xA0` (index allocation) can continue to the fill routine without an SCB refresh. For the other types on this miss path NTFS records corruption and raises `STATUS_FILE_CORRUPT_ERROR`. A breakpoint on the fill routine identifies result construction. A breakpoint on `NtfsUpdateScbFromAttribute` during this query also shows that NTFS refreshed the SCB from attribute information. The lookup alone does not establish a physical disk read.
+
+**Pseudocode** · `Ntfs!NtfsQueryStandardInfo`, `ntfs.sys.26300.10075.c`, lines 196,866–196,913. The attribute type is tested on a lookup miss.
+
+```text
+if the tested stream-state bit is clear:
+    look up the stream attribute in the file record
+    if found: update the SCB from the attribute
+    else if attribute type differs from 0xA0: record corruption and raise
+fill the standard-information result from the resulting state
+```
+
 [^sym-1]: Implementation entry point — `nt!IoRegisterFileSystem`, line 1,082,286 in `ntoskrnl.26200.8737.c`.
 
 [^source-1]: David Probert, *NTFS*, “File Records” through “Mapping Pairs” and “Indexes”.

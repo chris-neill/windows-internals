@@ -6,4 +6,4 @@ The Configuration Manager implements the registry's key and value operations. An
 
 A query and a set can name the same key and value. Use the callback’s notification class to identify the operation and the postoperation status to learn how it ended. For a persistent key, the [hive layout](hive-structure.md) supplies the next step from that logical name to the stored value.
 
-[^sym-1]: Implementation entry point — `nt!NtOpenKey`, line 1,746,784 in `ntoskrnl.26200.8737.c`.
+[^sym-1]: Implementation entry point — `nt!NtOpenKey`, line 1,746,784 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!NtOpenKey` (lines 1,759,822–1,759,825).

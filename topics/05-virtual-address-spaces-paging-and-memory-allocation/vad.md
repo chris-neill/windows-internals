@@ -34,4 +34,4 @@ For a file-backed VAD, follow the backing relationship to identify the mapped fi
 
 A memory-read event can describe both the bytes copied and the larger region containing them. Use the operation's base address and byte count for the read interval. The region's base, size, and protection describe the surrounding mapping. A successful read inside a region does not establish that every committed page in it was read. [Worked example](../10-access-tokens-integrity-policy-and-platform-protection/defender-process-inspection.md)
 
-[^sym-6]: Implementation entry point — `nt!MiLocateAddress`, line 308,545 in `ntoskrnl.26200.8737.c`.
+[^sym-6]: Implementation entry point — `nt!MiLocateAddress`, line 308,545 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!MiLocateAddress` (lines 78,708–78,748).

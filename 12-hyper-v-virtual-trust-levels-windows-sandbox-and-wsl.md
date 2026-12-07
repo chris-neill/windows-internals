@@ -56,4 +56,4 @@ The [WSL diagrams](topics/12-hyper-v-virtual-trust-levels-windows-sandbox-and-ws
 
 [Field notes and listings](field-notes/12-hyper-v-virtual-trust-levels-windows-sandbox-and-wsl.md)
 
-[^nt-evidence-3]: `ntoskrnl.26200.8737.c`, `nt!PspCreatePicoProcess` (line 1,164,163), `nt!PsRegisterPicoProvider` (line 1,164,122), `nt!PsPicoSystemCallDispatch` (line 1,826,301).
+[^nt-evidence-3]: `ntoskrnl.26200.8737.c`, `nt!PspCreatePicoProcess` (line 1,164,163), `nt!PsRegisterPicoProvider` (line 1,164,122), `nt!PsPicoSystemCallDispatch` (line 1,826,301). See also `ntoskrnl.exe.26300.10075.c`, `nt!PsPicoSystemCallDispatch` (lines 1,865,803–1,865,813).

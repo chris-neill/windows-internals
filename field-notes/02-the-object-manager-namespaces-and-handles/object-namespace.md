@@ -6,4 +6,4 @@ Inspect `\ObjectTypes` for type objects, `\Sessions` for session-specific direct
 
 [Chapter discussion — Object namespace](../../topics/02-the-object-manager-namespaces-and-handles/object-namespace.md)
 
-**Build and component scope.** Use the current chapter for 26200.8737 name lookup and reference semantics. Layout sketches and handle-table capacities in these notes depend on the architecture and release.
+**Build and component scope.** Use the chapter’s build-specific citations for name lookup and reference semantics. Layout sketches and handle-table capacities in these notes depend on the architecture and release.

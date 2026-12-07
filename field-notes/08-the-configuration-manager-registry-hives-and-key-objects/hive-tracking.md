@@ -6,4 +6,4 @@ Use `!reg hivelist` to identify a loaded hive. With matching symbols, `CmpHiveLi
 
 [Chapter discussion — Hive tracking](../../topics/08-the-configuration-manager-registry-hives-and-key-objects/hive-tracking.md)
 
-**Build and component scope.** The current kernel supplies live key, notification and flush paths. The log replay algorithm below describes an older hive format. To identify the recovery format for a particular hive, examine its files.
+**Build and component scope.** The cited kernel build supplies live key, notification and flush paths. The log replay algorithm below describes an older hive format. To identify the recovery format for a particular hive, examine its files.

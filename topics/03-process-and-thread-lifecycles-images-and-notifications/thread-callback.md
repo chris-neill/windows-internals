@@ -8,4 +8,4 @@
 
 [Microsoft Learn — Thread notification arguments and execution context](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/ntddk/nc-ntddk-pcreate_thread_notify_routine)
 
-[^sym-15]: Implementation entry point — `nt!PsSetCreateThreadNotifyRoutine`, line 1,164,358 in `ntoskrnl.26200.8737.c`.
+[^sym-15]: Implementation entry point — `nt!PsSetCreateThreadNotifyRoutine`, line 1,164,358 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!PsSetCreateThreadNotifyRoutine` (lines 1,190,368–1,190,371).

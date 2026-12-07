@@ -96,6 +96,6 @@ In a classic kernel ETW trace, look for `Image/Load` (event type 10). Its payloa
 
 [^nt-evidence-2]: `ntoskrnl.26200.8737.c`, `nt!PsGetNextProcessThread` (line 1,466,102).
 
-[^nt-evidence-3]: `ntoskrnl.26200.8737.c`, `nt!PsCallImageNotifyRoutines` (line 1,507,356).
+[^nt-evidence-3]: `ntoskrnl.26200.8737.c`, `nt!PsCallImageNotifyRoutines` (line 1,507,356). See also `ntoskrnl.exe.26300.10075.c`, `nt!PsCallImageNotifyRoutines` (lines 1,500,500–1,500,569).
 
 [^etw-image]: Microsoft Learn, [Image class](https://learn.microsoft.com/en-us/windows/win32/etw/image), [Image_Load payload](https://learn.microsoft.com/en-us/windows/win32/etw/image-load), [process events](https://learn.microsoft.com/en-us/windows/win32/etw/process-typegroup1), and [EVENT_HEADER](https://learn.microsoft.com/en-us/windows/win32/api/evntcons/ns-evntcons-event_header).

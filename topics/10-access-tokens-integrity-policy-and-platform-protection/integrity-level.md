@@ -18,4 +18,4 @@ Mandatory integrity control compares the subject's integrity level in its [token
 
 [Mandatory integrity control](https://learn.microsoft.com/en-us/windows/win32/secauthz/mandatory-integrity-control)
 
-[^sym-4]: Object Manager query for token integrity — `nt!ObpGetIntegrityLevel`, line 1,716,821 in `ntoskrnl.26200.8737.c`.
+[^sym-4]: Object Manager query for token integrity — `nt!ObpGetIntegrityLevel`, line 1,716,821 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!ObpGetIntegrityLevel` (lines 1,749,942–1,749,974).

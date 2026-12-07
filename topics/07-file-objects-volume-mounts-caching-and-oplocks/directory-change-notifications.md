@@ -6,6 +6,30 @@ Enumerating a directory asks which entries it contains. A change-notification re
 
 In *Windows NT File System Internals*, Rajeev Nagar follows a directory notification from the caller registering its interest to the file system reporting a change. The same distinction is visible in the Windows 11 support routines. `nt!FsRtlNotifyFullChangeDirectory` enters the registration path, while `nt!FsRtlNotifyFullReportChange` passes a changed name, filter match and action to the reporting path. A pending notify IRP shows an outstanding watch. To identify a change actually delivered to that caller, inspect the completion status and returned records. Cleanup of the directory open can also complete an outstanding watch.[^nagar-notify]
 
+The NTFS registration path in build 26300.10075 gives a more specific breakpoint. In `NtfsCommonDirectoryControl`, minor function 1 selects a query path. Minor functions 2 and 3 can reach `NtfsNotifyChangeDirectory` after validation of the open. That routine passes the notify IRP, subtree choice, and completion filter to a registration helper. A breakpoint only on `FsRtlNotifyFullChangeDirectory` can therefore miss the NTFS registration.
+
+**Pseudocode** · `Ntfs!NtfsCommonDirectoryControl / Ntfs!NtfsNotifyChangeDirectory`, `ntfs.sys.26300.10075.c`, lines 267,805–267,839 and 267,936–267,985
+
+```text
+for an eligible directory open:
+    a query selects a directory enumeration routine
+    a notify request enters NtfsNotifyChangeDirectory
+    on the accepted registration paths, pass the watch to
+        FsRtlNotifyFilterChangeDirectory or FsRtlNotifyFilterChangeDirectoryLite
+```
+
+The registration and cleanup paths share a flag in the open context. After registering the watch, `NtfsNotifyChangeDirectory` sets the flag if this open was newly counted. During cleanup, `NtfsCommonCleanup` tests the flag, passes the open context to `FsRtlNotifyCleanup` with the corresponding notify list, clears the flag, and decrements the registration count. In a trace, that context links a watch to the open being cleaned up even when other handles are watching the same directory.
+
+**Pseudocode** · `Ntfs!NtfsNotifyChangeDirectory` and `Ntfs!NtfsCommonCleanup`, `ntfs.sys.26300.10075.c`, lines 267,795–267,801, 267,829–267,842, and 251,013–251,028
+
+```text
+after registration, if this open was newly counted:
+    set the registration flag on the open context
+during cleanup, if the flag is set:
+    clean up notifications for this context on its notify list
+    clear the flag and decrement the corresponding count
+```
+
 ### Where a directory entry went missing
 
 During his investigation of Sony XCP, Mark Russinovich found a directory, files and registry keys that ordinary Windows enumeration omitted. For NTFS files, RootkitRevealer compared three observations: the names returned through the Windows API, file records in the master file table (MFT), and names in the parent directory’s on-disk index. An MFT record identifies the file; the directory index associates a name in that directory with a file reference. Record which of those views contained the name and when each was read. A file created or deleted between two passes can produce a discrepancy on a healthy volume. [Russinovich, *Inside Sony’s rootkit*](https://virusbulletin.com/virusbulletin/2005/12/inside-sony-s-rootkit/) · [RootkitRevealer, interpreting discrepancies](https://learn.microsoft.com/en-us/sysinternals/downloads/rootkit-revealer)

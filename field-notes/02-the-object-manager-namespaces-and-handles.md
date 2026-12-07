@@ -2,7 +2,7 @@
 
 [Read the chapter](../02-the-object-manager-namespaces-and-handles.md)
 
-**Build and component scope.** Use the current chapter for 26200.8737 name lookup and reference semantics. Layout sketches and handle-table capacities in these notes depend on the architecture and release.
+**Build and component scope.** Use the chapter’s build-specific citations for name lookup and reference semantics. Layout sketches and handle-table capacities in these notes depend on the architecture and release.
 
 ## Field notes
 

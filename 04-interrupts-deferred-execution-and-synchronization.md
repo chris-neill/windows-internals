@@ -82,4 +82,4 @@ A driver might acknowledge an interrupt, queue a deferred procedure call (DPC), 
 
 [Field notes and listings](field-notes/04-interrupts-deferred-execution-and-synchronization.md)
 
-[^nt-evidence-1]: `ntoskrnl.26200.8737.c`, `nt!KeInitializeDpc` (line 527,619), `nt!KeInsertQueueDpc` (line 153,403), `nt!KiInsertQueueDpc` (line 153,409).
+[^nt-evidence-1]: `ntoskrnl.26200.8737.c`, `nt!KeInitializeDpc` (line 527,619), `nt!KeInsertQueueDpc` (line 153,403), `nt!KiInsertQueueDpc` (line 153,409). See also `ntoskrnl.exe.26300.10075.c`, `nt!KeInitializeDpc` (lines 545,833–545,840), `nt!KeInsertQueueDpc` (lines 275,078–275,081).

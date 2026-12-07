@@ -14,4 +14,4 @@ The kernel supplies process machinery and a provider interface. `PspCreatePicoPr
 
 Identify the target build and provider before interpreting a minimal process's user state. The absence of an ordinary Windows PEB or Win32 loader list can be consistent with this process model. It does not by itself demonstrate dump corruption.
 
-[^nt-evidence-3]: `ntoskrnl.26200.8737.c`, `nt!PspCreatePicoProcess` (line 1,164,163), `nt!PsRegisterPicoProvider` (line 1,164,122), `nt!PsPicoSystemCallDispatch` (line 1,826,301).
+[^nt-evidence-3]: `ntoskrnl.26200.8737.c`, `nt!PspCreatePicoProcess` (line 1,164,163), `nt!PsRegisterPicoProvider` (line 1,164,122), `nt!PsPicoSystemCallDispatch` (line 1,826,301). See also `ntoskrnl.exe.26300.10075.c`, `nt!PsPicoSystemCallDispatch` (lines 1,865,803–1,865,813).

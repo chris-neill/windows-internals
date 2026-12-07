@@ -6,4 +6,4 @@ An EX_FAST_REF combines an aligned object pointer with a small reserve of refere
 
 The low-bit count belongs to this slot. The object's overall pointer count is in the object header.
 
-[^sym-6]: Implementation entry point — `nt!ObFastReferenceObject`, line 460,652 in `ntoskrnl.26200.8737.c`.
+[^sym-6]: Implementation entry point — `nt!ObFastReferenceObject`, line 460,652 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!ObFastReferenceObject` (lines 471,368–471,419).

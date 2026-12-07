@@ -12,4 +12,4 @@ For a mapped image, an RVA is relative to the actual load base. For bytes backed
 
 [PE headers in a raw file](../../field-notes/03-process-and-thread-lifecycles-images-and-notifications/image-file-format.md)
 
-[^sym-6]: Implementation entry point — `nt!RtlImageNtHeaderEx`, line 479,887 in `ntoskrnl.26200.8737.c`.
+[^sym-6]: Implementation entry point — `nt!RtlImageNtHeaderEx`, line 479,887 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!RtlImageNtHeaderEx` (lines 493,901–493,941).

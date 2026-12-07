@@ -20,6 +20,6 @@ When a 32-bit application requests a DLL, inspect its 32-bit stack at the load t
 
 [A WOW64 return sequence on x64](../../field-notes/11-win32k-wow64-and-side-by-side-activation/wow64.md)
 
-[^sym-5]: Retrieving the process’s WOW64 state from NT — `nt!PsGetProcessWow64Process`, line 477,560 in `ntoskrnl.26200.8737.c`.
+[^sym-5]: Retrieving the process’s WOW64 state from NT — `nt!PsGetProcessWow64Process`, line 477,560 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!PsGetProcessWow64Process` (lines 492,998–493,006).
 
-[^nt-evidence-3]: `ntoskrnl.26200.8737.c`, `nt!PsWow64GetProcessMachine` (line 1,503,979), `nt!KiDispatchException` (line 429,037).
+[^nt-evidence-3]: `ntoskrnl.26200.8737.c`, `nt!PsWow64GetProcessMachine` (line 1,503,979), `nt!KiDispatchException` (line 429,037). See also `ntoskrnl.exe.26300.10075.c`, `nt!PsWow64GetProcessMachine` (lines 1,497,286–1,497,300).

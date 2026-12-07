@@ -8,4 +8,4 @@ Distinguish a USER/GDI service entry from compositor or graphics submission even
 
 [Historical display-driver interface](../../field-notes/11-win32k-wow64-and-side-by-side-activation/win32k-interfaces.md)
 
-[^sym-3]: Retrieving GUI process state from NT — `nt!PsGetProcessWin32Process`, line 532,894 in `ntoskrnl.26200.8737.c`.
+[^sym-3]: Retrieving GUI process state from NT — `nt!PsGetProcessWin32Process`, line 532,894 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!PsGetProcessWin32Process` (lines 552,273–552,276).

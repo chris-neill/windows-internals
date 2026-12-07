@@ -46,4 +46,4 @@ The documented notification rule matters when both reads finish close together. 
 
 [^architecture]: gengstah, [Windows I/O Ring, architecture overview](https://gengstah.github.io/wiki/kernel/ioring/#architecture-overview).
 
-[^build]: `ntoskrnl.26200.8737.c`, `nt!NtCreateIoRing` (line 1,084,551), `nt!NtSubmitIoRing` (line 632,018), and `nt!IopIoRingCompleteIrp` (line 400,747).
+[^build]: `ntoskrnl.26200.8737.c`, `nt!NtCreateIoRing` (line 1,084,551), `nt!NtSubmitIoRing` (line 632,018), and `nt!IopIoRingCompleteIrp` (line 400,747). See also `ntoskrnl.exe.26300.10075.c`, `nt!NtSubmitIoRing` (lines 648,325–648,458).

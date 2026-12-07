@@ -4,6 +4,8 @@
 
 A section connects one backing store to one or more virtual views. A file-backed section can expose the same file contents in several [processes](../03-process-and-thread-lifecycles-images-and-notifications/process.md) at different addresses. Copy-on-write changes the relationship for an individual page: a writer receives a private copy while other views continue to refer to the original contents. The sequence diagrams illustrate this divergence.[^sym-14]
 
+A byte-range lock held on the backing file can conflict with an ordinary file read while a readable view still permits access to the same bytes. See [Reading the locked range through a mapped view](../07-file-objects-volume-mounts-caching-and-oplocks/sharing-and-byte-range-locks.md#reading-the-locked-range-through-a-mapped-view).
+
 The mapping API carries both a section and a destination process. `MmMapViewOfSection` can resolve the section's control area before dispatching the mapping. Unmapping takes a process and a view address. Removing one view therefore identifies a mapping lifetime; another process can still have a view of the same backing.[^nt-evidence-2]
 
 ![Shared pages and private pages](../../img/shared-memory.svg)
@@ -24,4 +26,4 @@ A stop in that initialization path establishes that the Secure Kernel is prepari
 
 [^sym-14]: Implementation entry point — `nt!NtCreateSection`, line 1,549,709 in `ntoskrnl.26200.8737.c`.
 
-[^nt-evidence-2]: `ntoskrnl.26200.8737.c`, `nt!MmMapViewOfSection` (line 1,451,686), `nt!MmUnmapViewOfSection` (line 1,393,235).
+[^nt-evidence-2]: `ntoskrnl.26200.8737.c`, `nt!MmMapViewOfSection` (line 1,451,686), `nt!MmUnmapViewOfSection` (line 1,393,235). See also `ntoskrnl.exe.26300.10075.c`, `nt!MmUnmapViewOfSection` (lines 1,486,461–1,486,464).

@@ -14,6 +14,6 @@ To check whether two live handles refer to the same object, resolve each in its 
 
 [Object duplication](https://learn.microsoft.com/en-us/windows/win32/sync/object-duplication)
 
-[^sym-5]: Implementation entry point — `nt!ExMapHandleToPointer`, line 1,325,110 in `ntoskrnl.26200.8737.c`.
+[^sym-5]: Implementation entry point — `nt!ExMapHandleToPointer`, line 1,325,110 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!ExMapHandleToPointer` (lines 1,373,338–1,373,363).
 
 [^source-2]: David Probert, *Object Manager*, “Process Handle Tables” through “Three levels”.

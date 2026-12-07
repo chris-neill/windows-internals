@@ -17,4 +17,4 @@ return address(header) - offset
 
 [Locating optional header data](../../field-notes/02-the-object-manager-namespaces-and-handles/object-subheader.md)
 
-[^sym-4]: Locating optional name information — `nt!ObQueryNameInfo`, line 1,624,928 in `ntoskrnl.26200.8737.c`.
+[^sym-4]: Locating optional name information — `nt!ObQueryNameInfo`, line 1,624,928 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!ObQueryNameInfo` (lines 1,664,663–1,664,674).

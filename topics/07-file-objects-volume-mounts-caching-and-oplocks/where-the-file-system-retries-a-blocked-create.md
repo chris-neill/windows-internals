@@ -27,9 +27,23 @@ sequenceDiagram
     Worker->>Worker: FatFspDispatch calls FatCommonCreate (same IRP)
 ```
 
+The NTFS worker itself is visible in build 26300.10075. `NtfsFspDispatch` takes the IRP from the posted context. Its create branch distinguishes a volume open from the ordinary create path. On the latter path it prepares the create context and calls `NtfsCommonCreate` with the saved IRP. A stack containing those two frames therefore establishes worker-side create processing. Identifying an oplock as the reason for posting still requires the earlier history of that IRP.
+
+**Pseudocode** · `Ntfs!NtfsFspDispatch`, `ntfs.sys.26300.10075.c`, lines 9,183 and 9,413–9,433
+
+```text
+irp = posted_context.saved_irp
+if major_function == IRP_MJ_CREATE:
+    if volume_open_flag_is_set:
+        call NtfsCommonVolumeOpen(posted_context, irp)
+    else:
+        prepare the saved create context for this dispatch
+        call NtfsCommonCreate(posted_context, irp, create_context)
+```
+
 On NTFS, I observed the blocked create reenter the file-system driver directly when it was retried. Filters above NTFS see the original create go down the stack. The internal retry does not give them a second create to dispatch. A published NTFS worker stack shows `Ntfs!NtfsFspDispatch` and `Ntfs!NtfsCommonCreate` on the same stack. Those frames tell you where NTFS processes the create on a worker. To tell whether an oplock sent it there, match the resumed IRP to the create that pended and the intervening break. [Historical NTFS worker stack](https://www.windowsbbs.com/threads/bsod-probably-caused-by-ntfs-sys.97416/)
 
-A pathname query such as `GetFileAttributes` describes what the name resolved to when the query ran. It supplies no handle binding the later open to the same file. Metadata queries can use an optimized path, so a particular open/query/close syscall sequence requires capture evidence. If identity matters, query the attributes and file identity through the handle on which the subsequent work will operate. An oplock wait orders the blocked request relative to the break; it does not make two separate pathname operations atomic.
+Follow the IRP and its request context to distinguish a worker retry from a second open of the same name. For the starting directory and the name passed to the file system, see [Resolving the remaining pathname](file-names-hard-links-and-junctions.md#resolving-the-remaining-pathname).
 
 [Oplock grants and breaks](oplocks.md)
 

@@ -10,4 +10,4 @@ Consider a service that has already opened a file for a client and returned to i
 
 [^sym-2]: Implementation entry point — `nt!NtOpenProcessTokenEx`, line 1,332,779 in `ntoskrnl.26200.8737.c`.
 
-[^nt-evidence-1]: `ntoskrnl.26200.8737.c`, `nt!SeCaptureSubjectContext` (line 1,327,259), `nt!SeReleaseSubjectContext` (line 1,327,202).
+[^nt-evidence-1]: `ntoskrnl.26200.8737.c`, `nt!SeCaptureSubjectContext` (line 1,327,259), `nt!SeReleaseSubjectContext` (line 1,327,202). See also `ntoskrnl.exe.26300.10075.c`, `nt!SeReleaseSubjectContext` (lines 1,375,462–1,375,513).

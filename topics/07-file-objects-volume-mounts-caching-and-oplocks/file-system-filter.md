@@ -42,4 +42,4 @@ At entry, `device` identifies the filter. At the indirect call, the final argume
 
 [Following a read through Cloud Files hydration](cloud-files-hydration.md)
 
-[^kernel-build-2]: Windows 11 x64 decompilation, `ntoskrnl.26200.8737.c`, `nt!FsRtlGetFileSize` (line 1,596,889).
+[^kernel-build-2]: Windows 11 x64 decompilation, `ntoskrnl.26200.8737.c`, `nt!FsRtlGetFileSize` (line 1,596,889). See also `ntoskrnl.exe.26300.10075.c`, `nt!FsRtlGetFileSize` (lines 1,614,516–1,614,585).

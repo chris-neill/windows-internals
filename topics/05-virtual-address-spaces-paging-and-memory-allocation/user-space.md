@@ -8,4 +8,4 @@ User allocations are tracked as address ranges, with per-page translation state 
 
 Identify the process context before reading a user address. Two processes can both map the same numeric address to unrelated pages. A kernel dump may omit pageable user data even when the address is valid for the process.
 
-[^sym-4]: Implementation entry point — `nt!MmGetMaximumUserAddress`, line 508,178 in `ntoskrnl.26200.8737.c`.
+[^sym-4]: Implementation entry point — `nt!MmGetMaximumUserAddress`, line 508,178 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!MmGetMaximumUserAddress` (lines 524,889–524,892).

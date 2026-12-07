@@ -14,4 +14,4 @@ In Windows 11 x64 build 26200.8737, `nt!NtQueryVirtualMemory` forwards both the 
 
 Yarden Shafir describes an additional check on the x64 system-call path beginning with Windows 11 23H2. The entry code records `UserMode` on the thread. The return path checks that value before returning to user mode; a mismatch can produce bug check `PREVIOUS_MODE_MISMATCH` (0x1F9). A dump at that check identifies the failed return invariant. Establishing where the value changed requires earlier evidence from the same thread. [PreviousMode mitigation](https://windows-internals.com/random-windows-things-part-1-previousmode-mitigation/)
 
-[^nt-evidence-2]: `ntoskrnl.26200.8737.c`, `nt!ExGetPreviousMode` (line 515,842).
+[^nt-evidence-2]: `ntoskrnl.26200.8737.c`, `nt!ExGetPreviousMode` (line 515,842). See also `ntoskrnl.exe.26300.10075.c`, `nt!ExGetPreviousMode` (lines 531,530–531,533).

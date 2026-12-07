@@ -8,6 +8,8 @@ The older control codes distinguish level 1, level 2, and batch grants. FSCTL_OP
 
 Consider two opens. A requests read, write, and handle caching. B then requests write access. Record the caching rights A actually received and the desired access and share mode of each open. If A's pending oplock request completes with a break, its result identifies the new caching level and whether A must acknowledge. Compare any acknowledgment with the time and status of B's create. Attribute a recorded break to A’s oplock request. Use the final status of B’s create to determine whether B obtained a handle.
 
+The operation that caused the break matters even for the same RH grant. On NTFS, an incoming open whose access conflicts with a cached handle’s share mode gives the holder an opportunity to close that handle. A write through an already open handle can instead cause an advisory RH break. The write proceeds while the holder is notified that cached data may be stale. In a trace, distinguish the competing `IRP_MJ_CREATE` from an `IRP_MJ_WRITE` before interpreting the completion of the holder’s request as evidence of a wait. [Types of opportunistic locks — Read-Handle](https://learn.microsoft.com/en-us/windows/win32/fileio/types-of-opportunistic-locks) · [Breaking oplocks](https://learn.microsoft.com/en-us/windows-hardware/drivers/ifs/breaking-oplocks)
+
 **Illustrative sequence.** The figure assumes a break that requires acknowledgment.
 
 ![Holder A’s pending oplock request completes with a break. After A acknowledges, the file system finishes B’s create and reports its own result.](../../img/oplock-break-sequence.svg)

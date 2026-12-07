@@ -8,4 +8,6 @@ The holder supplies an `OVERLAPPED` with its own event to `DeviceIoControl`. For
 
 Record the worker’s `CreateFileW` return separately. A valid handle establishes that the worker obtained the open. On `INVALID_HANDLE_VALUE`, capture `GetLastError` on the worker thread. The holder’s signaled event alone leaves the outcome of that open unresolved.
 
+Microsoft documents two possible results for the sharing conflict in this experiment. Closing the incompatible handle removes its share restriction and lets the file system reconsider the open. Acknowledging the RH break while keeping that handle open leaves the conflict in place, and the worker can receive `ERROR_SHARING_VIOLATION`. Record which response the holder made. An acknowledgment by itself tells you only that the holder answered the break. [Read-Handle oplock semantics](https://learn.microsoft.com/en-us/windows/win32/fileio/types-of-opportunistic-locks)
+
 - [ ] **TODO** Add a captured run showing both share modes, the granted and broken levels, the holder’s response, and the worker’s result. To identify an internal create retry, follow the original IRP on the file-system worker as described in [Where the file system retries a blocked create](../../topics/07-file-objects-volume-mounts-caching-and-oplocks/where-the-file-system-retries-a-blocked-create.md).

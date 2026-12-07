@@ -8,6 +8,6 @@ Geoff Chappell’s analysis of `MMPFNLIST_SHORT` identifies a compact list head 
 
 A list head describes pages in a particular state or locality at capture. For a suspected shortage, compare available, modified and standby counts over time. One low count gives no rate of reclamation or writeback.
 
-[^sym-12]: Implementation entry point — `nt!MiRemovePageAnyColor`, line 303,722 in `ntoskrnl.26200.8737.c`.
+[^sym-12]: Implementation entry point — `nt!MiRemovePageAnyColor`, line 303,722 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!MiRemovePageAnyColor` (lines 238,286–238,441).
 
 [^source-5]: Geoff Chappell, *MMPFNLIST_SHORT*.

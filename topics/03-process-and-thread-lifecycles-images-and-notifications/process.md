@@ -16,8 +16,8 @@ In a kernel debug session, `!process 0 0` lists process summaries. Use the selec
 
 When correlating a process across time, record its PID and creation time or trace process key. An EPROCESS address identifies the object in a dump, but both PIDs and object addresses can be reused after the original process and object are gone.
 
-[^sym-2]: Implementation entry point — `nt!PsGetProcessId`, line 496,667 in `ntoskrnl.26200.8737.c`.
+[^sym-2]: Implementation entry point — `nt!PsGetProcessId`, line 496,667 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!PsGetProcessId` (lines 516,140–516,143).
 
-[^nt-evidence-6]: `ntoskrnl.26200.8737.c`, `nt!PsGetProcessStartKey` (line 525,595), `nt!EtwpTiFillProcessIdentity` (line 125,749).
+[^nt-evidence-6]: `ntoskrnl.26200.8737.c`, `nt!PsGetProcessStartKey` (line 525,595), `nt!EtwpTiFillProcessIdentity` (line 125,749). See also `ntoskrnl.exe.26300.10075.c`, `nt!PsGetProcessStartKey` (lines 542,475–542,478), `nt!EtwpTiFillProcessIdentity` (lines 205,245–205,264).
 
 [^source-3]: Geoff Chappell, *ProcessFlags in KPROCESS*.

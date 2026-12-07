@@ -25,4 +25,4 @@ preceding_slots = allocated & mask_of_bits_above(requested_bit)
 return address(header) + AlpcGetHeaderSize(preceding_slots)
 ```
 
-[^kernel-build-1]: Windows 11 x64 decompilation, `ntoskrnl.26200.8737.c`, `nt!AlpcInitializeMessageAttribute` (line 518,907), `nt!AlpcGetMessageAttribute` (line 518,898).
+[^kernel-build-1]: Windows 11 x64 decompilation, `ntoskrnl.26200.8737.c`, `nt!AlpcInitializeMessageAttribute` (line 518,907), `nt!AlpcGetMessageAttribute` (line 518,898). See also `ntoskrnl.exe.26300.10075.c`, `nt!AlpcGetMessageAttribute` (lines 534,021–534,027).

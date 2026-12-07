@@ -12,6 +12,6 @@ The saved transition context shows whether the thread entered another kernel com
 
 [Reading a Win32 callout table](../../field-notes/11-win32k-wow64-and-side-by-side-activation/win32k-callouts.md)
 
-[^nt-evidence-2]: `ntoskrnl.26200.8737.c`, `nt!PsEstablishWin32Callouts` (line 1,159,967), `nt!KeUserModeCallback` (line 1,423,785).
+[^nt-evidence-2]: `ntoskrnl.26200.8737.c`, `nt!PsEstablishWin32Callouts` (line 1,159,967), `nt!KeUserModeCallback` (line 1,423,785). See also `ntoskrnl.exe.26300.10075.c`, `nt!PsEstablishWin32Callouts` (lines 1,185,804–1,185,818), `nt!KeUserModeCallback` (lines 1,455,156–1,455,374).
 
 [^source-1]: David Probert, *Win32K.sys*, “User mode callbacks”.

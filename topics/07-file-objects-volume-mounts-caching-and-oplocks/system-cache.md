@@ -4,6 +4,19 @@
 
 For cached file I/O, the Cache Manager works with the [Memory Manager](../05-virtual-address-spaces-paging-and-memory-allocation/memory-manager.md) to map regions of a file and retain resident data. Cache identity follows the stream and file offset. Read-ahead can populate pages before the next read, while lazy writing can persist modified pages after the caller's write has returned. A successful cached write and durable storage are consequently different milestones.[^sym-3]
 
+During NTFS read-ahead, the thread’s top-level IRP slot can contain a small integer. In build 26300.10075, the NTFS acquire callback sets the slot to 2 after acquiring the paging resource, and only if the slot was empty. Its release callback clears the slot if it still contains 2. The kernel getter and setter access the same location on the current thread. In a dump of the read-ahead thread, a value of 2 here is a marker for the operation. Treating it as the address of a request would send the reader looking for an IRP at address 2.
+
+**Pseudocode** · `Ntfs!NtfsAcquireScbForReadAhead` and `Ntfs!NtfsReleaseScbFromReadAhead`, `ntfs.sys.26300.10075.c`, lines 38,883–38,907 and 39,190–39,199. Thread-slot accessors: `nt!IoGetTopLevelIrp` and `nt!IoSetTopLevelIrp`, `ntoskrnl.exe.26300.10075.c`, lines 492,923–492,926 and 500,072–500,075.
+
+```text
+on successful read-ahead resource acquisition:
+    if IoGetTopLevelIrp() is null:
+        IoSetTopLevelIrp(2)
+on release:
+    if IoGetTopLevelIrp() == 2:
+        IoSetTopLevelIrp(null)
+```
+
 The deferred operation and the data copy have separate entry points. `CcDeferWrite` can enqueue deferred work and schedule a lazy-write scan, whereas `CcCopyWrite` passes the file, offset, length and caller's wait preference into the copy path. A deferred-write stack explains why the producer paused; it does not identify a completed write of those bytes to a storage device.[^nt-evidence-2]
 
 **Pseudocode** · `nt!CcDeferWrite`, `ntoskrnl.26200.8737.c`, lines 788,734–788,765

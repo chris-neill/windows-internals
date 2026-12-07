@@ -12,4 +12,4 @@ Interpret `SignalState` using the dispatcher-object type. For example, the same 
 
 [^source-1]: David Probert, *Synchronization Mechanisms* and *Thread Scheduling*.
 
-[^kernel-build-2]: Windows 11 x64 decompilation, `ntoskrnl.26200.8737.c`, `nt!KeSetEvent` (line 82,361), `nt!KeResetEvent` (line 173,437).
+[^kernel-build-2]: Windows 11 x64 decompilation, `ntoskrnl.26200.8737.c`, `nt!KeSetEvent` (line 82,361), `nt!KeResetEvent` (line 173,437). See also `ntoskrnl.exe.26300.10075.c`, `nt!KeSetEvent` (lines 107,246–107,660), `nt!KeResetEvent` (lines 140,239–140,274).

@@ -6,4 +6,4 @@ A kernel mutex appears as a `KMUTANT` dispatcher object. A `FAST_MUTEX` has its 
 
 [Chapter discussion — Mutex](../../topics/04-interrupts-deferred-execution-and-synchronization/mutex.md)
 
-**Build and component scope.** The current kernel supplies dispatcher, APC and DPC paths. Historical processor and interrupt-controller diagrams illustrate the named hardware or generation.
+**Build and component scope.** The cited kernel build supplies dispatcher, APC and DPC paths. Historical processor and interrupt-controller diagrams illustrate the named hardware or generation.

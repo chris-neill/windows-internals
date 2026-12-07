@@ -18,7 +18,7 @@ Identify the isolated process and its normal-world service partner. A request ob
 
 [An enclave hosted by an LSA package](../../field-notes/12-hyper-v-virtual-trust-levels-windows-sandbox-and-wsl/sfape-enclave.md)
 
-[^sym-3]: NT side of secure-process creation — `nt!VslCreateSecureProcess`, line 1,803,743 in `ntoskrnl.26200.8737.c`.
+[^sym-3]: NT side of secure-process creation — `nt!VslCreateSecureProcess`, line 1,803,743 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!VslCreateSecureProcess` (lines 1,843,622–1,843,634).
 
 [^nt-evidence-4]: `ntoskrnl.26200.8737.c`, `nt!VslpEnterIumSecureMode` (line 392,903).
 

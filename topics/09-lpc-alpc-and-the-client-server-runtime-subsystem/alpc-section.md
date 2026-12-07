@@ -6,4 +6,4 @@ NtAlpcCreatePortSection associates a new or existing memory-manager section with
 
 At this point the client might have a usable mapping even if it has yet to send a message. Look for a matching receive with a valid data-view attribute to establish that the server received a description of the view.
 
-[^sym-4]: Implementation entry point — `nt!NtAlpcCreatePortSection`, line 1,390,374 in `ntoskrnl.26200.8737.c`.
+[^sym-4]: Implementation entry point — `nt!NtAlpcCreatePortSection`, line 1,390,374 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!NtAlpcCreatePortSection` (lines 1,729,686–1,729,761).

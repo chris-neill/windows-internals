@@ -6,4 +6,4 @@ The System [process](process.md), conventionally PID 4, provides a process conte
 
 For a system worker thread, the owning System process is often less informative than the active callback on its stack. Identify the callback's module and any queued operation it references to attribute the work.
 
-[^sym-11]: Testing process identity — `nt!PsIsSystemProcess`, line 469,533 in `ntoskrnl.26200.8737.c`.
+[^sym-11]: Testing process identity — `nt!PsIsSystemProcess`, line 469,533 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!PsIsSystemProcess` (lines 488,306–488,309).

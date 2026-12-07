@@ -6,4 +6,4 @@ Vista-era headers expose the object type through a pointer. The Windows 7 layout
 
 [Chapter discussion — Object header](../../topics/02-the-object-manager-namespaces-and-handles/object-header.md)
 
-**Build and component scope.** Use the current chapter for 26200.8737 name lookup and reference semantics. Layout sketches and handle-table capacities in these notes depend on the architecture and release.
+**Build and component scope.** Use the chapter’s build-specific citations for name lookup and reference semantics. Layout sketches and handle-table capacities in these notes depend on the architecture and release.

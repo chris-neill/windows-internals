@@ -6,4 +6,4 @@ The loaded-hive list is available under `HKLM\SYSTEM\CurrentControlSet\Control\h
 
 [Chapter discussion — Registry backing files](../../topics/08-the-configuration-manager-registry-hives-and-key-objects/registry-structure-physical.md)
 
-**Build and component scope.** The current kernel supplies live key, notification and flush paths. The log replay algorithm below describes an older hive format. To identify the recovery format for a particular hive, examine its files.
+**Build and component scope.** The cited kernel build supplies live key, notification and flush paths. The log replay algorithm below describes an older hive format. To identify the recovery format for a particular hive, examine its files.

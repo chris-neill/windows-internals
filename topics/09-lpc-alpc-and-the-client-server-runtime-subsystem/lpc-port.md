@@ -6,4 +6,4 @@ In classic LPC the server creates a named connection port and waits for messages
 
 [^source-1]: David Probert, *Lightweight Procedure Calls*, “Creating an LPC server” through “Establishing an LPC connection”.
 
-[^sym-2]: Implementation entry point — `nt!NtCreatePort`, line 1,118,339 in `ntoskrnl.26200.8737.c`.
+[^sym-2]: Implementation entry point — `nt!NtCreatePort`, line 1,118,339 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!NtCreatePort` (lines 1,142,081–1,142,091).

@@ -2,7 +2,7 @@
 
 [Read the chapter](../08-the-configuration-manager-registry-hives-and-key-objects.md)
 
-**Build and component scope.** The current kernel supplies live key, notification and flush paths. The log replay algorithm below describes an older hive format. To identify the recovery format for a particular hive, examine its files.
+**Build and component scope.** The cited kernel build supplies live key, notification and flush paths. The log replay algorithm below describes an older hive format. To identify the recovery format for a particular hive, examine its files.
 
 ## Field notes
 

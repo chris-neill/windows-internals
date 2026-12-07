@@ -6,6 +6,8 @@ For ordinary IRP-based reads and writes, the device object's buffering flags sel
 
 For an `IRP_MJ_DEVICE_CONTROL` request, start at `Parameters.DeviceIoControl.IoControlCode` in the current stack location. Compare the whole value with the driver’s shared header. For a hypothetical statistics interface, take the definition `CTL_CODE(0x8000, 0x800, METHOD_BUFFERED, FILE_READ_ACCESS)`. Device type `0x8000` and function `0x800` identify the operation within this illustrative interface. The access field requires a handle opened for read access, while the method tells you where to find the buffers. In a real trace, the target driver’s interface definition supplies the meaning of its private function number. To establish what the driver returned, inspect the completion status, byte count and output.[^ioctl-definition]
 
+For either direct method, the MDL describes the pages. If a worker thread needs to access them, its usable virtual address depends on the [MDL mapping state](../05-virtual-address-spaces-paging-and-memory-allocation/mdl-address-mapping.md).
+
 | IOCTL method | First buffer (`lpInBuffer`) | Second buffer (`lpOutBuffer`) |
 | --- | --- | --- |
 | `METHOD_BUFFERED` | Input copied into `Irp->AssociatedIrp.SystemBuffer` | Output staged in the same system buffer and copied back on completion. Its allocation accommodates the larger of the two lengths. |

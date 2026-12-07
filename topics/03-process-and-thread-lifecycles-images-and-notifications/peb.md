@@ -8,4 +8,4 @@ If a trace records a mapping that an early dump’s loader list omits, check whe
 
 [Inspecting user-mode state](../../field-notes/03-process-and-thread-lifecycles-images-and-notifications/peb.md)
 
-[^sym-4]: Retrieving the process environment block — `nt!PsGetProcessPeb`, line 514,954 in `ntoskrnl.26200.8737.c`.
+[^sym-4]: Retrieving the process environment block — `nt!PsGetProcessPeb`, line 514,954 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!PsGetProcessPeb` (lines 530,417–530,420).

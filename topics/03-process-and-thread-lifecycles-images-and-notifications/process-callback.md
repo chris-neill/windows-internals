@@ -6,4 +6,4 @@ PsSetCreateProcessNotifyRoutine registers for [process](process.md) [creation](p
 
 For an extended process-create callback, inspect the presence and contents of PS_CREATE_NOTIFY_INFO. The create notification can represent an attempt whose CreationStatus later indicates failure. Correlate it with the eventual outcome before counting a successful launch.
 
-[^sym-14]: Implementation entry point — `nt!PsSetCreateProcessNotifyRoutineEx`, line 1,164,343 in `ntoskrnl.26200.8737.c`.
+[^sym-14]: Implementation entry point — `nt!PsSetCreateProcessNotifyRoutineEx`, line 1,164,343 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!PsSetCreateProcessNotifyRoutineEx` (lines 1,190,353–1,190,356).

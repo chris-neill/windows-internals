@@ -8,4 +8,4 @@ Examine the process working set and PTE for the page in question. If a page leav
 
 [Working-set structures in older symbols](../../field-notes/05-virtual-address-spaces-paging-and-memory-allocation/working-set.md)
 
-[^sym-11]: Implementation entry point — `nt!MiTrimWorkingSet`, line 370,851 in `ntoskrnl.26200.8737.c`.
+[^sym-11]: Implementation entry point — `nt!MiTrimWorkingSet`, line 370,851 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!MiTrimWorkingSet` (lines 351,823–351,959).
