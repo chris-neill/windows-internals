@@ -6,6 +6,8 @@ A [type](object-type.md) creator supplies procedures through the type initialize
 
 In a trace, the type's parse procedure receives name-lookup arguments. A callback registered through `ObRegisterCallbacks` receives handle-operation information. The argument type distinguishes these paths even when both involve the same object.
 
+The [Windows endpoint security platform](../10-access-tokens-integrity-policy-and-platform-protection/windows-endpoint-security-platform.md) uses a pre-operation callback to remove selected rights when a caller opens or duplicates a process handle.
+
 [Type initializer routines](../../field-notes/02-the-object-manager-namespaces-and-handles/object-type-callback.md)
 
 [^sym-7]: Implementation entry point — `nt!ObRegisterCallbacks`, line 1,644,442 in `ntoskrnl.26200.8737.c`.

@@ -2,12 +2,6 @@
 
 I compiled these chapters from published work, my course notes, and observations from reverse engineering and debugging the Windows kernel. Where I extend a published analysis, I identify the code or debugger observation behind that conclusion. The chapters follow requests through the system, identify the structures involved, and explain what you can see in a trace or kernel dump. The named-object and device-routing examples come from my [Texas Cyber Summit 2023 presentation](https://github.com/chris-neill/txcyber2023).
 
-Chris Neill
-
-Selected implementation notes include pseudocode beside the behavior it explains. The filename identifies the module and build I decompiled. Line ranges refer to that export. Where two builds are cited, each has its own location. Descriptive names stand in for decompiler temporaries, and each excerpt follows the branches relevant to the paragraph.
-
-For two worked examples, see [how Windows selects the device that receives an I/O request](topics/06-device-stacks-and-the-life-of-an-io-request/device-object.md#which-device-received-the-irp) and [how a same-volume move resolves its source and destination](topics/07-file-objects-volume-mounts-caching-and-oplocks/file-names-hard-links-and-junctions.md#how-a-same-volume-move-uses-both-paths).
-
 ## Chapters
 
 1. [Windows Architecture and the System Call Path](01-windows-architecture-and-the-system-call-path.md)
@@ -46,6 +40,8 @@ For two worked examples, see [how Windows selects the device that receives an I/
 | Michael Ligh, Steven Adair, Blake Hartstein, and Matthew Richard | [Malware Analyst’s Cookbook and DVD](https://www.wiley.com/en-us/malware-analyst%27s-cookbook-and-dvd-tools-and-techniques-for-fighting-malicious-code-p-9781118008294) |
 | Aleksandr Matrosov, Eugene Rodionov, David Harley, and Juraj Malcho (ESET) | [Stuxnet Under the Microscope](https://web-assets.esetstatic.com/wls/2017/12/Stuxnet_Under_the_Microscope-2.pdf#page=56) |
 | Kazuki Matsuo | [Shade Core, CODE BLUE 2026](https://www.ffri.jp/wp-content/uploads/2026/11/Kazuki_Shade_Core_Bringing_UEFI_Attacks_Back_to_Hypervisor-Protected_Modern_PCs.pdf) |
+| DbgMan | [WESP driver callbacks, rule evaluation, and client notification delivery](https://0xdbgman.github.io/posts/wesp-ms-new-way-to-build-edrs/) |
+| Samuel Vespalec | [OutsideIn process protection, kernel access checks, and the System Informer observation](https://vespalec.com/blog/outside-in/) |
 | Olaf Hartong | [ETWtop session and buffer statistics](https://github.com/olafhartong/ETWtop) |
 | Adrián Antón | [EtwTiViewer live ETW-TI viewer](https://github.com/adanto/EtwTiViewer) |
 | Prelude | [ThreatIntelligenceConsumer](https://github.com/preludeorg/ThreatIntelligenceConsumer) |

@@ -40,6 +40,10 @@ In Dobin Rutishauser’s [Defender recording](topics/10-access-tokens-integrity-
 
 - [Protected process](topics/10-access-tokens-integrity-policy-and-platform-protection/protected-process.md)
 
+<a id="outside-in"></a>
+
+- [OutsideIn and mandatory access on process opens](topics/10-access-tokens-integrity-policy-and-platform-protection/outside-in.md)
+
 <a id="control-flow-guard"></a>
 
 - [Control flow guard](topics/10-access-tokens-integrity-policy-and-platform-protection/control-flow-guard.md)
@@ -63,6 +67,10 @@ In Dobin Rutishauser’s [Defender recording](topics/10-access-tokens-integrity-
 <a id="hyperguard"></a>
 
 - [HyperGuard](topics/10-access-tokens-integrity-policy-and-platform-protection/hyperguard.md)
+
+<a id="windows-endpoint-security-platform"></a>
+
+- [How WESP applies an endpoint security rule](topics/10-access-tokens-integrity-policy-and-platform-protection/windows-endpoint-security-platform.md)
 
 <a id="defender-engine-scan-events"></a>
 

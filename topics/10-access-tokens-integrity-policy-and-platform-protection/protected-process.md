@@ -10,4 +10,6 @@ On build 26300.10075, `PsIsProtectedProcessLight` masks the protection byte to i
 
 Decode the process's protection type and signer using matching symbols, then correlate them with requested handle rights and the resulting status or granted mask. An access denial by itself does not identify protected-process policy as the cause.
 
+On build 26300.10075, the process open procedure also checks [OutsideIn mandatory access](outside-in.md). The PPL type and signer alone cannot account for that decision.
+
 [^sym-7]: Implementation entry point — `nt!PsIsProtectedProcessLight`, line 556,944 in `ntoskrnl.26200.8737.c`. See also `ntoskrnl.exe.26300.10075.c`, `nt!PsIsProtectedProcessLight` (lines 574,164–574,167).
