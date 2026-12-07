@@ -27,6 +27,20 @@ Rajeev Nagar describes the reason for this distinction in *Windows NT File Syste
 
 A load through a readable mapped view starts at a virtual address. The Memory Manager enforces the view’s protection and maintains the shared file-backed pages that give local shared views their coherence. A resident page can satisfy the load without entering NTFS. If the page must be fetched from storage, the paging read skips the byte-range check shown below. The lock therefore has the same effect on the mapped load in either case: acquiring it does not revoke access to bytes already mapped. The coherence guarantee here concerns shared views of the same local file. [File-backed sections](../05-virtual-address-spaces-paging-and-memory-allocation/section-object.md) · [MapViewOfFile remarks](https://learn.microsoft.com/en-us/windows/win32/api/memoryapi/nf-memoryapi-mapviewoffile)
 
+```mermaid
+flowchart TD
+    R["Ordinary cached read IRP"] --> L{"Requested bytes conflict with a lock?"}
+    L -->|Yes| E["STATUS_FILE_LOCK_CONFLICT"]
+    L -->|No| C["Copy from the file cache"]
+    M["Load from a readable file mapping"] --> P{"Must file data be fetched from storage?"}
+    C --> P
+    P -->|No| D["Use the page already in memory"]
+    P -->|Yes| F["Memory Manager issues a paging read"]
+    F --> N["NTFS supplies file data without repeating the range check"]
+```
+
+The range check belongs to the ordinary read IRP. Both the cached copy and the mapped load can require a paging read. The NTFS branches shown here are in `NtfsCommonRead` and `NtfsCachedRead` on build 26300.10075. The pseudocode below identifies the paging flag and source lines.
+
 OSR makes the corresponding point for writes in its guidance for isolation filters. At paging write-back, a filter cannot distinguish an application’s changes through a mapping from dirty data being flushed from the cache. OSR places byte-range enforcement on nonpaging reads and writes. [OSR, *The Isolation Driver (Part II)*, “Byte Range Locks”](https://www.osr.com/nt-insider/2011-issue1/isolation-driver-part-ii/)
 
 **Pseudocode** · `Ntfs!NtfsCommonRead`, `ntfs.sys.26300.10075.c`, lines 11,234–11,236, 12,029–12,080, and 11,866–11,875. For the subsequent cached copy, see `Ntfs!NtfsCommonRead`, lines 12,180–12,192, and `Ntfs!NtfsCachedRead`, lines 16,186–16,195 in the same export. Other read checks are omitted.

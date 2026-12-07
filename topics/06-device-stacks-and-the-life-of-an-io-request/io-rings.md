@@ -34,6 +34,29 @@ An SQE can refer directly to a file handle and buffer, or use resources register
 
 On the IRP-backed path in build 26200.8737, `nt!IopIoRingCompleteIrp` passes the IRP’s I/O status block to `nt!IopCompleteIoRingEntry`. That is a useful point in a kernel stack for relating [IRP completion](irp-completion.md) to publication of the ring result. The application can retrieve the CQE later.[^build] [Submission](https://learn.microsoft.com/en-us/windows/win32/api/ioringapi/nf-ioringapi-submitioring) · [CQE fields](https://learn.microsoft.com/en-us/windows/win32/api/ioringapi/ns-ioringapi-ioring_cqe) · [Retrieving a CQE](https://learn.microsoft.com/en-us/windows/win32/api/ioringapi/nf-ioringapi-popioringcompletion)
 
+```mermaid
+sequenceDiagram
+    participant A as Application
+    participant S as Submission queue
+    participant K as Kernel
+    participant C as Completion queue
+    A->>S: Build read with UserData A
+    A->>S: Build read with UserData B
+    A->>K: Submit both entries
+    loop For each submitted entry
+        K->>S: Consume next SQE
+        K->>K: Dispatch the read
+    end
+    Note over K,C: Each read produces its own completion
+    loop As completions become available
+        K->>C: Publish CQE with that read's UserData
+        A->>C: Pop an available CQE
+        C-->>A: UserData A or B, ResultCode, Information
+    end
+```
+
+The two loops show the work done for this batch. Submission, completion, and retrieval can overlap. Match each CQE to its read by `UserData`, regardless of which finishes first. On build 26200.8737, `NtSubmitIoRing` consumes the SQEs and the IRP completion path reaches `IopCompleteIoRingEntry` through `IopIoRingCompleteIrp`.[^build]
+
 ### What changed after the preview
 
 Shafir’s 2021 article describes a preview whose file-data operation was read. Her 2022 follow-up documents write and flush operations, operation-specific SQE arguments, and an optional user completion event. For a particular ring, `IsIoRingOpSupported` checks whether it accepts the requested opcode.[^changes] [Checking an opcode](https://learn.microsoft.com/en-us/windows/win32/api/ioringapi/nf-ioringapi-isioringopsupported)
