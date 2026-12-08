@@ -34,7 +34,7 @@ In the [annotated IDA view of the process callback](https://0xdbgman.github.io/a
 | --- | --- |
 | Process creation | The process-notify callback can set `PS_CREATE_NOTIFY_INFO.CreationStatus` to a failure status. The creator sees the process creation fail. |
 | Creation or duplication of a process handle | An Object Manager pre-operation callback can remove rights from the desired access mask. The caller can receive a valid handle with fewer rights. |
-| File open | The minifilter’s `EspFltPreCreate` can complete the create request with an error before the file system opens the file. |
+| File open | On build 26300.10075, `EspFltPreCreate` reads `Data->Iopb->TargetFileObject`. On the branch that calls `EspFsFilePreCreate`, its result can supply the status used to complete the request before the file system opens the file.[^file-create] |
 | Image load | The image notification gives the driver a point to observe the mapping. That callback has no return value through which a rule could refuse the load. |
 
 These examples describe the implementation DbgMan examined. For a particular client and Windows build, `EspGetEventCapabilities` reports which actions the platform supports for an event type. [Implementation analysis](https://0xdbgman.github.io/posts/wesp-ms-new-way-to-build-edrs/) · [WESP event capabilities](https://learn.microsoft.com/en-us/windows/win32/wesp/wesp-api-overview)
@@ -46,3 +46,7 @@ A pre-operation notification records a rule match while Windows is handling the 
 In DbgMan’s analysis, the client receives rule notifications through Filter Manager. The driver also registers the ETW provider `Microsoft.Windows.WESP.Driver`. An ETW session listing that provider identifies a source of driver diagnostics. To attribute a particular decision to a security product, look for the matching client rule and operation outcome. Defender Antivirus reports its own detections and actions in its [Operational channel](defender-telemetry.md). [DbgMan’s driver and client analysis](https://0xdbgman.github.io/posts/wesp-ms-new-way-to-build-edrs/)
 
 **TODO:** Add a public WESP capture showing the matched rule, the operation it applied to, and the caller-visible result for the same request.
+
+For registry activity during startup, the [ELAM discussion](elam.md#wesp-during-early-boot) follows the early driver’s registrations and the runtime registry callback’s conditional wait.
+
+[^file-create]: `wesp.sys.26300.10075.c`, `EspFltPreCreate`, lines 932,497–932,510 and 932,566–932,599. A stack reaching `EspFsFilePreCreate` places the create on the file-processing branch. Entry to the outer callback alone leaves the branch and verdict unresolved.

@@ -6,6 +6,8 @@ A file-system filter can observe operations on a file-system control device or o
 
 A minifilter callback's target file object, volume and instance identify where it observed the operation. Look at the callback data's I/O parameter block for the operation itself. A pre-create callback alone supplies no final create status.
 
+A minifilter can also send a message to user mode. The [Defender file-scan example](../10-access-tokens-integrity-policy-and-platform-protection/defender-engine-scan-events.md) follows the two points where Filter Manager can wait, first for a receive and then for a reply.
+
 A file-size query illustrates why an IRP-only trace can miss an operation. In `FsRtlGetFileSize`, the kernel first offers the query to the related driver's `FastIoQueryStandardInfo` routine when available. If fast I/O handles the query, its I/O status governs the result. If the callback is absent or declines, the helper allocates an IRP for `IRP_MJ_QUERY_INFORMATION` with `FileStandardInformation` and waits on an event if dispatch returns `STATUS_PENDING`. A successful file query returns the end-of-file value. Declining fast I/O and handling a query with an error are distinct outcomes; only the former selects the fallback when a callback exists.[^kernel-build-2]
 
 A legacy filter can pass a fast read directly to the next device. In this example the filter saves the lower device in its extension at attachment. The table size check establishes that the table extends through the callback slot before the filter reads that slot.
